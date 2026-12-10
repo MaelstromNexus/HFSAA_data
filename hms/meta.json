@@ -1,18 +1,22 @@
 {
-  "last_checked": "2026-12-10T10:47:52Z",
+  "last_checked": "2026-12-10T22:16:18Z",
   "source": "pages",
   "counts": {
-    "certified": 611,
-    "recently_certified": 0,
+    "certified": 612,
+    "recently_certified": 1,
     "decertified": 3
   },
   "changes": {
     "certified": {
-      "added": [],
+      "added": [
+        "al-syed-halal-meat-grocery"
+      ],
       "removed": []
     },
     "recently_certified": {
-      "added": [],
+      "added": [
+        "al-syed-halal-meat-grocery"
+      ],
       "removed": []
     },
     "decertified": {
@@ -24,7 +28,9 @@
   "pages_read": 88,
   "blocked": false,
   "failed_pages": [],
-  "unknown_statuses": {},
+  "unknown_statuses": {
+    "affan-indo-chinese-bangladeshi-restaurant": "CLOSED"
+  },
   "listed": [
     "3-chefs-persian-cuisine",
     "404-burgers",
@@ -36,7 +42,6 @@
     "adal-meat-market-1",
     "addys-bbq",
     "adnan-halal-meat",
-    "affan-indo-chinese-bangladeshi-restaurant",
     "afghan-asian-halal-market",
     "afghan-asian-market-kitchen",
     "afghan-kabob",
@@ -75,6 +80,7 @@
     "al-safa-restaurant",
     "al-salam-bakery",
     "al-souq",
+    "al-syed-halal-meat-grocery",
     "al-tayyab-halal-meat-grocery",
     "alaadeen-wholesale-markets",
     "aladin-halal-meat",

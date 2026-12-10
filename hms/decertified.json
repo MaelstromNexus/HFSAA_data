@@ -11,8 +11,8 @@
     "city": "Burr Ridge",
     "state": "Illinois",
     "country": "United States Of America",
-    "latitude": null,
-    "longitude": null,
+    "latitude": 41.723191,
+    "longitude": -87.944003,
     "phone": null,
     "email": null,
     "website": null,
@@ -24,7 +24,9 @@
     "decertified_on": "2026-12-10",
     "decertified_reason": "status: NO LONGER CERTIFIED",
     "checked_on": "2026-12-10",
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "range_interpolation"
   },
   {
     "id": "al-musawwir-zabiha-halal-market",
@@ -38,8 +40,8 @@
     "city": "Willowbrook",
     "state": "Illinois",
     "country": "United States Of America",
-    "latitude": null,
-    "longitude": null,
+    "latitude": 41.723191,
+    "longitude": -87.944003,
     "phone": null,
     "email": null,
     "website": null,
@@ -51,7 +53,9 @@
     "decertified_on": "2026-12-10",
     "decertified_reason": "status: NO LONGER CERTIFIED",
     "checked_on": "2026-12-10",
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "range_interpolation"
   },
   {
     "id": "bbq-king-express-plano",
@@ -65,8 +69,8 @@
     "city": "Plano",
     "state": "Texas",
     "country": "United States Of America",
-    "latitude": null,
-    "longitude": null,
+    "latitude": 33.068186,
+    "longitude": -96.708744,
     "phone": null,
     "email": null,
     "website": null,
@@ -78,6 +82,8 @@
     "decertified_on": "2026-12-10",
     "decertified_reason": "status: NO LONGER CERTIFIED",
     "checked_on": "2026-12-10",
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   }
 ]
