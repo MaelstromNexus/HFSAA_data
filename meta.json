@@ -1,0 +1,23 @@
+{
+  "last_checked": "2026-12-10T03:35:04Z",
+  "source": "function",
+  "counts": {
+    "certified": 318,
+    "recently_certified": 44,
+    "decertified": 19
+  },
+  "changes": {
+    "certified": {
+      "added": [],
+      "removed": []
+    },
+    "recently_certified": {
+      "added": [],
+      "removed": []
+    },
+    "decertified": {
+      "added": [],
+      "removed": []
+    }
+  }
+}
