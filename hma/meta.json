@@ -1,27 +1,31 @@
 {
-  "last_checked": "2026-12-10T10:43:46Z",
+  "last_checked": "2026-12-10T22:13:04Z",
   "source": "pages",
   "counts": {
-    "certified": 165,
+    "certified": 164,
     "recently_certified": 0,
-    "decertified": 0
+    "decertified": 1
   },
   "changes": {
     "certified": {
       "added": [],
-      "removed": []
+      "removed": [
+        "/hma-processed-meat-deli-products/bite-yo/"
+      ]
     },
     "recently_certified": {
       "added": [],
       "removed": []
     },
     "decertified": {
-      "added": [],
+      "added": [
+        "/hma-processed-meat-deli-products/bite-yo/"
+      ],
       "removed": []
     }
   },
   "pages_planned": 56,
-  "pages_read": 55,
+  "pages_read": 53,
   "blocked": false,
   "failed_pages": [
     "/d-spot-toronto/"
@@ -75,7 +79,7 @@
     "/hma-certified-suppliers/": "2026-11-24T20:54:34+00:00",
     "/hma-guidelines/": "2025-11-25T18:10:22+00:00",
     "/hma-media/": "2026-10-04T20:01:29+00:00",
-    "/hma-processed-meat-deli-products/": "2025-12-27T05:59:54+00:00",
+    "/hma-processed-meat-deli-products/": "2026-12-10T21:54:44+00:00",
     "/home-businesses/": "2026-11-24T19:55:55+00:00",
     "/ld-page/": "2025-11-28T00:04:54+00:00",
     "/non-meat-products/": "2026-11-10T16:47:41+00:00",
@@ -201,7 +205,6 @@
     "/hma-certified-stores/the-honest-butcher/",
     "/hma-processed-meat-deli-products/9-star-foods/",
     "/hma-processed-meat-deli-products/al-shamas-food-products/",
-    "/hma-processed-meat-deli-products/bite-yo/",
     "/hma-processed-meat-deli-products/delices-al-manar-imane/",
     "/hma-processed-meat-deli-products/fino-fine-foods/",
     "/hma-processed-meat-deli-products/fresh-and-fresh-al-azeem-foods/",

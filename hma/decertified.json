@@ -1,1 +1,75 @@
-[]
+[
+  {
+    "id": "/hma-processed-meat-deli-products/bite-yo/",
+    "url": "https://hmacanada.org/hma-processed-meat-deli-products/bite-yo/",
+    "name": "Bite Yo / Imperial Foods",
+    "kind": "product",
+    "section": "Processed Meat Products",
+    "label": "Certified Company",
+    "contact": null,
+    "phone": "905-799-9345",
+    "email": null,
+    "address": "7956 Torbram Rd. Unit-13&14. Brampton Ontario L6T 5A2",
+    "website": "www.biteyo.com",
+    "certified_products_note": null,
+    "products": [
+      {
+        "name": "Chicken Samosa",
+        "group": null
+      },
+      {
+        "name": "Beef Samosa",
+        "group": null
+      },
+      {
+        "name": "Chicken Spring Roll",
+        "group": null
+      },
+      {
+        "name": "Beef Spring Rolls",
+        "group": null
+      },
+      {
+        "name": "Chicken Kebab",
+        "group": null
+      },
+      {
+        "name": "Beef Kabab",
+        "group": null
+      },
+      {
+        "name": "Chapli Kabab Chicken",
+        "group": null
+      },
+      {
+        "name": "Chapli Kebab Beef",
+        "group": null
+      },
+      {
+        "name": "Chapli Kabab Goat",
+        "group": null
+      }
+    ],
+    "not_certified_note": null,
+    "valid_through": null,
+    "overview": "Imperial Foods Inc. Operating as BITE YO is a food processing plant located in Brampton which is a specialized facility where raw meat products are transformed into consumable food products through various processes, technologies, and packaging methods.",
+    "features": [
+      "HMA Certified Halal Meals",
+      "Food Items"
+    ],
+    "status": "REMOVED",
+    "sitemap_lastmod": "2025-12-04T04:29:19+00:00",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "checked_on": "2026-12-10",
+    "certification_expired": false,
+    "stale": false,
+    "certifier": "HMA",
+    "decertified_on": "2026-12-10",
+    "decertified_reason": "removed from listing",
+    "latitude": 43.711647,
+    "longitude": -79.678341,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
+  }
+]
