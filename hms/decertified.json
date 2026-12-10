@@ -23,7 +23,8 @@
     "sitemap_lastmod": "2026-11-20",
     "decertified_on": "2026-12-10",
     "decertified_reason": "status: NO LONGER CERTIFIED",
-    "checked_on": "2026-12-10"
+    "checked_on": "2026-12-10",
+    "certifier": "HMS"
   },
   {
     "id": "al-musawwir-zabiha-halal-market",
@@ -49,7 +50,8 @@
     "sitemap_lastmod": "2026-11-20",
     "decertified_on": "2026-12-10",
     "decertified_reason": "status: NO LONGER CERTIFIED",
-    "checked_on": "2026-12-10"
+    "checked_on": "2026-12-10",
+    "certifier": "HMS"
   },
   {
     "id": "bbq-king-express-plano",
@@ -75,6 +77,7 @@
     "sitemap_lastmod": "2026-11-20",
     "decertified_on": "2026-12-10",
     "decertified_reason": "status: NO LONGER CERTIFIED",
-    "checked_on": "2026-12-10"
+    "checked_on": "2026-12-10",
+    "certifier": "HMS"
   }
 ]
