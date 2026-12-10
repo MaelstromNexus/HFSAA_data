@@ -14,7 +14,8 @@
     "certification_status": "revoked",
     "certification_date": null,
     "revocation_date": "2026-11-05",
-    "created_at": "2026-11-05T04:25:20.77918+00:00"
+    "created_at": "2026-11-05T04:25:20.77918+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "5459ac53-2c26-4974-add3-60994b8cb16c",
@@ -31,7 +32,8 @@
     "certification_status": "revoked",
     "certification_date": null,
     "revocation_date": "2026-10-29",
-    "created_at": "2026-10-30T14:30:33.236239+00:00"
+    "created_at": "2026-10-30T14:30:33.236239+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "d964243a-890c-4344-b8fd-36d116c391b7",
@@ -48,7 +50,8 @@
     "certification_status": "revoked",
     "certification_date": null,
     "revocation_date": "2026-10-17",
-    "created_at": "2026-10-17T05:38:59.81399+00:00"
+    "created_at": "2026-10-17T05:38:59.81399+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "8ac14cef-ed49-41a7-8748-3b85c6893cb3",
@@ -65,7 +68,8 @@
     "certification_status": "revoked",
     "certification_date": null,
     "revocation_date": "2026-09-16",
-    "created_at": "2026-09-16T18:03:39.457547+00:00"
+    "created_at": "2026-09-16T18:03:39.457547+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "bbb9d325-b93f-493a-8a61-9e45fcc9c158",
@@ -82,7 +86,8 @@
     "certification_status": "revoked",
     "certification_date": null,
     "revocation_date": "2026-09-07",
-    "created_at": "2026-09-07T14:25:59.949695+00:00"
+    "created_at": "2026-09-07T14:25:59.949695+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "8ea7abd2-a31c-49e4-bb87-0b30b4ec35a4",
@@ -99,7 +104,8 @@
     "certification_status": "revoked",
     "certification_date": null,
     "revocation_date": "2026-09-06",
-    "created_at": "2026-09-06T15:11:32.504613+00:00"
+    "created_at": "2026-09-06T15:11:32.504613+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "66a1a0db-415b-41be-a637-d67d0bd7aab9",
@@ -116,7 +122,8 @@
     "certification_status": "revoked",
     "certification_date": null,
     "revocation_date": "2026-09-01",
-    "created_at": "2026-09-01T01:01:28.211839+00:00"
+    "created_at": "2026-09-01T01:01:28.211839+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "26bc1717-3c9a-4231-a694-5f0f4ecdbb0c",
@@ -133,7 +140,8 @@
     "certification_status": "revoked",
     "certification_date": null,
     "revocation_date": "2026-08-15",
-    "created_at": "2026-08-15T18:45:50.960674+00:00"
+    "created_at": "2026-08-15T18:45:50.960674+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "3f3248d3-71c8-4202-8135-537f404d084e",
@@ -150,7 +158,8 @@
     "certification_status": "revoked",
     "certification_date": null,
     "revocation_date": "2026-08-15",
-    "created_at": "2026-08-15T21:53:54.719063+00:00"
+    "created_at": "2026-08-15T21:53:54.719063+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "f73f6067-874c-4bba-ad00-dbc0893ab0b6",
@@ -167,7 +176,8 @@
     "certification_status": "revoked",
     "certification_date": null,
     "revocation_date": "2026-08-15",
-    "created_at": "2026-08-15T21:52:49.350414+00:00"
+    "created_at": "2026-08-15T21:52:49.350414+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "354cf6ac-1067-4f1c-89da-a17a45c39387",
@@ -184,7 +194,8 @@
     "certification_status": "revoked",
     "certification_date": null,
     "revocation_date": "2026-08-14",
-    "created_at": "2026-08-14T02:48:27.711075+00:00"
+    "created_at": "2026-08-14T02:48:27.711075+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "75953e4b-60ac-437b-ad1b-450458fe093f",
@@ -201,7 +212,8 @@
     "certification_status": "revoked",
     "certification_date": null,
     "revocation_date": "2026-08-14",
-    "created_at": "2026-08-14T02:47:22.504924+00:00"
+    "created_at": "2026-08-14T02:47:22.504924+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "dd808cac-00aa-474f-96e7-41bde08489d0",
@@ -218,7 +230,8 @@
     "certification_status": "revoked",
     "certification_date": null,
     "revocation_date": "2026-08-14",
-    "created_at": "2026-08-14T02:47:55.701608+00:00"
+    "created_at": "2026-08-14T02:47:55.701608+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "56289ddb-cace-40ed-9e85-087549be5b86",
@@ -235,7 +248,8 @@
     "certification_status": "revoked",
     "certification_date": null,
     "revocation_date": "2026-08-13",
-    "created_at": "2026-08-13T23:37:03.29959+00:00"
+    "created_at": "2026-08-13T23:37:03.29959+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "e9b6feb6-66c5-4ae9-aae6-113b4ec4845c",
@@ -252,7 +266,8 @@
     "certification_status": "revoked",
     "certification_date": null,
     "revocation_date": "2026-08-13",
-    "created_at": "2026-08-13T14:20:29.340202+00:00"
+    "created_at": "2026-08-13T14:20:29.340202+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "3330b478-0909-4842-9d56-639cadcc452e",
@@ -269,7 +284,8 @@
     "certification_status": "revoked",
     "certification_date": null,
     "revocation_date": "2026-08-13",
-    "created_at": "2026-08-13T14:21:35.452978+00:00"
+    "created_at": "2026-08-13T14:21:35.452978+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "78567246-e43e-4581-9a5d-fe97e6e024d9",
@@ -286,7 +302,8 @@
     "certification_status": "revoked",
     "certification_date": null,
     "revocation_date": "2026-07-27",
-    "created_at": "2026-07-27T22:18:01.567407+00:00"
+    "created_at": "2026-07-27T22:18:01.567407+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "eb0c8a41-88f3-4b17-8fed-02164b45f0b5",
@@ -303,7 +320,8 @@
     "certification_status": "revoked",
     "certification_date": "2026-07-25",
     "revocation_date": "2026-07-25",
-    "created_at": "2026-07-25T15:39:12.457249+00:00"
+    "created_at": "2026-07-25T15:39:12.457249+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "0032b302-f6c7-44ef-bd9e-0dfa98c7fae9",
@@ -320,6 +338,7 @@
     "certification_status": "revoked",
     "certification_date": null,
     "revocation_date": "2026-01-08",
-    "created_at": "2026-11-06T00:17:18.301335+00:00"
+    "created_at": "2026-11-06T00:17:18.301335+00:00",
+    "certifier": "HFSAA"
   }
 ]

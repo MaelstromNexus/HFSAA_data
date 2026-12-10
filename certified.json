@@ -20,7 +20,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=restaurant&id=0060139b-1aff-49c1-a893-054c11560c28&v=17d532a9-c71e-4932-be2d-b26821be9f98",
     "google_place_id": "ChIJx6iDF2CH3YgRO32jWR64Fas",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-14T04:47:52.180828+00:00"
+    "updated_at": "2026-09-14T04:47:52.180828+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "00e23b3b-2c5e-498d-a5e0-3f91fb81bb69",
@@ -43,7 +44,8 @@
     "photo_url": null,
     "google_place_id": "ChIJN8OqrmLbJIgRH1Kadn4Trq4",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:09.297+00:00"
+    "updated_at": "2026-05-10T11:04:09.297+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "00e7f4f7-e738-421d-b3f8-fc2cfc24eee3",
@@ -66,7 +68,8 @@
     "photo_url": null,
     "google_place_id": "ChIJr_Mbaem9D4gRHDIoqAJPCVI",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "01ebe5e1-cbf5-49c4-b2e1-d4655d5e793a",
@@ -89,7 +92,8 @@
     "photo_url": null,
     "google_place_id": "ChIJE9Tm3BtNDogRgzpfyLvFWtA",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "02afb26a-f231-410b-bddc-14cd8b1677e9",
@@ -112,7 +116,8 @@
     "photo_url": null,
     "google_place_id": "ChIJA6P121sZyIkRXPXDGKMEtDk",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:49.378+00:00"
+    "updated_at": "2026-05-10T11:08:49.378+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "04513bcb-d03e-4d19-9548-1db9d41c6caf",
@@ -135,7 +140,8 @@
     "photo_url": null,
     "google_place_id": "ChIJWTBuvcVjwokRKEs9H2So6tQ",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "045399bc-4249-4977-8a78-81426c6de244",
@@ -158,7 +164,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ86SO0EsZyIkRqktx0dRFeus",
     "created_at": "2026-05-16T02:00:01.173793+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "0478f0f0-e3cf-438c-aa4e-70b343f1f4e8",
@@ -181,7 +188,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=restaurant&id=0478f0f0-e3cf-438c-aa4e-70b343f1f4e8&v=de09e734-0dd3-4544-9bf0-3a7025eeb4ab",
     "google_place_id": "ChIJ8az2u9MHBYgRRRYCbxLSeCI",
     "created_at": "2026-09-15T16:20:31.128235+00:00",
-    "updated_at": "2026-10-01T20:46:45.547386+00:00"
+    "updated_at": "2026-10-01T20:46:45.547386+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "047e2ee7-d00e-4bcd-9672-abce8a7dc93a",
@@ -204,7 +212,8 @@
     "photo_url": null,
     "google_place_id": "ChIJx1-PUG61xokRb1waMrZ3y_4",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "04ac8d70-209d-4061-a4dc-7d6182b0ce8d",
@@ -227,7 +236,8 @@
     "photo_url": null,
     "google_place_id": "ChIJRy0GQgChmoARTm4LZXWQoKY",
     "created_at": "2026-07-08T18:30:36.964327+00:00",
-    "updated_at": null
+    "updated_at": null,
+    "certifier": "HFSAA"
   },
   {
     "id": "04fd7276-c8ac-4325-bc87-0f9b90138d02",
@@ -250,7 +260,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ855DdcHRD4gRo6iEljO2bUc",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:23.143+00:00"
+    "updated_at": "2026-05-10T11:04:23.143+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "05841707-8bd4-4b71-9ac2-ac652ba7623d",
@@ -273,7 +284,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ5-cK7CFTDogR8x_ScZ-X0HM",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "06ec7737-36d3-43e9-85a1-9174e21462dc",
@@ -296,7 +308,8 @@
     "photo_url": null,
     "google_place_id": "ChIJsXGF2MLRD4gRAnhcpO-Mu0w",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:19.228+00:00"
+    "updated_at": "2026-05-10T11:04:19.228+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "06f23f7d-13e1-4938-931f-482050e2e2fb",
@@ -319,7 +332,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ2-m7Ornht4kRsIpDzHjqRCM",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:25.801+00:00"
+    "updated_at": "2026-05-10T11:05:25.801+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "06fc52aa-da42-4aa3-8e74-87a91fdfe50d",
@@ -342,7 +356,8 @@
     "photo_url": null,
     "google_place_id": "ChIJtTzkW8kt3YAROEKF_Gpu8Pg",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:08.58+00:00"
+    "updated_at": "2026-05-10T11:04:08.58+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "076d1767-b701-4ad8-a54a-007684431f7e",
@@ -365,7 +380,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=restaurant&id=076d1767-b701-4ad8-a54a-007684431f7e&v=b7fd3286-832e-45ef-b805-f54a117de0ea",
     "google_place_id": "ChIJF-tFEgDJ3IARNQ4FWRXCd2Y",
     "created_at": "2026-10-04T02:39:38.583007+00:00",
-    "updated_at": "2026-10-04T02:40:28.242251+00:00"
+    "updated_at": "2026-10-04T02:40:28.242251+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "0781f35e-8e2b-44b4-864b-35de01940797",
@@ -388,7 +404,8 @@
     "photo_url": null,
     "google_place_id": "ChIJpeqnJfLdx4kRlKnntCukVTA",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "07d3084f-cc21-4a31-bb95-df7f8088bd7c",
@@ -411,7 +428,8 @@
     "photo_url": null,
     "google_place_id": "ChIJRZxpzBS6woAReNp-AMn12Qo",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:23.761+00:00"
+    "updated_at": "2026-05-10T11:04:23.761+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "09dbac58-68f1-45f7-a0f5-4ebf384e01f3",
@@ -434,7 +452,8 @@
     "photo_url": null,
     "google_place_id": "ChIJMYX7gLWyD4gRDMtMW_x6X3Q",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "0b828219-02e8-49d5-9674-67e9f32ed6fb",
@@ -457,7 +476,8 @@
     "photo_url": null,
     "google_place_id": "ChIJg6OxAQ3FJIgRvWT_3Sq-LYs",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "0c1d6f87-0290-49ca-900f-e3bf3e23cec3",
@@ -480,7 +500,8 @@
     "photo_url": null,
     "google_place_id": "ChIJjbokUQ-1woARJWna3A1lPIY",
     "created_at": "2026-10-03T19:37:20.601623+00:00",
-    "updated_at": null
+    "updated_at": null,
+    "certifier": "HFSAA"
   },
   {
     "id": "0d1cd580-206c-45f9-a9f7-100a9c750498",
@@ -503,7 +524,8 @@
     "photo_url": null,
     "google_place_id": "ChIJXYbsVgf3DogRbYd8KJ4jP-Y",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:48.348+00:00"
+    "updated_at": "2026-05-10T11:08:48.348+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "0d5e5b5d-7e7e-48c9-88c1-0fa911df6b78",
@@ -526,7 +548,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ24_hKVqpD4gRb1ujj8Ok4VQ",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:47.157+00:00"
+    "updated_at": "2026-05-10T11:08:47.157+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "0fc4f8a1-968e-4224-8705-e2caa5ffb83c",
@@ -549,7 +572,8 @@
     "photo_url": null,
     "google_place_id": "ChIJKY6eB-2xD4gRCXoizwioHOg",
     "created_at": "2026-11-07T22:29:18.21063+00:00",
-    "updated_at": null
+    "updated_at": null,
+    "certifier": "HFSAA"
   },
   {
     "id": "10f648e2-66a6-4727-a157-e15f7999c45f",
@@ -572,7 +596,8 @@
     "photo_url": null,
     "google_place_id": "ChIJLwu9KLRVDogR5Gv8CeaBYWI",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:51.937+00:00"
+    "updated_at": "2026-05-10T11:07:51.937+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "1185abc5-a499-45e1-9b8e-b0e4aad95ec6",
@@ -595,7 +620,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ0986Nd6Tj4ARsKandQ1s0Ww",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:51.849+00:00"
+    "updated_at": "2026-05-10T11:07:51.849+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "11b00d6d-754e-40a3-ba24-08efb8267593",
@@ -618,7 +644,8 @@
     "photo_url": null,
     "google_place_id": "ChIJP0cOvd38t4kRohDiiWhJl_E",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:23.287+00:00"
+    "updated_at": "2026-05-10T11:05:23.287+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "12c50780-5355-49e4-9851-cb5767f68d5c",
@@ -641,7 +668,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ6wPdyN3RD4gRUf2NOWCMPO4",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:56.585+00:00"
+    "updated_at": "2026-05-10T11:07:56.585+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "13320824-f289-4a2d-a096-5bb63249ed5d",
@@ -664,7 +692,8 @@
     "photo_url": null,
     "google_place_id": "ChIJURzks5Ut3YARqSECaGyM8XY",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:08.232+00:00"
+    "updated_at": "2026-05-10T11:04:08.232+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "141a8d3f-5bfa-4ba3-9a1d-270937f13683",
@@ -687,7 +716,8 @@
     "photo_url": null,
     "google_place_id": "ChIJz_xRqJ1NDogR8vVLIX2zBTE",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:38.18+00:00"
+    "updated_at": "2026-05-10T11:02:38.18+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "146fefc8-f8f3-4bfa-99cd-4f31b3825d30",
@@ -710,7 +740,8 @@
     "photo_url": null,
     "google_place_id": "ChIJRWtUROzTD4gRtQh9dcEbKLI",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:21.331+00:00"
+    "updated_at": "2026-05-10T11:04:21.331+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "14d844b8-d7c7-4b80-84e6-7969b111723e",
@@ -733,7 +764,8 @@
     "photo_url": null,
     "google_place_id": "ChIJeY3jRfxckFQRVWC16JltQs4",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-05-10T11:08:51.924+00:00"
+    "updated_at": "2026-05-10T11:08:51.924+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "16d46b4e-ab20-4c10-ab90-eb853feb1e59",
@@ -756,7 +788,8 @@
     "photo_url": null,
     "google_place_id": "ChIJDb0cS1rTD4gR2WRPj9ol6DI",
     "created_at": "2026-08-09T19:44:46.479539+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "16eca749-8de6-4d40-88da-352fd65e5d06",
@@ -779,7 +812,8 @@
     "photo_url": null,
     "google_place_id": "ChIJwyskiGdLtokRv--mSfywBlM",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-05-10T11:08:46.409+00:00"
+    "updated_at": "2026-05-10T11:08:46.409+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "177ac3f0-d993-4afb-96b6-7464148c0369",
@@ -802,7 +836,8 @@
     "photo_url": null,
     "google_place_id": "ChIJnz1quvTx24ARGt7vnoJg7Jo",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "191d2ae5-92c1-48ab-b1cf-aff288448f13",
@@ -825,7 +860,8 @@
     "photo_url": null,
     "google_place_id": "ChIJF0Jr3-FX2YAR_c9b0h4Cn3w",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:51.564+00:00"
+    "updated_at": "2026-05-10T11:07:51.564+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "1948e47e-2495-4b8e-9f19-adcc14635a40",
@@ -848,7 +884,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ86SO0EsZyIkRqktx0dRFeus",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:49.212+00:00"
+    "updated_at": "2026-05-10T11:08:49.212+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "19da910e-d8e7-4a5f-9120-d84927edb4a4",
@@ -871,7 +908,8 @@
     "photo_url": null,
     "google_place_id": "ChIJe_3RIudZwokRkDzISzp48DM",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:14.021+00:00"
+    "updated_at": "2026-05-10T11:05:14.021+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "1a598fdb-0dfc-431e-a00d-d9f0da72e6a9",
@@ -894,7 +932,8 @@
     "photo_url": null,
     "google_place_id": "ChIJlRc4CgDPD4gRwoyzJRajvb8",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:46.583+00:00"
+    "updated_at": "2026-05-10T11:08:46.583+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "1a966385-7be8-4d11-8846-a626e6bf1193",
@@ -917,7 +956,8 @@
     "photo_url": null,
     "google_place_id": "ChIJafcEh8DtMIgREsjRhsvRT6s",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-05-10T11:08:51.757+00:00"
+    "updated_at": "2026-05-10T11:08:51.757+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "1b17f120-fdd6-41de-82ba-c9afff4fc052",
@@ -940,7 +980,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ6VS2awSvD4gR-44omPBqoq0",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:52.658+00:00"
+    "updated_at": "2026-05-10T11:08:52.658+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "1b9a6d42-fe5f-4bdd-9a7c-742b31d1d9fa",
@@ -963,7 +1004,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=restaurant&id=1b9a6d42-fe5f-4bdd-9a7c-742b31d1d9fa&v=b8da7c03-96b5-4953-b0f1-4239796fb276",
     "google_place_id": "ChIJG7dRsw1NDogRk1ggQ89MANQ",
     "created_at": "2026-10-28T02:34:49.789503+00:00",
-    "updated_at": "2026-10-28T02:34:50.533052+00:00"
+    "updated_at": "2026-10-28T02:34:50.533052+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "1d5aa534-14b4-48aa-96c0-cebc43b764ae",
@@ -986,7 +1028,8 @@
     "photo_url": null,
     "google_place_id": "ChIJBWQGgHHb3IAR5-kN-NiqqiU",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:24.446+00:00"
+    "updated_at": "2026-05-10T11:05:24.446+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "1d8e849d-7d12-4853-9b44-066b972558ad",
@@ -1009,7 +1052,8 @@
     "photo_url": null,
     "google_place_id": "ChIJVRKYnM_Bj4ARXg5zX-MEeMU",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:42.162+00:00"
+    "updated_at": "2026-05-10T11:07:42.162+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "1e301930-eb61-420d-b4e2-9b3198ba063e",
@@ -1032,7 +1076,8 @@
     "photo_url": null,
     "google_place_id": "ChIJcYZ77qQ9kIARbOC-XyqXDVI",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:42.61+00:00"
+    "updated_at": "2026-05-10T11:07:42.61+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "1f1ce2ca-2bf7-4364-8459-890ce5065d2e",
@@ -1055,7 +1100,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ9xL5_8st3YAR0j5LCZ3-QXA",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:48.881+00:00"
+    "updated_at": "2026-05-10T11:08:48.881+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "21949030-5914-484a-a6e6-00ce216875a2",
@@ -1078,7 +1124,8 @@
     "photo_url": null,
     "google_place_id": "ChIJZcd7cnGhxokRQkCXpN6RqrA",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:50.198+00:00"
+    "updated_at": "2026-05-10T11:08:50.198+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "21d128a7-6367-4e7e-ab15-9ef479397417",
@@ -1101,7 +1148,8 @@
     "photo_url": null,
     "google_place_id": "ChIJm5hw6fBVtokRcr0PfdHkhus",
     "created_at": "2026-08-13T14:12:26.871524+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "22641958-6ffa-4e8a-8a01-65d0424fe56c",
@@ -1124,7 +1172,8 @@
     "photo_url": null,
     "google_place_id": "ChIJMcRRVcNTDogRRoJ6VC5wT-0",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "22bde67e-75ed-4261-8217-36b9adf279ce",
@@ -1147,7 +1196,8 @@
     "photo_url": null,
     "google_place_id": "ChIJm2iX7KDJD4gRC-IOYGpk9U8",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:56.264+00:00"
+    "updated_at": "2026-05-10T11:07:56.264+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "22c574fa-dce8-41de-a7b4-29e3afefbb72",
@@ -1170,7 +1220,8 @@
     "photo_url": null,
     "google_place_id": "ChIJgyFSyj3ND4gRBxJwbowrGfo",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:56.504+00:00"
+    "updated_at": "2026-05-10T11:07:56.504+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "241843c4-5adc-4e1d-86b0-bdb5776bc316",
@@ -1193,7 +1244,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ77aq9WZNDogRGxGXFHNrt-M",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:41.016+00:00"
+    "updated_at": "2026-05-10T11:02:41.016+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "245d6bbc-00b0-415d-b73d-2f883a806f71",
@@ -1216,7 +1268,8 @@
     "photo_url": null,
     "google_place_id": "ChIJTap-dMFNDogREeV8U2IJYO8",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "2488b594-f3af-4a90-9a94-907e512cab01",
@@ -1239,7 +1292,8 @@
     "photo_url": null,
     "google_place_id": "ChIJoYvUWipaDogRD6Ut8FuV0y0",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:52.246+00:00"
+    "updated_at": "2026-05-10T11:08:52.246+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "25dfafac-d978-449f-9db8-271f2b02b1b3",
@@ -1262,7 +1316,8 @@
     "photo_url": null,
     "google_place_id": "ChIJFalpSEkZyIkR-5rH61KRvFI",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:52.026+00:00"
+    "updated_at": "2026-05-10T11:07:52.026+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "25e3f7d1-23fa-4aac-9281-0afac7da31a1",
@@ -1285,7 +1340,8 @@
     "photo_url": null,
     "google_place_id": "ChIJkciG3AQfm4ARdHXu68-YffI",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "25ee8199-0666-4536-bc96-2ac770cdbf8d",
@@ -1308,7 +1364,8 @@
     "photo_url": null,
     "google_place_id": "ChIJhx6jZfkdyIkRV5K-wdo-mZg",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:26.111+00:00"
+    "updated_at": "2026-05-10T11:05:26.111+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "26dd1bc9-4d5a-41e9-b8d0-d3a1706e2c5e",
@@ -1331,7 +1388,8 @@
     "photo_url": null,
     "google_place_id": "ChIJP5QHWhGrD4gR1u0Er8nssKo",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:39.456+00:00"
+    "updated_at": "2026-05-10T11:02:39.456+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "2734c9ef-9b77-4d80-9bde-adcad29df339",
@@ -1354,7 +1412,8 @@
     "photo_url": null,
     "google_place_id": "ChIJCZJodADZJIgRaHXg1Q8wfUo",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:15.497+00:00"
+    "updated_at": "2026-05-10T11:04:15.497+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "28ae7cd8-511a-4854-9669-8c842cc600e3",
@@ -1377,7 +1436,8 @@
     "photo_url": null,
     "google_place_id": "ChIJZeRRF7vT2IcReZu_225Isb4",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-05-10T11:07:52.111+00:00"
+    "updated_at": "2026-05-10T11:07:52.111+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "2907c9b5-5168-4431-ab62-b963e28e2505",
@@ -1400,7 +1460,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ0zTEWoofyIkRLlfwop2fXkk",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:16.901+00:00"
+    "updated_at": "2026-05-10T11:05:16.901+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "29b58cc7-5c8d-4534-97c7-6bfd56886980",
@@ -1423,7 +1484,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ2XShNLlZhYARYmkatDXvgNg",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:50.947+00:00"
+    "updated_at": "2026-05-10T11:08:50.947+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "29ef39ce-0de3-43d1-9a70-0e7a56ca3543",
@@ -1446,7 +1508,8 @@
     "photo_url": null,
     "google_place_id": "ChIJkeBdJfhNDogRnh01TCmHj5Q",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:46.083+00:00"
+    "updated_at": "2026-05-10T11:02:46.083+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "2b139aaf-a6b7-48b8-8892-f1566b4a4076",
@@ -1469,7 +1532,8 @@
     "photo_url": null,
     "google_place_id": "ChIJTYPtkmhZDogREY-HMD7p3uU",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:48.874+00:00"
+    "updated_at": "2026-05-10T11:02:48.874+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "2bfab45f-94d2-4862-a884-14d8be254a00",
@@ -1492,7 +1556,8 @@
     "photo_url": null,
     "google_place_id": "ChIJMQF1jw35DogReDkGwetd0as",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:47.074+00:00"
+    "updated_at": "2026-05-10T11:08:47.074+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "2d156cdf-cf74-4d3c-a804-60893d87e5df",
@@ -1515,7 +1580,8 @@
     "photo_url": null,
     "google_place_id": "ChIJVVCh9n5SDogRiMCWruCFCfI",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:52.082+00:00"
+    "updated_at": "2026-05-10T11:08:52.082+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "2d7a6f98-f680-4d69-a97a-23790a0b19d8",
@@ -1538,7 +1604,8 @@
     "photo_url": null,
     "google_place_id": "ChIJv46wDsWuD4gRv2OOI9HZQOs",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "2eb48f21-57c0-489a-a401-43fece0a2dca",
@@ -1561,7 +1628,8 @@
     "photo_url": null,
     "google_place_id": "ChIJW-RyLUoZyIkRM0LAXf8t_XM",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:23.581+00:00"
+    "updated_at": "2026-05-10T11:05:23.581+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "2f0c23e8-b3e1-4326-9d45-cbefea5aba52",
@@ -1584,7 +1652,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=meat_market&id=2f0c23e8-b3e1-4326-9d45-cbefea5aba52&v=e59d4cf0-2428-4e50-ad41-7e7833aabd6a",
     "google_place_id": "ChIJZxeiPBMbBYgR9Duba9rxENk",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-09-23T23:41:59.116397+00:00"
+    "updated_at": "2026-09-23T23:41:59.116397+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "30729601-d7cf-44eb-bd95-f379c2751749",
@@ -1607,7 +1676,8 @@
     "photo_url": null,
     "google_place_id": "ChIJk3aLskFNDogR8mFOdrn1KGI",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:47.965+00:00"
+    "updated_at": "2026-05-10T11:02:47.965+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "315442a9-a4cf-4082-b88a-5361ed9e6884",
@@ -1630,7 +1700,8 @@
     "photo_url": null,
     "google_place_id": "ChIJgQy6laXJ3IARnXFQlP8fyjI",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:09.665+00:00"
+    "updated_at": "2026-05-10T11:04:09.665+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "32ca81d4-81d9-4771-adf5-37c4dfef7526",
@@ -1653,7 +1724,8 @@
     "photo_url": null,
     "google_place_id": "ChIJZeZlVnhNDogR4tB04wWICjE",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "32e9580f-493f-4e34-b25f-825c68d5df8b",
@@ -1676,7 +1748,8 @@
     "photo_url": null,
     "google_place_id": "ChIJFazCMKGn2YgRBOOyZdgVjFM",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-05-10T11:08:46.042+00:00"
+    "updated_at": "2026-05-10T11:08:46.042+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "33fb6c29-03e1-4e08-bc1c-7eb237c64043",
@@ -1699,7 +1772,8 @@
     "photo_url": null,
     "google_place_id": "ChIJK-Mv_nxSDogRyfKk3C-zR_M",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "3476f7ed-6ce4-4491-9661-71a21ccc3f76",
@@ -1722,7 +1796,8 @@
     "photo_url": null,
     "google_place_id": "ChIJM-gAy8mpD4gRkcRp2sblCSQ",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:52.412+00:00"
+    "updated_at": "2026-05-10T11:08:52.412+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "348a8a52-b67b-4f54-ab8b-b583214d4045",
@@ -1745,7 +1820,8 @@
     "photo_url": null,
     "google_place_id": "ChIJE5_-a-WAhYARRlIJfd0IpL0",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "383f8c1f-3797-4e53-948d-fd5f59637ed8",
@@ -1768,7 +1844,8 @@
     "photo_url": null,
     "google_place_id": "ChIJueZTaVGKDogR1HqtPn75crM",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:44.318+00:00"
+    "updated_at": "2026-05-10T11:02:44.318+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "3a69e34d-ce2c-4e2a-98ba-e43a7934bfbc",
@@ -1791,7 +1868,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ6wCSFPOpD4gRRxcz7GCTsVc",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:48.516+00:00"
+    "updated_at": "2026-05-10T11:08:48.516+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "3aabee22-40ec-4ef2-b5a9-456dcf16f689",
@@ -1814,7 +1892,8 @@
     "photo_url": null,
     "google_place_id": "ChIJHdWBkaqkD4gR2wn5ktPwD_4",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:18.347+00:00"
+    "updated_at": "2026-05-10T11:04:18.347+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "3bd6f43b-9e19-417b-af4e-574d08cb27c7",
@@ -1837,7 +1916,8 @@
     "photo_url": null,
     "google_place_id": "ChIJQ5WH6-8sDogRiOSiAaMLbus",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:14.912+00:00"
+    "updated_at": "2026-05-10T11:04:14.912+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "3c0e96a5-e289-446c-80aa-04c1b3c07044",
@@ -1860,7 +1940,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ7c3aFNFZDogRrOvxW7CLcbY",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:48.165+00:00"
+    "updated_at": "2026-05-10T11:08:48.165+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "3e96040c-4c42-45cc-8d2b-b67e70f859eb",
@@ -1883,7 +1964,8 @@
     "photo_url": null,
     "google_place_id": "ChIJV-FbmhlZwokREg1Bx86dZwQ",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "3efe827f-0f2a-4492-9e45-fd8ccca99f0f",
@@ -1906,7 +1988,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ1zfmtDjbJIgREMGR56ki9PM",
     "created_at": "2026-09-04T14:05:02.847193+00:00",
-    "updated_at": null
+    "updated_at": null,
+    "certifier": "HFSAA"
   },
   {
     "id": "3fc25ff8-1c23-4aa9-984d-7064a677ca17",
@@ -1929,7 +2012,8 @@
     "photo_url": null,
     "google_place_id": "ChIJafcEh8DtMIgREsjRhsvRT6s",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-05-10T11:08:46.299+00:00"
+    "updated_at": "2026-05-10T11:08:46.299+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "41eb8ffb-557c-473e-8662-40f05c7fd58b",
@@ -1952,7 +2036,8 @@
     "photo_url": null,
     "google_place_id": "ChIJZ_ofS5n3DogRpig-sWrYrHs",
     "created_at": "2026-11-07T22:33:56.808999+00:00",
-    "updated_at": null
+    "updated_at": null,
+    "certifier": "HFSAA"
   },
   {
     "id": "427fc030-ac0e-4093-87d7-cc8d981662cf",
@@ -1975,7 +2060,8 @@
     "photo_url": null,
     "google_place_id": "ChIJf6xOyiN4hYARYHBqI8LILZo",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:51.043+00:00"
+    "updated_at": "2026-05-10T11:08:51.043+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "4485452f-3dde-48fd-97b7-e82b619735fe",
@@ -1998,7 +2084,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ6UEsJQBbwokRN7MchHKJCMA",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "44930b5e-d4cf-4a44-baad-2226080858d6",
@@ -2021,7 +2108,8 @@
     "photo_url": null,
     "google_place_id": "ChIJeaIUpqzNwoARFHhoI8c50tA",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:22.346+00:00"
+    "updated_at": "2026-05-10T11:05:22.346+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "4574de8f-650d-4f61-ba76-99c40b6fb307",
@@ -2044,7 +2132,8 @@
     "photo_url": null,
     "google_place_id": "ChIJWV4Gu3xZDogRzSRCPxLCEX8",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:46.67+00:00"
+    "updated_at": "2026-05-10T11:08:46.67+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "471681c1-e39c-4ae7-8576-fb13eac0a5dc",
@@ -2067,7 +2156,8 @@
     "photo_url": null,
     "google_place_id": "ChIJedqCrYHLj4ARkRto3lpYLHs",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:35.715+00:00"
+    "updated_at": "2026-05-10T11:07:35.715+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "476b9dc5-f6da-4bbd-83fd-9fb1433fa088",
@@ -2090,7 +2180,8 @@
     "photo_url": null,
     "google_place_id": "ChIJCUnS-LaL24ARjx7KMPa1TK8",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:50.546+00:00"
+    "updated_at": "2026-05-10T11:08:50.546+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "47dc39d0-00d5-4f03-a7c3-334ac5927610",
@@ -2113,7 +2204,8 @@
     "photo_url": null,
     "google_place_id": "ChIJK3sGDtjIj4ARe1I67FEJ1Gc",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:51.395+00:00"
+    "updated_at": "2026-05-10T11:08:51.395+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "4834c7ba-b7f9-48d7-a4ce-08c8c4ef4800",
@@ -2136,7 +2228,8 @@
     "photo_url": null,
     "google_place_id": "ChIJf0gUA3S3D4gRsUbsVoMGjug",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:17.041+00:00"
+    "updated_at": "2026-05-10T11:04:17.041+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "48793cd8-7974-48d8-82c0-35f9d250e849",
@@ -2159,7 +2252,8 @@
     "photo_url": null,
     "google_place_id": "ChIJa6X0TgDRD4gRcZZOagHHD3w",
     "created_at": "2026-08-19T16:55:14.059665+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "48fb1d1b-23dc-4780-a02e-46aefaf247a0",
@@ -2182,7 +2276,8 @@
     "photo_url": null,
     "google_place_id": "ChIJj8tVrVYp3YARLgccks4YSIE",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:12.983+00:00"
+    "updated_at": "2026-05-10T11:04:12.983+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "491fce6c-d5bb-4106-af11-15ba5d2da0dd",
@@ -2205,7 +2300,8 @@
     "photo_url": null,
     "google_place_id": "ChIJkUPmCn41DogROsmKIRufHBw",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:46.83+00:00"
+    "updated_at": "2026-05-10T11:08:46.83+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "493ae0e5-2650-42c3-8de3-19e55197c785",
@@ -2228,7 +2324,8 @@
     "photo_url": null,
     "google_place_id": "ChIJpfIlTrivD4gR-DCk43kSCmQ",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:20.16+00:00"
+    "updated_at": "2026-05-10T11:04:20.16+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "49c2454a-d77c-400d-9d08-698dbe2e80d8",
@@ -2251,7 +2348,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ6_yey_bBj4ARuEIA9vpQPCk",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "4a188410-aa8f-4a0c-8873-ac5781b19f53",
@@ -2274,7 +2372,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=restaurant&id=4a188410-aa8f-4a0c-8873-ac5781b19f53&v=80b247b3-77d3-4161-a923-db6afe7108ec",
     "google_place_id": "ChIJn7BQZDpt54gROcZ8LpCDfSY",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-14T04:46:14.569361+00:00"
+    "updated_at": "2026-09-14T04:46:14.569361+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "4a333036-f280-4f78-a5b4-5c8751304300",
@@ -2297,7 +2396,8 @@
     "photo_url": null,
     "google_place_id": "ChIJL0g7bCO6D4gRYz_UbNT75-g",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:16.777+00:00"
+    "updated_at": "2026-05-10T11:04:16.777+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "4a8dfa25-8d0b-4ca7-ac44-f24937e48435",
@@ -2320,7 +2420,8 @@
     "photo_url": null,
     "google_place_id": "ChIJE9dGxD3Hj4ARnw5pVwqoc08",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:37.693+00:00"
+    "updated_at": "2026-05-10T11:07:37.693+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "4a90495a-3e50-44d5-9d59-03c8032eecac",
@@ -2343,7 +2444,8 @@
     "photo_url": null,
     "google_place_id": "ChIJy9xeJHRHO4gRw1ApeiPcCgs",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:48.798+00:00"
+    "updated_at": "2026-05-10T11:08:48.798+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "4aa91750-0ad8-42c7-9dca-9568d850acc2",
@@ -2366,7 +2468,8 @@
     "photo_url": null,
     "google_place_id": "ChIJvUzqEIjDt4kR-0gGXcP1luk",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:49.129+00:00"
+    "updated_at": "2026-05-10T11:08:49.129+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "4c363d90-e8ab-4f0c-9944-1166dbd93159",
@@ -2389,7 +2492,8 @@
     "photo_url": null,
     "google_place_id": "ChIJwfDQ9dK3D4gRJfvaMMjBVgc",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:20.422+00:00"
+    "updated_at": "2026-05-10T11:04:20.422+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "4c8d7da3-f421-44c4-ae94-0d4dfaf6ca03",
@@ -2412,7 +2516,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ_xKPp3tTDogRButCVDr2Zbo",
     "created_at": "2026-08-14T02:43:13.528457+00:00",
-    "updated_at": null
+    "updated_at": null,
+    "certifier": "HFSAA"
   },
   {
     "id": "4d310dd3-7e87-43e4-a10a-7687784cf30f",
@@ -2435,7 +2540,8 @@
     "photo_url": null,
     "google_place_id": "ChIJkRBegHR_wokR5yjRJ6zM2Gk",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "4d59b480-2f7e-489a-918d-6175c0da85a7",
@@ -2458,7 +2564,8 @@
     "photo_url": null,
     "google_place_id": "ChIJURi2MMqtD4gRB6sgGJUpQIw",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:52.822+00:00"
+    "updated_at": "2026-05-10T11:08:52.822+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "4d873b4f-14eb-4a4e-97c8-497d3adc95fc",
@@ -2481,7 +2588,8 @@
     "photo_url": null,
     "google_place_id": "ChIJqTsJYwq3xokRfQTPqrb5o6I",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "4eabc6d3-65d5-4bdb-b333-27cb30bd30a1",
@@ -2504,7 +2612,8 @@
     "photo_url": null,
     "google_place_id": "ChIJc0dd43J5hYARVoIXJx2R2eU",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "50796ba5-9523-4c7f-a74a-465b4d03f0e1",
@@ -2527,7 +2636,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ85aDTUpawokRxyqHxTnodLI",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:27.401+00:00"
+    "updated_at": "2026-05-10T11:05:27.401+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "50950e11-a884-4553-85ac-2ba6595b9b75",
@@ -2550,7 +2660,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=restaurant&id=50950e11-a884-4553-85ac-2ba6595b9b75&v=0287f1fc-ae16-41b6-a804-51d9c071d181",
     "google_place_id": "ChIJwVS4vB2B3YgRrPaC5mKSERI",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "50c3e091-334f-47e4-9be4-1521de3af3c8",
@@ -2573,7 +2684,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ91FeqrQtDogRTx5j_3nDTUg",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "528b1fa4-2de5-4d84-a332-94ebf69d01b3",
@@ -2596,7 +2708,8 @@
     "photo_url": null,
     "google_place_id": "ChIJO0P9OsMRD4gRu0_co4x7Xjc",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "532592f4-bad4-40de-add5-2e66b74cf4dc",
@@ -2619,7 +2732,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ20DfsonHj4ARUk9tDyi-zlo",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "551aaeac-1837-4e91-abb9-d672ab295ea9",
@@ -2642,7 +2756,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ3Xtt6KSjxokRsgCx8Mh0Y0U",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:50.11+00:00"
+    "updated_at": "2026-05-10T11:08:50.11+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "563e2bd2-de97-402a-8497-e1da899ccfe1",
@@ -2665,7 +2780,8 @@
     "photo_url": null,
     "google_place_id": "ChIJj_Y6bGWvD4gRyboTY6eofAA",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:10:05.331+00:00"
+    "updated_at": "2026-05-10T11:10:05.331+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "56a09bf8-5f5a-44e3-b93e-973f2b323e27",
@@ -2688,7 +2804,8 @@
     "photo_url": null,
     "google_place_id": "ChIJdxX_hMOlxokRarF0i25KaWM",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "57b61070-7ef7-47ff-b96c-a334cb01c74f",
@@ -2711,7 +2828,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ5RhztNlNDogRcYA50SFVig8",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:10:05.885+00:00"
+    "updated_at": "2026-05-10T11:10:05.885+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "592ce1ec-154a-4dda-8421-80856d9ccc03",
@@ -2734,7 +2852,8 @@
     "photo_url": null,
     "google_place_id": "ChIJS2bsJACtD4gRAInpWslELxw",
     "created_at": "2026-07-17T02:19:21.41022+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "5ab2325f-98f7-4f0d-9eef-aef7640a5fab",
@@ -2757,7 +2876,8 @@
     "photo_url": null,
     "google_place_id": "ChIJSYRpYnRTO4gRJxllqjNX8_o",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:13.327+00:00"
+    "updated_at": "2026-05-10T11:04:13.327+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "5ad9df25-2ec5-4862-860d-33083af794be",
@@ -2780,7 +2900,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=restaurant&id=5ad9df25-2ec5-4862-860d-33083af794be&v=a3f31525-a5fe-48f3-a53f-260d87b8138d",
     "google_place_id": "ChIJtV3nfj7PD4gR-6w2yrYB_QY",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-10-03T22:05:42.929177+00:00"
+    "updated_at": "2026-10-03T22:05:42.929177+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "5b2f9f20-1ec6-4f65-ab7e-77bb1629476b",
@@ -2803,7 +2924,8 @@
     "photo_url": null,
     "google_place_id": "ChIJB4yjLiVjwokRu4Nl1nMNgXc",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:49.702+00:00"
+    "updated_at": "2026-05-10T11:08:49.702+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "5b960e74-e96d-483e-84e6-37dc7630a927",
@@ -2826,7 +2948,8 @@
     "photo_url": null,
     "google_place_id": "ChIJCbrFRMchm4AREmo7WKkFMgc",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-05-10T11:08:45.746+00:00"
+    "updated_at": "2026-05-10T11:08:45.746+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "5cd58c53-89ca-4408-aaf8-b12fe44a6968",
@@ -2849,7 +2972,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ66MCZJ5XDogRBL_2E09KWPQ",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "5d0db7fb-4c86-400a-98d5-bdf8ae19fbca",
@@ -2872,7 +2996,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=restaurant&id=5d0db7fb-4c86-400a-98d5-bdf8ae19fbca&v=1e1100be-1897-4551-ab45-85d61e8f8707",
     "google_place_id": "ChIJjTZo5fPJwogRGQPuMy2CU6E",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "5d2c211c-afcc-4e82-8f47-3aa2d5ad8732",
@@ -2895,7 +3020,8 @@
     "photo_url": null,
     "google_place_id": "ChIJuZezLgCRD4gRmorZuTJauc4",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:19.51+00:00"
+    "updated_at": "2026-05-10T11:04:19.51+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "5e57b9c8-b306-4ce0-97b1-e5e1912b4a86",
@@ -2918,7 +3044,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ1dxObTxU2YARlfJdqLYdSNM",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:50.728+00:00"
+    "updated_at": "2026-05-10T11:08:50.728+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "5f4aa95e-6abd-4b5e-9598-dfe474c3cee7",
@@ -2941,7 +3068,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ3Vroa73Nj4ARsps3eMgHYK4",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:39.198+00:00"
+    "updated_at": "2026-05-10T11:07:39.198+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "5f74a79c-b564-4743-9672-411de3ede538",
@@ -2964,7 +3092,8 @@
     "photo_url": null,
     "google_place_id": "ChIJadp-Y6lNDogRek3JOYnyzeA",
     "created_at": "2026-08-16T15:55:33.320987+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "601ccf77-932c-4f60-a1da-54d13c3a09a4",
@@ -2987,7 +3116,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ8yTeHt3RD4gRcp78W9afWPg",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:56.669+00:00"
+    "updated_at": "2026-05-10T11:07:56.669+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "605d4be9-e5cf-4abe-b7bf-5ec941aec480",
@@ -3010,7 +3140,8 @@
     "photo_url": null,
     "google_place_id": "ChIJsfxttmlZDogRv6nzmmOZnqY",
     "created_at": "2026-08-16T15:53:35.141338+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "62ac4199-8440-4b90-a5d0-1b68a08939ae",
@@ -3033,7 +3164,8 @@
     "photo_url": null,
     "google_place_id": "ChIJx-UI727PJIgRT6wY8aseFos",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:11.336+00:00"
+    "updated_at": "2026-05-10T11:04:11.336+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "630714d7-8e50-44cd-9e03-38558663d83d",
@@ -3056,7 +3188,8 @@
     "photo_url": null,
     "google_place_id": "ChIJye3NWVW_j4ARjLHt3Yvm_eo",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:51.131+00:00"
+    "updated_at": "2026-05-10T11:08:51.131+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "637346c4-9000-46b6-89ad-7ce0909c8583",
@@ -3079,7 +3212,8 @@
     "photo_url": null,
     "google_place_id": "ChIJE0u91WTZJIgRXO9cv9f49nU",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:48.715+00:00"
+    "updated_at": "2026-05-10T11:08:48.715+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "6398d531-2a1d-4eec-b3dd-897df99fa685",
@@ -3102,7 +3236,8 @@
     "photo_url": null,
     "google_place_id": "ChIJox2HltCfj4ARsp2XkCl7VP4",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:46.249+00:00"
+    "updated_at": "2026-05-10T11:07:46.249+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "63a201e7-dae1-4539-b1ab-789235768b4b",
@@ -3125,7 +3260,8 @@
     "photo_url": null,
     "google_place_id": "ChIJO6_KKcwfyIkRLC04Kupgi38",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:18.552+00:00"
+    "updated_at": "2026-05-10T11:05:18.552+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "64a00f1e-6cc7-4ab0-a683-7af6e52b8683",
@@ -3148,7 +3284,8 @@
     "photo_url": null,
     "google_place_id": "ChIJv9cA3DdTDogRaa3R7KZg8WY",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:46.744+00:00"
+    "updated_at": "2026-05-10T11:02:46.744+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "64ebda48-ebb5-4fb0-aff0-394abb465992",
@@ -3171,7 +3308,8 @@
     "photo_url": null,
     "google_place_id": "ChIJw-W2pTVckFQRyx5MKnlxNdo",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-05-10T11:08:43.813+00:00"
+    "updated_at": "2026-05-10T11:08:43.813+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "668b4c99-f311-4a9d-adc0-d1dbe3c5d15c",
@@ -3194,7 +3332,8 @@
     "photo_url": null,
     "google_place_id": "ChIJDUSlfAf3DogRMxmBygxa3o8",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:42.875+00:00"
+    "updated_at": "2026-05-10T11:02:42.875+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "6796a4ef-674b-4b0f-a9e6-7f5b2eea4e2d",
@@ -3217,7 +3356,8 @@
     "photo_url": null,
     "google_place_id": "ChIJG0SQLjq3j4AROHNPgzjKKUw",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "680dfebc-fbef-44b6-ba05-bcfe0685d979",
@@ -3240,7 +3380,8 @@
     "photo_url": null,
     "google_place_id": "ChIJIUD86ooPkFQR3eDK_r0VNV0",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-05-10T11:08:44.214+00:00"
+    "updated_at": "2026-05-10T11:08:44.214+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "68a1d92a-51c3-4afb-8870-eced60307e54",
@@ -3263,7 +3404,8 @@
     "photo_url": null,
     "google_place_id": "ChIJCeSMUAB7wokRxxjH9IxAAO8",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:15.132+00:00"
+    "updated_at": "2026-05-10T11:05:15.132+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "69251103-0c42-47b6-b1b8-843c16a8d66c",
@@ -3286,7 +3428,8 @@
     "photo_url": null,
     "google_place_id": "ChIJY55CqPLRmoARYbzNlpSCnds",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "695622d1-cd2f-49aa-9107-de7a7768b4ae",
@@ -3309,7 +3452,8 @@
     "photo_url": null,
     "google_place_id": "ChIJXew4hhvHj4ARjZ3H0wJsGQE",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "6ce8b6bf-8057-4054-9dbb-90ebd4800234",
@@ -3332,7 +3476,8 @@
     "photo_url": null,
     "google_place_id": "ChIJx4QCltbRD4gRu-QaEh2oriw",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:12.333+00:00"
+    "updated_at": "2026-05-10T11:04:12.333+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "6d0cef4d-2b71-4453-bd57-d7ac58d69546",
@@ -3355,7 +3500,8 @@
     "photo_url": null,
     "google_place_id": "ChIJd5UkViS0woARFYG3bmYCN28",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:08.951+00:00"
+    "updated_at": "2026-05-10T11:04:08.951+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "6d25681a-a83f-4d0d-8ecc-6fdf1f440b23",
@@ -3378,7 +3524,8 @@
     "photo_url": null,
     "google_place_id": "ChIJUWyn8ZGAhYARsDiKBF6wt_s",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:47.502+00:00"
+    "updated_at": "2026-05-10T11:07:47.502+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "6d8d2740-8039-4610-be12-4fc2f5545203",
@@ -3401,7 +3548,8 @@
     "photo_url": null,
     "google_place_id": "ChIJeQZLgpL_24ARBE1K4_0J-ZU",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:45.614+00:00"
+    "updated_at": "2026-05-10T11:07:45.614+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "6e49c5d8-6fbc-4b06-a1d7-097664527cd8",
@@ -3424,7 +3572,8 @@
     "photo_url": null,
     "google_place_id": "ChIJw6zD5MOpD4gRaWKl1RX0c3Y",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:56.18+00:00"
+    "updated_at": "2026-05-10T11:07:56.18+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "6e6e0c50-7928-4634-8485-823d9b9fa6e4",
@@ -3447,7 +3596,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=meat_market&id=6e6e0c50-7928-4634-8485-823d9b9fa6e4&v=f9a8bf34-200d-4062-bc89-62f332b1e303",
     "google_place_id": "ChIJ-Zx610ZjwokRaWYBhfNJ_kU",
     "created_at": "2026-09-19T00:54:12.788553+00:00",
-    "updated_at": "2026-09-19T00:54:13.80598+00:00"
+    "updated_at": "2026-09-19T00:54:13.80598+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "6ed9ef6a-cbef-407c-81d7-dba671986b39",
@@ -3470,7 +3620,8 @@
     "photo_url": null,
     "google_place_id": "ChIJMahqdwAp6IkRf0tJJljSwUI",
     "created_at": "2026-08-13T14:07:45.903504+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "711cde86-dcd1-4dd8-a3ee-bdb858e9bda8",
@@ -3493,7 +3644,8 @@
     "photo_url": null,
     "google_place_id": "ChIJk8e9RgCBj4ARwyxX6NRe128",
     "created_at": "2026-08-17T04:00:20.173897+00:00",
-    "updated_at": null
+    "updated_at": null,
+    "certifier": "HFSAA"
   },
   {
     "id": "7165272b-3624-4c80-aebe-c06e494eb21c",
@@ -3516,7 +3668,8 @@
     "photo_url": null,
     "google_place_id": "ChIJbSx8VzQ_DogRTOJjWpuuPnI",
     "created_at": "2026-05-16T02:17:07.300525+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "72c16ab3-aca8-45bc-a113-0e694a17bdb1",
@@ -3539,7 +3692,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ79t5k0rRJIgRRITCVaULudA",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "73bda19e-2563-425e-beb7-6624242cc379",
@@ -3562,7 +3716,8 @@
     "photo_url": null,
     "google_place_id": "ChIJZ6czG39SDogRqnZInIKyTOk",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:45.767+00:00"
+    "updated_at": "2026-05-10T11:02:45.767+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "741de42d-c902-4a7f-a3ad-6f8a4476750d",
@@ -3585,7 +3740,8 @@
     "photo_url": null,
     "google_place_id": "ChIJtdEhn43HxokRKtlRA-Osnn8",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:48.788+00:00"
+    "updated_at": "2026-05-10T11:07:48.788+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "74b81125-e9da-48f2-b5e5-13b120bea5d8",
@@ -3608,7 +3764,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ5X5KNP_HD4gR88p3IdmmY_0",
     "created_at": "2026-08-22T01:45:52.170004+00:00",
-    "updated_at": null
+    "updated_at": null,
+    "certifier": "HFSAA"
   },
   {
     "id": "763d32fd-1a42-4c58-8254-0953a628126f",
@@ -3631,7 +3788,8 @@
     "photo_url": null,
     "google_place_id": "ChIJM6tpTgD5DogRPFL_6dqUNs4",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:49.532+00:00"
+    "updated_at": "2026-05-10T11:02:49.532+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "7834f9ac-e352-4313-8864-6bf82e04f60f",
@@ -3654,7 +3812,8 @@
     "photo_url": null,
     "google_place_id": "ChIJtwaX9nBTDogRQ9TNNuyKZDo",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:10:05.191+00:00"
+    "updated_at": "2026-05-10T11:10:05.191+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "784094a0-d7de-4778-acdb-c5af58721cea",
@@ -3677,7 +3836,8 @@
     "photo_url": null,
     "google_place_id": "ChIJG3HS3JGAhYAR32ZPyYKjlIc",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:51.317+00:00"
+    "updated_at": "2026-05-10T11:08:51.317+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "7a12e1bc-eacc-4b92-96f2-07d27522c596",
@@ -3700,7 +3860,8 @@
     "photo_url": null,
     "google_place_id": "ChIJIWTa-1O_j4ARGL-SBKDmbSY",
     "created_at": "2026-09-10T03:10:57.70025+00:00",
-    "updated_at": null
+    "updated_at": null,
+    "certifier": "HFSAA"
   },
   {
     "id": "7a3f6b43-bc5d-468d-8e67-a597be129ee7",
@@ -3723,7 +3884,8 @@
     "photo_url": null,
     "google_place_id": "ChIJC-gL2sLRD4gRirqqczWhjDQ",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:23.449+00:00"
+    "updated_at": "2026-05-10T11:04:23.449+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "7a6154f2-04c8-4a47-a5e9-a84a385f9ad0",
@@ -3746,7 +3908,8 @@
     "photo_url": null,
     "google_place_id": "ChIJjZID4MUZyIkRQIx5aPKuedQ",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:27.723+00:00"
+    "updated_at": "2026-05-10T11:05:27.723+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "7acfc6bb-0b9a-48e4-815d-cd3e0ba1147d",
@@ -3769,7 +3932,8 @@
     "photo_url": null,
     "google_place_id": "ChIJz7U9rEH_j4ARMGa37H8e_aY",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "7b8e9427-e0de-4643-a1f5-1537f0f8e715",
@@ -3792,7 +3956,8 @@
     "photo_url": null,
     "google_place_id": "ChIJH-zEEdhZwokRNTlWo0OePMw",
     "created_at": "2026-11-24T19:47:55.117155+00:00",
-    "updated_at": null
+    "updated_at": null,
+    "certifier": "HFSAA"
   },
   {
     "id": "7e124eb2-ff72-47d1-aa15-6b7d8a2e5f15",
@@ -3815,7 +3980,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ2cwJOLquD4gRgwyg-k3pjpY",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "7e58587b-8113-4226-b202-391fe8b6ee55",
@@ -3838,7 +4004,8 @@
     "photo_url": null,
     "google_place_id": "ChIJn5AK0idTDogRO4G1Zjr_0Nw",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:47.657+00:00"
+    "updated_at": "2026-05-10T11:02:47.657+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "7eda1c83-c178-48e1-9eac-b72837c4a0dd",
@@ -3861,7 +4028,8 @@
     "photo_url": null,
     "google_place_id": "ChIJm1wu9pYt3YAR0btulQas1oQ",
     "created_at": "2026-10-03T19:36:22.207639+00:00",
-    "updated_at": null
+    "updated_at": null,
+    "certifier": "HFSAA"
   },
   {
     "id": "7f15a24d-b511-4f25-829a-e3456f226f5d",
@@ -3884,7 +4052,8 @@
     "photo_url": null,
     "google_place_id": "ChIJjd5X2vS7j4ARiNBqvB7e3B0",
     "created_at": "2026-09-10T03:17:25.778275+00:00",
-    "updated_at": null
+    "updated_at": null,
+    "certifier": "HFSAA"
   },
   {
     "id": "7fad569e-1ecd-403b-ba19-da071a8d4aaf",
@@ -3907,7 +4076,8 @@
     "photo_url": null,
     "google_place_id": "ChIJvf7mrR3FJIgRm594Aa8nW_k",
     "created_at": "2026-08-13T14:35:57.744127+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "80faa1b6-c7d8-4fcc-ac2b-f398135f39e4",
@@ -3930,7 +4100,8 @@
     "photo_url": null,
     "google_place_id": "ChIJObb8BaA5xIkROW9hW0bH4wY",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:50.282+00:00"
+    "updated_at": "2026-05-10T11:08:50.282+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "81dad6ee-8109-44f7-ae98-dc90ade1e53c",
@@ -3953,7 +4124,8 @@
     "photo_url": null,
     "google_place_id": "ChIJbaNwUp2Vj4ARFcM2b23F41k",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:40.209+00:00"
+    "updated_at": "2026-05-10T11:07:40.209+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "8264fe22-04d2-418d-a1a0-223bda380030",
@@ -3976,7 +4148,8 @@
     "photo_url": null,
     "google_place_id": "ChIJvS10RA_Nj4ARGKYVSyyB_2U",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:50.314+00:00"
+    "updated_at": "2026-05-10T11:07:50.314+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "82acf036-3b24-4c2b-8857-51ad7cfe2268",
@@ -3999,7 +4172,8 @@
     "photo_url": null,
     "google_place_id": "ChIJM1aD12vht4kRlZHXMxcxeCQ",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:20.815+00:00"
+    "updated_at": "2026-05-10T11:05:20.815+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "8425397e-781b-41bc-a035-d4f7d1563c78",
@@ -4022,7 +4196,8 @@
     "photo_url": null,
     "google_place_id": "ChIJHwWvUaVtkFQRef7hKkN7r9w",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-05-10T11:08:51.842+00:00"
+    "updated_at": "2026-05-10T11:08:51.842+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "84f187d2-0cc7-4bda-a5e7-85c4d01a0fbb",
@@ -4045,7 +4220,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ5TDOFgAzw4ARVn7HkqA8d2o",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "86120404-47de-479d-8d15-101c3d2c04a5",
@@ -4068,7 +4244,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=restaurant&id=86120404-47de-479d-8d15-101c3d2c04a5&v=1bfedaeb-e3c7-41d1-a4d4-47fd75772486",
     "google_place_id": "ChIJq2KH8gSzt4kRIud4gNKszyk",
     "created_at": "2026-11-28T05:34:31.7091+00:00",
-    "updated_at": "2026-11-28T05:34:34.192076+00:00"
+    "updated_at": "2026-11-28T05:34:34.192076+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "86623fb0-d7da-4ade-8d9c-2f63b2c4df91",
@@ -4091,7 +4268,8 @@
     "photo_url": null,
     "google_place_id": "ChIJp0hcO2C9D4gRdWOnU1Wgq5w",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "897a40ce-91eb-4ce2-9126-a23f045ab7ab",
@@ -4114,7 +4292,8 @@
     "photo_url": null,
     "google_place_id": "ChIJtc91rJFZwokRq9vKKclGw4c",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:19.836+00:00"
+    "updated_at": "2026-05-10T11:05:19.836+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "8a720b34-8845-463e-b56c-04b1c998e303",
@@ -4137,7 +4316,8 @@
     "photo_url": null,
     "google_place_id": "ChIJx9uhimov3YAR53oCTKv0Uuk",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:22.67+00:00"
+    "updated_at": "2026-05-10T11:05:22.67+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "8cc0c609-66bc-4508-bac3-5009398aa48e",
@@ -4160,7 +4340,8 @@
     "photo_url": null,
     "google_place_id": "ChIJgdioI95gwokR3xIrq1ttIOM",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "8cd5f743-1119-4628-a91c-0b722b9fe46a",
@@ -4183,7 +4364,8 @@
     "photo_url": null,
     "google_place_id": "ChIJo8jSQ5FZwokRlGRarIiTh3k",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "8df1bf74-d797-458c-aa94-5cb0a3e6172f",
@@ -4206,7 +4388,8 @@
     "photo_url": null,
     "google_place_id": "ChIJC0stFr_ft4kRXjZ91iHAdGo",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:49.295+00:00"
+    "updated_at": "2026-05-10T11:08:49.295+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "8e597ad3-f8ff-43ab-bd4e-81cbd523d026",
@@ -4229,7 +4412,8 @@
     "photo_url": null,
     "google_place_id": null,
     "created_at": "2026-09-30T16:07:50.719586+00:00",
-    "updated_at": null
+    "updated_at": null,
+    "certifier": "HFSAA"
   },
   {
     "id": "8e67da86-6add-4823-a1ad-49a2d6ad9d8f",
@@ -4252,7 +4436,8 @@
     "photo_url": null,
     "google_place_id": "ChIJYZ8BwjL3DogRh4pW9rj7cTE",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:48.577+00:00"
+    "updated_at": "2026-05-10T11:02:48.577+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "8eac2ed9-7c60-4b67-8b27-bfd0d64e7095",
@@ -4275,7 +4460,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=meat_market&id=8eac2ed9-7c60-4b67-8b27-bfd0d64e7095&v=4ce1442e-b84a-43fe-a0dd-0a2c022518d9",
     "google_place_id": "ChIJFSrI53nB2YgRulfcBsNd1sw",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-09-14T04:57:01.943182+00:00"
+    "updated_at": "2026-09-14T04:57:01.943182+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "8ed11b96-e747-422d-a5f7-a858b99af647",
@@ -4298,7 +4484,8 @@
     "photo_url": null,
     "google_place_id": "ChIJk1VdZQAZTIYR2hScWLk-YHg",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-05-10T11:08:44.093+00:00"
+    "updated_at": "2026-05-10T11:08:44.093+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "9020c63f-c864-45db-aed8-001b4984287f",
@@ -4321,7 +4508,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=meat_market&id=9020c63f-c864-45db-aed8-001b4984287f&v=794df7a4-493c-4f01-b586-11aa42f31314",
     "google_place_id": "ChIJuecllB6E3YgRSYV2N4GfFew",
     "created_at": "2026-10-27T21:50:58.437768+00:00",
-    "updated_at": "2026-10-29T20:39:27.155966+00:00"
+    "updated_at": "2026-10-29T20:39:27.155966+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "908d7094-2e22-40fe-b4b0-19e57f511276",
@@ -4344,7 +4532,8 @@
     "photo_url": null,
     "google_place_id": "ChIJaZ3VxT3324ARU-bticSZts8",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:50.933+00:00"
+    "updated_at": "2026-05-10T11:07:50.933+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "91703930-012a-4031-a102-34f115890738",
@@ -4367,7 +4556,8 @@
     "photo_url": null,
     "google_place_id": "ChIJyzYe5R-IwokRC__K-Cc5sH0",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:19.456+00:00"
+    "updated_at": "2026-05-10T11:05:19.456+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "93ca6651-3cb0-4eef-98a5-fffcdf279052",
@@ -4390,7 +4580,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ57rmA6JbDogR2X1eHIUh_3w",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:48.266+00:00"
+    "updated_at": "2026-05-10T11:02:48.266+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "93cb99dd-d31b-42c5-aaa5-cb5fe4542e74",
@@ -4413,7 +4604,8 @@
     "photo_url": null,
     "google_place_id": "ChIJazp53_OTOIgRQPpkjjBYRhY",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-05-10T11:08:45.496+00:00"
+    "updated_at": "2026-05-10T11:08:45.496+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "940c59cf-e013-4290-b06e-f855fa5745cb",
@@ -4436,7 +4628,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=restaurant&id=940c59cf-e013-4290-b06e-f855fa5745cb&v=b6b3f3a1-92b1-4531-a883-195e62c1e6a5",
     "google_place_id": "ChIJpxavrgOH3YgRSFeBiveblMY",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-14T04:49:09.425516+00:00"
+    "updated_at": "2026-09-14T04:49:09.425516+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "95406704-3c0f-4de3-96ef-bd90b8ec14f3",
@@ -4459,7 +4652,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ1V4qaT_JD4gR7GpFgrI-CxA",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:10:44.045+00:00"
+    "updated_at": "2026-05-10T11:10:44.045+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "9667e835-37c1-42e7-baa6-52eddad6e484",
@@ -4482,7 +4676,8 @@
     "photo_url": null,
     "google_place_id": "ChIJrz1tkpy_j4ARj9_8CL_50AU",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:36.111+00:00"
+    "updated_at": "2026-05-10T11:07:36.111+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "9775534b-0c35-4353-a30c-8c31e3b70972",
@@ -4505,7 +4700,8 @@
     "photo_url": null,
     "google_place_id": "ChIJrdhz8jor6IkR2ccxXzYTGGY",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:20.476+00:00"
+    "updated_at": "2026-05-10T11:05:20.476+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "99bbd958-4baf-4ff4-911a-059267bd230e",
@@ -4528,7 +4724,8 @@
     "photo_url": null,
     "google_place_id": "ChIJnyukPdGxD4gR7SQtj0V8JIQ",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:21.821+00:00"
+    "updated_at": "2026-05-10T11:04:21.821+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "99cdfae1-ddba-47af-ade7-431353f86710",
@@ -4551,7 +4748,8 @@
     "photo_url": null,
     "google_place_id": "ChIJNZQbT4-sD4gR1GuYPaJs1og",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:10:05.734+00:00"
+    "updated_at": "2026-05-10T11:10:05.734+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "9ac7f634-b21f-49ee-8ec0-d680c6e08e7b",
@@ -4574,7 +4772,8 @@
     "photo_url": null,
     "google_place_id": "ChIJoVkOZx3DJIgRFERS3g8PxDM",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:14.57+00:00"
+    "updated_at": "2026-05-10T11:04:14.57+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "9b47b256-2991-498c-b330-2ef779c50ea1",
@@ -4597,7 +4796,8 @@
     "photo_url": null,
     "google_place_id": "ChIJsbPOc1-7D4gRq-fuwhtMu_Y",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "9bfb1ffb-376b-4a0c-8894-96cdc5f2208b",
@@ -4620,7 +4820,8 @@
     "photo_url": null,
     "google_place_id": "ChIJXemvtJJhwokR1rR1vx6F8SA",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:16.249+00:00"
+    "updated_at": "2026-05-10T11:05:16.249+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "9c6e923e-bcc6-4b57-b42d-4975ed77ced1",
@@ -4643,7 +4844,8 @@
     "photo_url": null,
     "google_place_id": "ChIJj-PX4tzRD4gRp_Fjvnf3Aw4",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:48.636+00:00"
+    "updated_at": "2026-05-10T11:08:48.636+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "9d33f419-8d75-4363-a503-2717d8619ac5",
@@ -4666,7 +4868,8 @@
     "photo_url": null,
     "google_place_id": "ChIJi2xeXondt4kRyCOgY5dcZq0",
     "created_at": "2026-12-01T20:21:39.25241+00:00",
-    "updated_at": null
+    "updated_at": null,
+    "certifier": "HFSAA"
   },
   {
     "id": "9d7c1151-53bb-402f-bad2-80d0a1535491",
@@ -4689,7 +4892,8 @@
     "photo_url": null,
     "google_place_id": "ChIJi5_7tbTID4gR9hVFpWuPPVw",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:56.427+00:00"
+    "updated_at": "2026-05-10T11:07:56.427+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "9dbc1854-14b1-4c67-a014-b76d545a521e",
@@ -4712,7 +4916,8 @@
     "photo_url": null,
     "google_place_id": "ChIJaybey60tDogR2dN-k0yX0Nw",
     "created_at": "2026-08-13T14:29:10.669814+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "9deb398e-9758-4fea-a397-b502d173481b",
@@ -4735,7 +4940,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ_2y1bpbJD4gRstgAq1iPx3E",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:22.114+00:00"
+    "updated_at": "2026-05-10T11:04:22.114+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "9e1ebeb0-5ea5-4c2c-a2f5-c553081c3319",
@@ -4758,7 +4964,8 @@
     "photo_url": null,
     "google_place_id": "ChIJhRmPZABNDogR8qeKP5TvyQU",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:42.262+00:00"
+    "updated_at": "2026-05-10T11:02:42.262+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "9fb944b6-f340-4c6b-9a75-3ca36b1f64d5",
@@ -4781,7 +4988,8 @@
     "photo_url": null,
     "google_place_id": "ChIJhwvl2aX1wokR7LCkOg-113I",
     "created_at": "2026-08-13T14:10:20.252771+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "a10f8804-5370-4cb7-aa7d-77df0b4d1242",
@@ -4804,7 +5012,8 @@
     "photo_url": null,
     "google_place_id": "ChIJdS-3d5GpD4gRzeqt-4XjRXE",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:49.823+00:00"
+    "updated_at": "2026-05-10T11:02:49.823+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "a1308fc8-15aa-4687-9d59-3cef2e9ad581",
@@ -4827,7 +5036,8 @@
     "photo_url": null,
     "google_place_id": "ChIJSbD5h4JPDogRO-ezx2w0FdI",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:40.71+00:00"
+    "updated_at": "2026-05-10T11:02:40.71+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "a1a0b1f7-daa6-40f0-a3fc-700ed1112f87",
@@ -4850,7 +5060,8 @@
     "photo_url": null,
     "google_place_id": "ChIJw1CXcHFfwokRuH0u-8xnBLc",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:49.864+00:00"
+    "updated_at": "2026-05-10T11:08:49.864+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "a32b3a9a-a80c-42f6-a2d3-8ba6d2712a4c",
@@ -4873,7 +5084,8 @@
     "photo_url": null,
     "google_place_id": "ChIJWwKeiJ5fhYARQJDqMGRNqC0",
     "created_at": "2026-08-17T04:15:11.533279+00:00",
-    "updated_at": null
+    "updated_at": null,
+    "certifier": "HFSAA"
   },
   {
     "id": "a3806d1a-501a-4dae-bcfe-a84a3354eb21",
@@ -4896,7 +5108,8 @@
     "photo_url": null,
     "google_place_id": "ChIJYXGWBryoD4gRjhkPYzXIMzE",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:10:04.849+00:00"
+    "updated_at": "2026-05-10T11:10:04.849+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "a5acd253-f9b9-4838-99cc-4f26503a0186",
@@ -4919,7 +5132,8 @@
     "photo_url": null,
     "google_place_id": "ChIJFUhf-SBZDogRptFy6CRzerE",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:46.989+00:00"
+    "updated_at": "2026-05-10T11:08:46.989+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "a5fa2881-c55b-4deb-8983-3eb9062e7e63",
@@ -4942,7 +5156,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ_6uFvlhSDogR7E2CjxEu1Zc",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:52.576+00:00"
+    "updated_at": "2026-05-10T11:08:52.576+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "a60973a7-8aac-44e8-b1c6-c884dcf006d4",
@@ -4965,7 +5180,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ-7wc3abBj4ARgBZw8W8kqoQ",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:40.527+00:00"
+    "updated_at": "2026-05-10T11:07:40.527+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "a659dd13-810c-4de0-8144-8b6f9fcad616",
@@ -4988,7 +5204,8 @@
     "photo_url": null,
     "google_place_id": "ChIJhVh5MkH1DogRRYXwaadSm0s",
     "created_at": "2026-06-16T20:54:32.312984+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "a8a0e842-8206-4591-88b2-8673e6fff94e",
@@ -5011,7 +5228,8 @@
     "photo_url": null,
     "google_place_id": "ChIJT0LpAoRSDogR5o6ki5bivAA",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:15.818+00:00"
+    "updated_at": "2026-05-10T11:04:15.818+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "a8ff4414-a01d-4bad-ad9a-fc5aaa90b951",
@@ -5034,7 +5252,8 @@
     "photo_url": null,
     "google_place_id": "ChIJY907ewBTDogRTv8S8_-dVy4",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:46.749+00:00"
+    "updated_at": "2026-05-10T11:08:46.749+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "aa6d17f7-ad22-46bf-8af1-8e162f612855",
@@ -5057,7 +5276,8 @@
     "photo_url": null,
     "google_place_id": "ChIJeRdNExsH3IARg1m6eZr2rg4",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:47.214+00:00"
+    "updated_at": "2026-05-10T11:07:47.214+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "aae260d7-7765-4b77-b927-362784f8bd5c",
@@ -5080,7 +5300,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ9877YwDBj4AR4gdQBY0BnPs",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "ab4a1ac5-9840-42a8-99e3-17350f61a0d5",
@@ -5103,7 +5324,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ36rD5MOpD4gRlnmSk2pfySM",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "ac903b23-284c-43a7-b2dd-5a30b81e896b",
@@ -5126,7 +5348,8 @@
     "photo_url": null,
     "google_place_id": "ChIJC3No2AD5j4ARZskizG_fHbQ",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:41.222+00:00"
+    "updated_at": "2026-05-10T11:07:41.222+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "add83d44-791a-4878-bcc0-714ec6a46cd7",
@@ -5149,7 +5372,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=restaurant&id=add83d44-791a-4878-bcc0-714ec6a46cd7&v=b90eda2a-6c6b-4983-96ec-7b04a74fadc3",
     "google_place_id": "ChIJp7DZ4wP5DogRcVNyG9pZfzc",
     "created_at": "2026-10-29T23:33:28.291349+00:00",
-    "updated_at": "2026-10-29T23:35:21.00828+00:00"
+    "updated_at": "2026-10-29T23:35:21.00828+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "ae92c1ea-4e28-440d-b76c-1b5dcd9ac857",
@@ -5172,7 +5396,8 @@
     "photo_url": null,
     "google_place_id": "ChIJmXg9C1T624ARNVKznxWo_0M",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:10:44.156+00:00"
+    "updated_at": "2026-05-10T11:10:44.156+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "ae9c4ddb-9f16-4c53-ae61-a2c9532df5cb",
@@ -5195,7 +5420,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ1b8sxv1NDogR4rTn4dkG9d4",
     "created_at": "2026-08-14T02:42:01.791204+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "aebd4dac-2e4b-4842-a717-3b80b2e2745b",
@@ -5218,7 +5444,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=restaurant&id=aebd4dac-2e4b-4842-a717-3b80b2e2745b&v=c5f29357-8ecf-4479-8a49-e03ee61c016a",
     "google_place_id": "ChIJOabwtSbRJIgR827MfPBJ608",
     "created_at": "2026-09-17T19:04:14.490969+00:00",
-    "updated_at": "2026-09-17T19:04:15.074087+00:00"
+    "updated_at": "2026-09-17T19:04:15.074087+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "afd48d5b-cc44-46ed-849b-4d445b8e1fc0",
@@ -5241,7 +5468,8 @@
     "photo_url": null,
     "google_place_id": "ChIJPbKTqu6Vj4ARXY_Odu3bzN4",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:44.585+00:00"
+    "updated_at": "2026-05-10T11:07:44.585+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "b03e9a72-2691-4749-b80e-db924c4fd371",
@@ -5264,7 +5492,8 @@
     "photo_url": null,
     "google_place_id": "ChIJX1Nm6frGxokRgTJu5u8HXTY",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "b0c576ef-67ab-46a0-82da-4379a3ba5ee2",
@@ -5287,7 +5516,8 @@
     "photo_url": null,
     "google_place_id": "ChIJP9MJHgUtDogReLT1DELTSm4",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:13.653+00:00"
+    "updated_at": "2026-05-10T11:04:13.653+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "b2116181-fa2a-411a-8401-3355cc2cd497",
@@ -5310,7 +5540,8 @@
     "photo_url": null,
     "google_place_id": "ChIJB8TjhadNDogRWxp5RTLmVD0",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:52.165+00:00"
+    "updated_at": "2026-05-10T11:08:52.165+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "b29e08b6-2fb5-44fe-8f56-f0fada2569a1",
@@ -5333,7 +5564,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ4cLm4OO3D4gR1DeQT9Iub78",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:56.345+00:00"
+    "updated_at": "2026-05-10T11:07:56.345+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "b78b6897-c27b-46e0-b72b-66caeb0b4f78",
@@ -5356,7 +5588,8 @@
     "photo_url": null,
     "google_place_id": "ChIJU8q_sgRBkFQRa16uZDjihAk",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "b812b06c-c8b1-4c5f-bc3b-bd405984cb23",
@@ -5379,7 +5612,8 @@
     "photo_url": null,
     "google_place_id": "ChIJM0LA7hj5DogROIT7J-7BsLI",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:48.259+00:00"
+    "updated_at": "2026-05-10T11:08:48.259+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "b88b977e-90fd-4e0b-9b5b-50e649067683",
@@ -5402,7 +5636,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ17OiEDrJD4gRSVlI5ghGd5M",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:47.41+00:00"
+    "updated_at": "2026-05-10T11:08:47.41+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "b8919a52-2dd7-4503-a29a-5bf9486504d2",
@@ -5425,7 +5660,8 @@
     "photo_url": null,
     "google_place_id": "ChIJjabyDc0fyIkRI3HUH668pcM",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:22.976+00:00"
+    "updated_at": "2026-05-10T11:05:22.976+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "b9682846-53ad-4d8f-804a-6dcba6870ca4",
@@ -5448,7 +5684,8 @@
     "photo_url": null,
     "google_place_id": "ChIJoWZtr6pRDogRwdVzKNvlqB0",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:48.431+00:00"
+    "updated_at": "2026-05-10T11:08:48.431+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "ba6b1333-9dbe-40d5-b57e-19a003942882",
@@ -5471,7 +5708,8 @@
     "photo_url": null,
     "google_place_id": "ChIJh8bNXJ5NDogRbx6VGMY9VkU",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "bb7324cf-4fbd-46dc-b9be-492e7c24d8dd",
@@ -5494,7 +5732,8 @@
     "photo_url": null,
     "google_place_id": "ChIJp8JaVtm3j4ARjy_tfXeBnkY",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:50.855+00:00"
+    "updated_at": "2026-05-10T11:08:50.855+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "bb9ccc1d-fbeb-447b-8259-f30327170be8",
@@ -5517,7 +5756,8 @@
     "photo_url": null,
     "google_place_id": "ChIJNWxKDHKzD4gRrEGBuy5ZS20",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:10:06.019+00:00"
+    "updated_at": "2026-05-10T11:10:06.019+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "bbc376b0-005e-4cb1-8032-a8f5f6580176",
@@ -5540,7 +5780,8 @@
     "photo_url": null,
     "google_place_id": "ChIJc5PBtkvHj4ARPw8c_oJ2ug8",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:44.222+00:00"
+    "updated_at": "2026-05-10T11:07:44.222+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "bbd461fd-b24e-4663-8faf-55e742c7074b",
@@ -5563,7 +5804,8 @@
     "photo_url": null,
     "google_place_id": "ChIJy9xeJHRHO4gRw1ApeiPcCgs",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:11.013+00:00"
+    "updated_at": "2026-05-10T11:04:11.013+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "bbde8d98-208e-4a46-bb43-95834ed51e70",
@@ -5586,7 +5828,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=meat_market&id=bbde8d98-208e-4a46-bb43-95834ed51e70&v=ed0ccf82-9a16-4e1e-98f7-094266581a1b",
     "google_place_id": "ChIJTWKhksRp54gRRXxZPeml5tw",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-14T04:52:10.778278+00:00"
+    "updated_at": "2026-09-14T04:52:10.778278+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "bd67c363-3294-4c05-aba0-9f828caa43e9",
@@ -5609,7 +5852,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ11FHxb7524AR8DdlCVht8UI",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:50.634+00:00"
+    "updated_at": "2026-05-10T11:08:50.634+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "bdfae12b-e633-4295-94c1-a81e1b42b684",
@@ -5632,7 +5876,8 @@
     "photo_url": null,
     "google_place_id": "ChIJL_XPcapNDogR2dPkH6VbpMU",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "be472174-c5d8-4465-afa7-219644fa7e14",
@@ -5655,7 +5900,8 @@
     "photo_url": null,
     "google_place_id": "ChIJBUXYpr7wDogR9CRrrY2UR2Y",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:43.721+00:00"
+    "updated_at": "2026-05-10T11:02:43.721+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "bee2ed62-5cc9-4d89-9ab0-bdec4894102e",
@@ -5678,7 +5924,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=restaurant&id=bee2ed62-5cc9-4d89-9ab0-bdec4894102e&v=23d6bb13-a258-4d26-b82b-844020901708",
     "google_place_id": "ChIJMSFsHJ7RJIgR72g8dWiHRlE",
     "created_at": "2026-11-11T18:13:57.698698+00:00",
-    "updated_at": "2026-11-11T18:13:59.067027+00:00"
+    "updated_at": "2026-11-11T18:13:59.067027+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "c2ed4e23-acaf-4f8b-8d31-3aff20eca98f",
@@ -5701,7 +5948,8 @@
     "photo_url": null,
     "google_place_id": "ChIJC5k9XABNDogRU3LrvKjJzGU",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "c3fd92ab-0d44-4598-bc24-ddf53b811a17",
@@ -5724,7 +5972,8 @@
     "photo_url": null,
     "google_place_id": "ChIJT-25DRrPD4gRA2JOGazN2_8",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:13.932+00:00"
+    "updated_at": "2026-05-10T11:04:13.932+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "c47974ef-5283-4bee-9677-fa1ad11c5e03",
@@ -5747,7 +5996,8 @@
     "photo_url": null,
     "google_place_id": "ChIJrbsbHGNSDogR_ap4x9FBJwo",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:41.627+00:00"
+    "updated_at": "2026-05-10T11:02:41.627+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "c685a31d-ab2e-41e7-9f65-9329737ed6ef",
@@ -5770,7 +6020,8 @@
     "photo_url": null,
     "google_place_id": "ChIJu39X-LcH3IAR82zDQIRTw2M",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:44.944+00:00"
+    "updated_at": "2026-05-10T11:07:44.944+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "c6d3b616-b8f6-44ae-8a0f-240fd8c3534b",
@@ -5793,7 +6044,8 @@
     "photo_url": null,
     "google_place_id": null,
     "created_at": "2026-08-01T00:16:13.871397+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "c9657763-f429-4cb3-a9b0-fe31b8462c0b",
@@ -5816,7 +6068,8 @@
     "photo_url": null,
     "google_place_id": "ChIJq4zVUQgr6IkRKzrzJSwRz0k",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:49.62+00:00"
+    "updated_at": "2026-05-10T11:08:49.62+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "c9b18421-a5ee-46bf-aa35-1f85d1c53f28",
@@ -5839,7 +6092,8 @@
     "photo_url": null,
     "google_place_id": "ChIJXzI36XW_j4ARKbk9N-m_y3U",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:40.917+00:00"
+    "updated_at": "2026-05-10T11:07:40.917+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "c9bd046b-2840-4862-acaf-58e7741c932b",
@@ -5862,7 +6116,8 @@
     "photo_url": null,
     "google_place_id": "ChIJt5APqb3iDogR7OUAlRu-27I",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:45.448+00:00"
+    "updated_at": "2026-05-10T11:02:45.448+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "cab8f2e1-1e6a-4cf9-abc3-4e6924edc071",
@@ -5885,7 +6140,8 @@
     "photo_url": null,
     "google_place_id": "ChIJC3No2AD5j4ARZskizG_fHbQ",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:51.486+00:00"
+    "updated_at": "2026-05-10T11:08:51.486+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "ccc1c9d9-addc-4780-ad30-7cf262c75a30",
@@ -5908,7 +6164,8 @@
     "photo_url": null,
     "google_place_id": "ChIJK3sGDtjIj4ARe1I67FEJ1Gc",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:39.859+00:00"
+    "updated_at": "2026-05-10T11:07:39.859+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "ce20ea4e-9a45-4cb1-9a30-938a345c2001",
@@ -5931,7 +6188,8 @@
     "photo_url": null,
     "google_place_id": "ChIJNUgA6I3Bj4ARxPQ144ry7Mg",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "d0e2947c-ac43-4e97-b0d3-0ff321a2cba6",
@@ -5954,7 +6212,8 @@
     "photo_url": null,
     "google_place_id": "ChIJwbrKoA9mtokRZ03_CC3c9bo",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-05-10T11:08:45.953+00:00"
+    "updated_at": "2026-05-10T11:08:45.953+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "d172a87b-e6eb-42c4-8e55-4c19ba0b8ff9",
@@ -5977,7 +6236,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ_VLPp1lHtokRyaokOFM2s-w",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-05-10T11:08:43.662+00:00"
+    "updated_at": "2026-05-10T11:08:43.662+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "d213fe37-af48-4356-b5c1-6b6b8d3a6ef2",
@@ -6000,7 +6260,8 @@
     "photo_url": null,
     "google_place_id": "ChIJsU3sti-xD4gRKOd6E4UnvmA",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:15.214+00:00"
+    "updated_at": "2026-05-10T11:04:15.214+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "d34116e4-3a94-4417-91ff-bc5f1be9d36e",
@@ -6023,7 +6284,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ4_Pnc8AeyIkR1P60a0gezXg",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:49.046+00:00"
+    "updated_at": "2026-05-10T11:08:49.046+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "d4aaa225-357c-4b08-b6b5-9013aaff1bf2",
@@ -6046,7 +6308,8 @@
     "photo_url": null,
     "google_place_id": "ChIJX0rNtfFMDogRfuvavOWs9IE",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:38.775+00:00"
+    "updated_at": "2026-05-10T11:02:38.775+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "d538395e-a7df-46e7-9584-dfc71ee911c5",
@@ -6069,7 +6332,8 @@
     "photo_url": null,
     "google_place_id": "ChIJu4kv_YxgwokR8DAwHyqNMiM",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "d67ec33c-907c-42c3-bf6c-61fcd9c1e5da",
@@ -6092,7 +6356,8 @@
     "photo_url": null,
     "google_place_id": "ChIJgR9g5_kFD4gRlCIARX3ilL0",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "d686e944-1ac0-48ba-b00a-61bb6bba7700",
@@ -6115,7 +6380,8 @@
     "photo_url": null,
     "google_place_id": "ChIJKcA2gIdjwokRY3l4XcLsCSQ",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:49.459+00:00"
+    "updated_at": "2026-05-10T11:08:49.459+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "d784dfd9-0a7a-4b65-9187-7d56932fee69",
@@ -6138,7 +6404,8 @@
     "photo_url": null,
     "google_place_id": "ChIJM_GIAwCtD4gRpNkWsDhk3u0",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:17.332+00:00"
+    "updated_at": "2026-05-10T11:04:17.332+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "d8fbdf8f-091c-4f85-9aee-0506a54216a4",
@@ -6161,7 +6428,8 @@
     "photo_url": null,
     "google_place_id": "ChIJx1gR4TRbwokRJWLu0onw6Cw",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:14.777+00:00"
+    "updated_at": "2026-05-10T11:05:14.777+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "da386567-9a86-4adc-82c8-f49fe2e22f18",
@@ -6184,7 +6452,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ9WzeyYsnm4ARSknq8Hf_0ic",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-05-10T11:08:44.356+00:00"
+    "updated_at": "2026-05-10T11:08:44.356+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "da65834a-1ef1-4ddf-b0d5-623aa830be4f",
@@ -6207,7 +6476,8 @@
     "photo_url": null,
     "google_place_id": "ChIJhX0F3T8_tokRPRSxT1ET7uk",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-05-10T11:08:45.116+00:00"
+    "updated_at": "2026-05-10T11:08:45.116+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "da750299-06a2-42e9-823f-8e53a53ae266",
@@ -6230,7 +6500,8 @@
     "photo_url": null,
     "google_place_id": "ChIJv4Til3K7woARQMIc6Ql_SiY",
     "created_at": "2026-09-08T17:11:38.351126+00:00",
-    "updated_at": null
+    "updated_at": null,
+    "certifier": "HFSAA"
   },
   {
     "id": "db8523bc-4ad6-4bcd-8f18-6725080fc3fe",
@@ -6253,7 +6524,8 @@
     "photo_url": null,
     "google_place_id": "ChIJk-U3egDRD4gRywB5lh7Ss-Y",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:18.945+00:00"
+    "updated_at": "2026-05-10T11:04:18.945+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "dc59ab3a-fe17-40c3-92cf-7e0babceef38",
@@ -6276,7 +6548,8 @@
     "photo_url": null,
     "google_place_id": "ChIJlwYTby4VkFQRGw6U95yDTac",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-05-10T11:08:45.241+00:00"
+    "updated_at": "2026-05-10T11:08:45.241+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "dd0de525-d3cd-43ad-8423-6bdde0e80764",
@@ -6299,7 +6572,8 @@
     "photo_url": null,
     "google_place_id": "ChIJY6JFknxhwokRyl86XgATYCY",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:49.782+00:00"
+    "updated_at": "2026-05-10T11:08:49.782+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "dd16d484-2607-406a-8346-6723d76f7cf1",
@@ -6322,7 +6596,8 @@
     "photo_url": null,
     "google_place_id": "ChIJB4fBdAO3D4gRrOif3cFV8RA",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:04:18.067+00:00"
+    "updated_at": "2026-05-10T11:04:18.067+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "dd9f2778-96ac-4f01-b493-9766b6d587c5",
@@ -6345,7 +6620,8 @@
     "photo_url": null,
     "google_place_id": "ChIJB5Rfvc3Lj4ARdYNBEuFMXSU",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:36.885+00:00"
+    "updated_at": "2026-05-10T11:07:36.885+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "dde1a3d2-5539-4c32-84b5-fddee4999e6a",
@@ -6368,7 +6644,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=meat_market&id=dde1a3d2-5539-4c32-84b5-fddee4999e6a&v=a3f77dab-5e06-45d9-9b6e-2d88e83aa22f",
     "google_place_id": "ChIJGWN7Cj9y54gRp0fDQzENtIg",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-14T04:52:37.758681+00:00"
+    "updated_at": "2026-09-14T04:52:37.758681+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "decd0e85-df4f-4de5-b078-7bf856e089ca",
@@ -6391,7 +6668,8 @@
     "photo_url": null,
     "google_place_id": "ChIJR1NRa-YfyIkR83Ih8mG1wmQ",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "e0aa64d9-c1e3-44bb-b5d2-8bfe04838fa8",
@@ -6414,7 +6692,8 @@
     "photo_url": null,
     "google_place_id": "ChIJhReda3FZ2YARyFeBsFwPn6E",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:49.99+00:00"
+    "updated_at": "2026-05-10T11:07:49.99+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "e1634f77-c4d4-498e-a8ee-e49921244e44",
@@ -6437,7 +6716,8 @@
     "photo_url": null,
     "google_place_id": "ChIJcYtCsgk3DogRvjhdwzwdPmU",
     "created_at": "2026-08-13T14:27:26.611911+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "e4a5343b-78f6-4b96-869e-084f519d66c3",
@@ -6460,7 +6740,8 @@
     "photo_url": null,
     "google_place_id": "ChIJxQB8uaGBwokRW_rrSB6AwhI",
     "created_at": "2026-11-24T19:47:19.694584+00:00",
-    "updated_at": null
+    "updated_at": null,
+    "certifier": "HFSAA"
   },
   {
     "id": "e4a81303-84f2-40e6-8fee-f9d415509c11",
@@ -6483,7 +6764,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=restaurant&id=e4a81303-84f2-40e6-8fee-f9d415509c11&v=7d6372d0-fe2c-4c15-8424-7c474a2259dd",
     "google_place_id": "ChIJ25vfVXkTBYgRKmLxqQpVZJE",
     "created_at": "2026-09-15T16:19:52.746878+00:00",
-    "updated_at": "2026-09-23T23:39:54.006793+00:00"
+    "updated_at": "2026-09-23T23:39:54.006793+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "e527506b-68de-43d5-872f-46f0ccb3c467",
@@ -6506,7 +6788,8 @@
     "photo_url": null,
     "google_place_id": "ChIJKx7DgsNFDogRfwdke-QbTKM",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:47.834+00:00"
+    "updated_at": "2026-05-10T11:08:47.834+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "e5600e9f-feff-4b30-8a10-03b378f14482",
@@ -6529,7 +6812,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ_VCmYYyBhYARrjs3ZsGMOC0",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:39.568+00:00"
+    "updated_at": "2026-05-10T11:07:39.568+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "e5831b46-2732-4b35-b43f-0503d13b9fa9",
@@ -6552,7 +6836,8 @@
     "photo_url": null,
     "google_place_id": "ChIJObb8BaA5xIkROW9hW0bH4wY",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:28.098+00:00"
+    "updated_at": "2026-05-10T11:05:28.098+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "e58d5a87-dcee-4835-92c0-4a6fdd82bb5d",
@@ -6575,7 +6860,8 @@
     "photo_url": null,
     "google_place_id": "ChIJERonsRRTDogRfaKkUpvM1Rk",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:47.754+00:00"
+    "updated_at": "2026-05-10T11:08:47.754+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "e7da3924-ca86-4aec-9504-860cd08df011",
@@ -6598,7 +6884,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ11FHxb7524AR8DdlCVht8UI",
     "created_at": "2026-08-13T14:18:30.711167+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "e7e11947-c22e-4610-9e27-4a0b039ce3ee",
@@ -6621,7 +6908,8 @@
     "photo_url": null,
     "google_place_id": "ChIJb1wfmH3Hj4ARj6WwKt1cUwQ",
     "created_at": "2026-11-12T05:52:35.85255+00:00",
-    "updated_at": null
+    "updated_at": null,
+    "certifier": "HFSAA"
   },
   {
     "id": "e8d6f8a1-ca46-4e70-b77f-c6fd6e1555e4",
@@ -6644,7 +6932,8 @@
     "photo_url": null,
     "google_place_id": "ChIJYycqTVZNDogRxahuTsJgcbc",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:44.874+00:00"
+    "updated_at": "2026-05-10T11:02:44.874+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "e919309f-5613-44cf-880d-42427619528a",
@@ -6667,7 +6956,8 @@
     "photo_url": null,
     "google_place_id": "ChIJyQWiXwD524AR6fvRqNJQbXs",
     "created_at": "2026-07-29T16:49:25.878+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "e9af9477-4df2-4ecf-9c39-c9da18c8495a",
@@ -6690,7 +6980,8 @@
     "photo_url": null,
     "google_place_id": "ChIJQxWTUmTFJIgR7MEmLeQhxZ8",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "e9fdf74c-5fb5-45c7-b799-a5b76866f4cb",
@@ -6713,7 +7004,8 @@
     "photo_url": null,
     "google_place_id": "ChIJofBjBu2Vj4ARcJleiamqRRw",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:51.582+00:00"
+    "updated_at": "2026-05-10T11:08:51.582+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "ea1a9aad-5e87-429a-8cf9-482340d7bd5c",
@@ -6736,7 +7028,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ64xG0J1NDogRUw0IJrOe-2E",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "eb332dd9-9d3f-4267-94da-538efba283b4",
@@ -6759,7 +7052,8 @@
     "photo_url": null,
     "google_place_id": "ChIJdZBOq0Ut3YARJLdcGu-Babw",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "eb3393a0-8869-49b5-aa8f-86fa9a97c317",
@@ -6782,7 +7076,8 @@
     "photo_url": null,
     "google_place_id": "ChIJfVsI3Bg_DogRd8_2nIVrmkE",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:47.915+00:00"
+    "updated_at": "2026-05-10T11:08:47.915+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "ebdc75a7-0199-4bfe-8bd9-6a7470362edf",
@@ -6805,7 +7100,8 @@
     "photo_url": null,
     "google_place_id": "ChIJi1WM21FNDogRGWPfvb7ZUMU",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:43.455+00:00"
+    "updated_at": "2026-05-10T11:02:43.455+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "ecdabda6-dabe-4f5c-b078-4913430b657f",
@@ -6828,7 +7124,8 @@
     "photo_url": "https://pmolfcjxryccsisyhhwm.supabase.co/functions/v1/public-storefront-image?type=restaurant&id=ecdabda6-dabe-4f5c-b078-4913430b657f&v=0f12ee44-8d0a-41f9-8bfb-a9f422cd6c84",
     "google_place_id": "ChIJDW58VwCB3YgRv67AGGz3Jk4",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-11-13T07:22:31.453851+00:00"
+    "updated_at": "2026-11-13T07:22:31.453851+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "ed190c3a-95a6-4132-833e-ff5b35b2e46f",
@@ -6851,7 +7148,8 @@
     "photo_url": null,
     "google_place_id": "ChIJF36DCbxW2YARVqn0cRO_RoQ",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "ed8a6024-3d83-48ff-9edb-1d1435c5ce2d",
@@ -6874,7 +7172,8 @@
     "photo_url": null,
     "google_place_id": "ChIJc4kVFJlSDogREypV4xYJ9sI",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:47.34+00:00"
+    "updated_at": "2026-05-10T11:02:47.34+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "edb9cbea-02f6-4244-b38b-cb6f2f2ded7d",
@@ -6897,7 +7196,8 @@
     "photo_url": null,
     "google_place_id": "ChIJgZtzUBf5DogRbfF_52KvJfQ",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:43.158+00:00"
+    "updated_at": "2026-05-10T11:02:43.158+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "eecc13db-4d33-4e3d-a2bf-a50e9a6f6e9f",
@@ -6920,7 +7220,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ15Pt-I3Mj4ARIeqqBvY1CdY",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "f1fecf9e-3bf6-4afc-aea1-f7052e859835",
@@ -6943,7 +7244,8 @@
     "photo_url": null,
     "google_place_id": "ChIJwcZtSSjp3IARBdujyJnqRsM",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:24.756+00:00"
+    "updated_at": "2026-05-10T11:05:24.756+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "f3f3cfa5-4485-43a3-a3df-b13120fe9d53",
@@ -6966,7 +7268,8 @@
     "photo_url": null,
     "google_place_id": "ChIJO0qCA7c5DogREmZfeWDIxCk",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "f4528d87-d215-46b0-8cef-0916a73f051b",
@@ -6989,7 +7292,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ61S0I6WsD4gRwnGSqU0obUo",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:08:52.492+00:00"
+    "updated_at": "2026-05-10T11:08:52.492+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "f590d3b1-2c01-40ba-98f7-3a3f5088958e",
@@ -7012,7 +7316,8 @@
     "photo_url": null,
     "google_place_id": "ChIJZcd7cnGhxokRQkCXpN6RqrA",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:12.052+00:00"
+    "updated_at": "2026-05-10T11:05:12.052+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "f6bf4125-0378-4b34-90cd-fd7872f32308",
@@ -7035,7 +7340,8 @@
     "photo_url": null,
     "google_place_id": "ChIJocm6Arcp3YARrOOurh6mJHc",
     "created_at": "2026-09-08T17:16:13.898177+00:00",
-    "updated_at": null
+    "updated_at": null,
+    "certifier": "HFSAA"
   },
   {
     "id": "f7504775-0ef0-4240-aa39-e7d1381c2a21",
@@ -7058,7 +7364,8 @@
     "photo_url": null,
     "google_place_id": "ChIJK7IlM59XDogRW9-9xMf0rAQ",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:02:49.177+00:00"
+    "updated_at": "2026-05-10T11:02:49.177+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "f8f800a3-472e-4ba0-b599-73962cefbaf4",
@@ -7081,7 +7388,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ6xH9fdi3wogRWJWD7l6ZqYw",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-05-10T11:08:45.648+00:00"
+    "updated_at": "2026-05-10T11:08:45.648+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "f96ad60a-bf14-4f56-8183-2d87a59447fa",
@@ -7104,7 +7412,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ48lp7W0ID4gRIE5A_3lTMmA",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:10:05.453+00:00"
+    "updated_at": "2026-05-10T11:10:05.453+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "fa21cc0a-3faf-425a-b249-f1e9f34c0d6a",
@@ -7127,7 +7436,8 @@
     "photo_url": null,
     "google_place_id": "ChIJr7o_p-EtDogR1k5B-bf-Tn8",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "faa42ca6-0222-4a94-a152-242600324e3c",
@@ -7150,7 +7460,8 @@
     "photo_url": null,
     "google_place_id": "ChIJfTF_ub8q6IkRFzwqB17YIj4",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:17.217+00:00"
+    "updated_at": "2026-05-10T11:05:17.217+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "fb1c732e-d132-4de0-8b53-7e5a735f5ab1",
@@ -7173,7 +7484,8 @@
     "photo_url": null,
     "google_place_id": "ChIJG7t1Ez7BxokRXWsKb9w8xQ8",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:12.484+00:00"
+    "updated_at": "2026-05-10T11:05:12.484+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "fbc79318-9523-4e76-88ad-4f1a2632eca2",
@@ -7196,7 +7508,8 @@
     "photo_url": null,
     "google_place_id": "ChIJpZdrdknWmoARGsPzxYrmbC0",
     "created_at": "2026-05-09T23:17:33.629865+00:00",
-    "updated_at": "2026-05-10T11:08:44.878+00:00"
+    "updated_at": "2026-05-10T11:08:44.878+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "fc3c092a-6774-484c-bf39-8a20a525628e",
@@ -7219,7 +7532,8 @@
     "photo_url": null,
     "google_place_id": "ChIJseo9ZbMtDogR_tiNgwplyoY",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-09-18T02:16:05.32987+00:00"
+    "updated_at": "2026-09-18T02:16:05.32987+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "fcc0054a-cd14-4edf-a26f-370baa2a9376",
@@ -7242,7 +7556,8 @@
     "photo_url": null,
     "google_place_id": "ChIJLTyKNzKBwokRdwYZS0_fsTg",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:18.841+00:00"
+    "updated_at": "2026-05-10T11:05:18.841+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "fd3a17de-fd2f-42ba-98d6-971a00dd8a65",
@@ -7265,7 +7580,8 @@
     "photo_url": null,
     "google_place_id": "ChIJDfkPeTeTj4AR123BovaUGo8",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:45.321+00:00"
+    "updated_at": "2026-05-10T11:07:45.321+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "fd681e42-fed4-4bbe-a66f-a77461c8bf6b",
@@ -7288,7 +7604,8 @@
     "photo_url": null,
     "google_place_id": "ChIJ0wjq9AFFwokRM3ULYsGTTps",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:05:27.076+00:00"
+    "updated_at": "2026-05-10T11:05:27.076+00:00",
+    "certifier": "HFSAA"
   },
   {
     "id": "fdafb02e-6608-4fce-8866-a9b3369963d0",
@@ -7311,6 +7628,7 @@
     "photo_url": null,
     "google_place_id": "ChIJ0x3lW_R_24AReos9PzJmYYE",
     "created_at": "2026-05-09T23:31:16.573907+00:00",
-    "updated_at": "2026-05-10T11:07:46.54+00:00"
+    "updated_at": "2026-05-10T11:07:46.54+00:00",
+    "certifier": "HFSAA"
   }
 ]
