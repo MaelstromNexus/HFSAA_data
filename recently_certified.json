@@ -15,7 +15,11 @@
     "certification_date": "2026-12-01",
     "revocation_date": null,
     "created_at": "2026-12-01T20:21:39.25241+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 39.098082,
+    "longitude": -76.854981,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "7603eb46-ebdd-48a0-a5b8-60aa735d4e29",
@@ -33,7 +37,11 @@
     "certification_date": "2026-11-24",
     "revocation_date": null,
     "created_at": "2026-11-28T05:34:31.7091+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 38.854415,
+    "longitude": -77.135463,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "576d97de-1319-4d3a-9fe6-a765dd64b8a0",
@@ -51,7 +59,11 @@
     "certification_date": "2026-11-24",
     "revocation_date": null,
     "created_at": "2026-11-24T19:47:55.117155+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 40.722481,
+    "longitude": -73.989109,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "74ad5242-6932-4b49-808b-83cbf530c066",
@@ -69,7 +81,11 @@
     "certification_date": "2026-11-24",
     "revocation_date": null,
     "created_at": "2026-11-24T19:47:19.694584+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 40.741549,
+    "longitude": -73.497044,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "65ab3f76-9724-4593-b25a-45f0b4b05c6c",
@@ -87,7 +103,11 @@
     "certification_date": "2026-11-18",
     "revocation_date": null,
     "created_at": "2026-11-18T04:00:38.07919+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 33.872628,
+    "longitude": -118.343448,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "range_interpolation"
   },
   {
     "id": "e063bd51-82aa-4c13-9b2c-3fdde61687c7",
@@ -105,7 +125,11 @@
     "certification_date": "2026-11-18",
     "revocation_date": null,
     "created_at": "2026-11-18T04:15:12.093777+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 33.860476,
+    "longitude": -118.082689,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "3cbd67e8-35ba-463f-a94b-d255a7d21410",
@@ -123,7 +147,11 @@
     "certification_date": "2026-11-17",
     "revocation_date": null,
     "created_at": "2026-11-17T18:04:46.514421+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 33.872646,
+    "longitude": -118.334215,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "range_interpolation"
   },
   {
     "id": "68e34283-738e-420f-b267-96269ea21fa9",
@@ -141,7 +169,11 @@
     "certification_date": "2026-11-12",
     "revocation_date": null,
     "created_at": "2026-11-12T05:52:35.85255+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 37.533164,
+    "longitude": -121.958646,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "d068e52f-859f-412d-8a91-cd6af14bf975",
@@ -159,7 +191,11 @@
     "certification_date": "2026-11-11",
     "revocation_date": null,
     "created_at": "2026-11-11T18:13:57.698698+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 42.485353,
+    "longitude": -83.007222,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "3756b400-fd82-4aef-9c49-9b5e5661fa4b",
@@ -177,7 +213,11 @@
     "certification_date": "2026-11-07",
     "revocation_date": null,
     "created_at": "2026-11-07T22:29:18.21063+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 42.035996,
+    "longitude": -87.941192,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "18d1ce2e-678a-4af6-b68c-5e8931c24dac",
@@ -195,7 +235,11 @@
     "certification_date": "2026-11-07",
     "revocation_date": null,
     "created_at": "2026-11-07T22:33:56.808999+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 41.708154,
+    "longitude": -88.203794,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "3667c4ba-17d6-4c75-a383-ab8c507c2d95",
@@ -213,7 +257,11 @@
     "certification_date": "2026-10-29",
     "revocation_date": null,
     "created_at": "2026-10-29T23:33:41.982943+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 41.788865,
+    "longitude": -88.204998,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "e0f6e945-6b4d-4011-a577-f3011222310b",
@@ -231,7 +279,11 @@
     "certification_date": "2026-10-29",
     "revocation_date": null,
     "created_at": "2026-10-29T16:52:09.349392+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 28.304967,
+    "longitude": -81.410489,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "22015d33-683e-48ef-8358-46ae6162f693",
@@ -249,7 +301,11 @@
     "certification_date": "2026-10-27",
     "revocation_date": null,
     "created_at": "2026-10-28T02:34:49.789503+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 41.861308,
+    "longitude": -87.976284,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "6758522b-c62e-4e91-bc3f-81e35977e4fc",
@@ -267,7 +323,11 @@
     "certification_date": "2026-10-04",
     "revocation_date": null,
     "created_at": "2026-10-04T02:39:38.583007+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 33.902665,
+    "longitude": -117.562026,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "range_interpolation"
   },
   {
     "id": "685a7a6c-bfeb-492c-ab25-b336da6aaa5e",
@@ -285,7 +345,11 @@
     "certification_date": "2026-10-01",
     "revocation_date": null,
     "created_at": "2026-10-01T20:46:44.619357+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 43.035998,
+    "longitude": -88.128913,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "range_interpolation"
   },
   {
     "id": "74d1ca67-794e-4fcc-9e83-e709cd420b3c",
@@ -303,7 +367,11 @@
     "certification_date": "2026-09-18",
     "revocation_date": null,
     "created_at": "2026-09-19T00:54:12.788553+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 40.707303,
+    "longitude": -73.690865,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "b3617395-ad26-4d8e-af23-da72b01ee0e8",
@@ -321,7 +389,11 @@
     "certification_date": "2026-09-17",
     "revocation_date": null,
     "created_at": "2026-09-17T19:04:14.490969+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 42.490006,
+    "longitude": -83.007053,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "99f750b3-b917-4e64-bbb7-dc91c06ab4ec",
@@ -339,7 +411,11 @@
     "certification_date": "2026-09-15",
     "revocation_date": null,
     "created_at": "2026-09-15T16:20:31.128235+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 43.035998,
+    "longitude": -88.128913,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "range_interpolation"
   },
   {
     "id": "fad126a2-57f8-4510-ae5c-82eea93be740",
@@ -357,7 +433,11 @@
     "certification_date": "2026-09-15",
     "revocation_date": null,
     "created_at": "2026-09-15T16:19:52.746878+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 42.913523,
+    "longitude": -88.011086,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "640fff49-cc41-4ee0-b025-de5f1fd9dba3",
@@ -375,7 +455,11 @@
     "certification_date": "2026-09-10",
     "revocation_date": null,
     "created_at": "2026-09-10T03:11:12.734569+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 37.562692,
+    "longitude": -122.015089,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "124250e2-1aa6-4afc-af58-dc39e3edc4b9",
@@ -393,7 +477,11 @@
     "certification_date": "2026-09-10",
     "revocation_date": null,
     "created_at": "2026-09-10T03:17:25.778275+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 37.444853,
+    "longitude": -122.16228,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "359f5706-3260-4dc4-9186-40c00109dbc2",
@@ -411,7 +499,11 @@
     "certification_date": "2026-09-08",
     "revocation_date": null,
     "created_at": "2026-09-08T17:11:38.351126+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 34.019334,
+    "longitude": -118.421728,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "a6f11dec-95b9-4156-96a3-93e286b2bb53",
@@ -429,7 +521,11 @@
     "certification_date": "2026-09-08",
     "revocation_date": null,
     "created_at": "2026-09-08T17:16:13.898177+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 33.838427,
+    "longitude": -117.95846,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "fb64f58f-097f-4a8e-b74e-d76d0071ffba",
@@ -447,7 +543,11 @@
     "certification_date": "2026-09-04",
     "revocation_date": null,
     "created_at": "2026-09-04T14:05:02.847193+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 42.549937,
+    "longitude": -83.06752,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "range_interpolation"
   },
   {
     "id": "1beec9b3-2e95-4dfa-bc37-28e11db2d3bc",
@@ -465,7 +565,11 @@
     "certification_date": "2026-08-30",
     "revocation_date": null,
     "created_at": "2026-08-23T05:26:39.489731+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 41.878098,
+    "longitude": -87.625981,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "range_interpolation"
   },
   {
     "id": "ffb2ad70-eadf-4422-adbb-c9026863ff9a",
@@ -483,7 +587,11 @@
     "certification_date": "2026-08-23",
     "revocation_date": null,
     "created_at": "2026-08-23T05:27:31.682232+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 41.860416,
+    "longitude": -88.01901,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "15c9f0c6-8bea-43d3-8f3d-2a5d8ea1df67",
@@ -501,7 +609,11 @@
     "certification_date": "2026-08-22",
     "revocation_date": null,
     "created_at": "2026-08-22T01:45:52.170004+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 42.10038,
+    "longitude": -87.800674,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "e3ee4feb-0559-47a5-aec9-3390f7deb734",
@@ -519,7 +631,11 @@
     "certification_date": "2026-08-17",
     "revocation_date": null,
     "created_at": "2026-08-17T04:00:20.173897+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 37.805812,
+    "longitude": -122.274501,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "range_interpolation"
   },
   {
     "id": "5a3e876e-f2df-4bca-8224-555733b11057",
@@ -537,7 +653,11 @@
     "certification_date": "2026-08-17",
     "revocation_date": null,
     "created_at": "2026-08-17T04:15:11.533279+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 37.96451,
+    "longitude": -121.989458,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "ea24c371-6d1d-49af-ac53-a1a417bf05fc",
@@ -555,7 +675,11 @@
     "certification_date": "2026-08-17",
     "revocation_date": null,
     "created_at": "2026-08-19T16:55:14.059665+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 42.008432,
+    "longitude": -87.689853,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "0bab8c18-997d-4ffb-8cbd-8fb97c7e5387",
@@ -573,7 +697,11 @@
     "certification_date": "2026-08-16",
     "revocation_date": null,
     "created_at": "2026-08-16T15:55:33.320987+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 41.85993,
+    "longitude": -87.97805,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "range_interpolation"
   },
   {
     "id": "d10cd0c8-837b-43f4-824d-0494b038b7d9",
@@ -591,7 +719,11 @@
     "certification_date": "2026-08-16",
     "revocation_date": null,
     "created_at": "2026-08-16T15:53:35.141338+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 41.683135,
+    "longitude": -88.127,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "afd01bfe-7e72-477c-a9ef-4dbcdbcf5771",
@@ -609,7 +741,11 @@
     "certification_date": "2026-08-13",
     "revocation_date": null,
     "created_at": "2026-08-13T14:10:20.252771+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 40.835499,
+    "longitude": -73.855887,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "844b125b-43a8-4b30-a986-351d710e59b0",
@@ -627,7 +763,11 @@
     "certification_date": "2026-08-09",
     "revocation_date": null,
     "created_at": "2026-08-09T19:49:48.271952+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 41.939796,
+    "longitude": -87.651766,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "range_interpolation"
   },
   {
     "id": "ad5f6c52-25d9-4e77-8e4e-4494c810d7dc",
@@ -645,7 +785,11 @@
     "certification_date": "2026-08-01",
     "revocation_date": null,
     "created_at": "2026-08-13T14:35:57.744127+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 42.500167,
+    "longitude": -83.084534,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "e49800cc-153c-415b-88da-3cb0760ef960",
@@ -663,7 +807,11 @@
     "certification_date": "2026-08-01",
     "revocation_date": null,
     "created_at": "2026-08-01T00:16:13.871397+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 39.286618,
+    "longitude": -76.806648,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "c80c58af-e65f-4b72-936b-5f8b58cec568",
@@ -681,7 +829,11 @@
     "certification_date": "2026-07-31",
     "revocation_date": null,
     "created_at": "2026-08-13T14:07:45.903504+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 40.83444,
+    "longitude": -73.378503,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "7eeac588-2fcc-4eec-83a9-bc0c7523efa5",
@@ -699,7 +851,11 @@
     "certification_date": "2026-07-27",
     "revocation_date": null,
     "created_at": "2026-07-29T16:49:25.878+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 32.89501,
+    "longitude": -117.124195,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "9a8ef03f-0c5c-4ace-8ad8-7f8c2efa22c7",
@@ -717,7 +873,11 @@
     "certification_date": "2026-07-22",
     "revocation_date": null,
     "created_at": "2026-08-13T14:12:26.871524+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 38.630418,
+    "longitude": -77.272951,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "5b132d1d-3f67-4b9c-a8f1-b66f0f638b93",
@@ -735,7 +895,11 @@
     "certification_date": "2026-07-15",
     "revocation_date": null,
     "created_at": "2026-08-13T14:18:30.711167+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 32.949442,
+    "longitude": -117.107803,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "cec9e016-9fe0-4394-a466-b0b03a2e88a6",
@@ -753,7 +917,11 @@
     "certification_date": "2026-07-14",
     "revocation_date": null,
     "created_at": "2026-08-14T02:42:01.791204+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 41.860232,
+    "longitude": -87.994887,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "nearest_rooftop_match"
   },
   {
     "id": "fed5c8fa-2ea2-47ee-9948-5b776bff8391",
@@ -771,7 +939,11 @@
     "certification_date": "2026-06-17",
     "revocation_date": null,
     "created_at": "2026-08-13T14:27:26.611911+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 41.752202,
+    "longitude": -87.799435,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   },
   {
     "id": "a7607a6c-0ad6-482a-a7cc-fa962d3c87ce",
@@ -789,6 +961,10 @@
     "certification_date": "2025-01-30",
     "revocation_date": null,
     "created_at": "2026-09-30T16:25:08.787083+00:00",
-    "certifier": "HFSAA"
+    "certifier": "HFSAA",
+    "latitude": 47.675995,
+    "longitude": -122.20846,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop"
   }
 ]
