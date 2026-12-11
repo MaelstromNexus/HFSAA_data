@@ -91,7 +91,8 @@
     "latitude": 43.83647,
     "longitude": -79.5025,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/bell-grain-inc/",
@@ -153,7 +154,8 @@
     "latitude": 45.661527,
     "longitude": -73.512395,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/blaze-burger/",
@@ -191,7 +193,8 @@
     "latitude": 43.639932,
     "longitude": -79.38095,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/canko/",
@@ -224,7 +227,8 @@
     "latitude": 45.565919,
     "longitude": -73.619582,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/chainsmokers-windsor/",
@@ -260,7 +264,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "restaurant"
   },
   {
     "id": "/clucks-kitchen/",
@@ -300,7 +305,8 @@
     "latitude": 43.379586,
     "longitude": -80.299482,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/dspot-yorkdale/",
@@ -340,7 +346,8 @@
     "latitude": 43.733219,
     "longitude": -79.451519,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/fig-olive-bakery/",
@@ -398,7 +405,8 @@
     "latitude": 43.324703,
     "longitude": -79.838578,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/grillados-dixie/",
@@ -437,7 +445,8 @@
     "latitude": 43.64022,
     "longitude": -79.624832,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/afghan-bbq-pizza/",
@@ -466,11 +475,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T16:27:43+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.765129,
     "longitude": -79.191294,
     "coordinates_source": "geocoded",
@@ -507,7 +517,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/boba-shack-cambridge/",
@@ -544,7 +555,8 @@
     "latitude": 43.379586,
     "longitude": -80.299482,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/boba-shack-erin-mills/",
@@ -573,11 +585,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-11-18T00:44:53+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.550821,
     "longitude": -79.689347,
     "coordinates_source": "geocoded",
@@ -610,11 +623,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-11-18T00:45:40+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.577352,
     "longitude": -80.26113,
     "coordinates_source": "geocoded",
@@ -647,11 +661,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-11-18T00:44:31+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.166502,
     "longitude": -79.239534,
     "coordinates_source": "geocoded",
@@ -692,7 +707,8 @@
     "latitude": 43.722722,
     "longitude": -79.287864,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/chachees-chai-cafe-thorncliffe/",
@@ -729,7 +745,8 @@
     "latitude": 43.707847,
     "longitude": -79.343378,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/chainsmoker-urban-barbecue/",
@@ -766,7 +783,8 @@
     "latitude": 43.74427,
     "longitude": -79.301752,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/chick-fiesta-pickering/",
@@ -795,11 +813,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T16:29:42+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/chicken-kitchen-lawrence/",
@@ -828,11 +847,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-11-18T00:30:48+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.760479,
     "longitude": -79.219146,
     "coordinates_source": "geocoded",
@@ -865,11 +885,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T16:23:44+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.842131,
     "longitude": -79.10502,
     "coordinates_source": "geocoded",
@@ -902,11 +923,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-11-18T00:29:15+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.746251,
     "longitude": -79.293003,
     "coordinates_source": "geocoded",
@@ -950,7 +972,8 @@
     "latitude": 43.175725,
     "longitude": -80.232449,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-cambridge/",
@@ -990,7 +1013,8 @@
     "latitude": 43.3983,
     "longitude": -80.325235,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-dessert-cafe-toronto-stockyards/",
@@ -1030,7 +1054,8 @@
     "latitude": 43.667139,
     "longitude": -79.488399,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-dessert-oakville/",
@@ -1070,7 +1095,8 @@
     "latitude": 43.519476,
     "longitude": -79.682525,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-dessert-scarborough-lebovic/",
@@ -1102,11 +1128,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-11-18T00:59:30+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.722851,
     "longitude": -79.289271,
     "coordinates_source": "geocoded",
@@ -1150,7 +1177,8 @@
     "latitude": 43.880188,
     "longitude": -79.024207,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-desserts-ellesmere/",
@@ -1190,7 +1218,8 @@
     "latitude": 43.775729,
     "longitude": -79.235676,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-heartland/",
@@ -1222,11 +1251,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-11-18T01:02:07+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.609165,
     "longitude": -79.698799,
     "coordinates_source": "geocoded",
@@ -1270,7 +1300,8 @@
     "latitude": 45.310547,
     "longitude": -75.909138,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-kitchener/",
@@ -1310,7 +1341,8 @@
     "latitude": 43.420268,
     "longitude": -80.438629,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/dspot-desserts-barrie/",
@@ -1350,7 +1382,8 @@
     "latitude": 44.371533,
     "longitude": -79.67336,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/dspot-desserts-brampton/",
@@ -1382,11 +1415,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-11-18T01:07:01+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.710212,
     "longitude": -79.791489,
     "coordinates_source": "geocoded",
@@ -1430,7 +1464,8 @@
     "latitude": 42.28843,
     "longitude": -83.05984,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/dspot-desserts-erin-mills/",
@@ -1470,7 +1505,8 @@
     "latitude": 43.587998,
     "longitude": -79.741765,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/dspot-desserts-markham/",
@@ -1502,11 +1538,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T15:16:52+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.853432,
     "longitude": -79.257034,
     "coordinates_source": "geocoded",
@@ -1550,7 +1587,8 @@
     "latitude": 43.64022,
     "longitude": -79.624832,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/dspot-desserts-richmond-hill/",
@@ -1582,11 +1620,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T14:36:03+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.926717,
     "longitude": -79.452874,
     "coordinates_source": "geocoded",
@@ -1630,7 +1669,8 @@
     "latitude": 43.217428,
     "longitude": -79.86479,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/dspot-oshawa/",
@@ -1670,7 +1710,8 @@
     "latitude": 43.936667,
     "longitude": -78.855342,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/fortinos-bolton/",
@@ -1699,11 +1740,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T14:48:50+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.871582,
     "longitude": -79.724654,
     "coordinates_source": "geocoded",
@@ -1736,11 +1778,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T01:49:15+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.759974,
     "longitude": -79.73069,
     "coordinates_source": "geocoded",
@@ -1773,11 +1816,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T01:56:51+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.707502,
     "longitude": -79.78238,
     "coordinates_source": "geocoded",
@@ -1810,11 +1854,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T02:01:23+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.683825,
     "longitude": -79.815378,
     "coordinates_source": "geocoded",
@@ -1847,11 +1892,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T01:51:18+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.261354,
     "longitude": -79.889392,
     "coordinates_source": "geocoded",
@@ -1884,11 +1930,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T01:52:53+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.721575,
     "longitude": -79.596043,
     "coordinates_source": "geocoded",
@@ -1921,11 +1968,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T01:53:51+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.255902,
     "longitude": -79.928551,
     "coordinates_source": "geocoded",
@@ -1958,11 +2006,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T16:07:30+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.466922,
     "longitude": -79.745038,
     "coordinates_source": "geocoded",
@@ -1995,11 +2044,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T01:58:00+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/fortinos-vaughan/",
@@ -2028,11 +2078,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T01:59:23+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.84944,
     "longitude": -79.532966,
     "coordinates_source": "geocoded",
@@ -2076,7 +2127,8 @@
     "latitude": 43.401571,
     "longitude": -80.324506,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/jaffys-premium-grill/",
@@ -2105,11 +2157,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T15:34:58+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.598564,
     "longitude": -79.74826,
     "coordinates_source": "geocoded",
@@ -2150,7 +2203,8 @@
     "latitude": 43.519476,
     "longitude": -79.682525,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/kara-mia-ottawa/",
@@ -2179,11 +2233,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-11-18T00:34:06+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 45.398886,
     "longitude": -75.624066,
     "coordinates_source": "geocoded",
@@ -2224,7 +2279,8 @@
     "latitude": 43.853171,
     "longitude": -79.255918,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/karahi-point-waterloo/",
@@ -2253,11 +2309,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T17:38:17+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.49782,
     "longitude": -80.549993,
     "coordinates_source": "geocoded",
@@ -2301,7 +2358,8 @@
     "latitude": 43.671483,
     "longitude": -79.324552,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/lajawab/",
@@ -2331,11 +2389,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T17:14:16+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.745177,
     "longitude": -79.220514,
     "coordinates_source": "geocoded",
@@ -2375,7 +2434,8 @@
     "latitude": 43.637079,
     "longitude": -79.398728,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/mamas-meat-shoppe/",
@@ -2412,7 +2472,8 @@
     "latitude": 42.268535,
     "longitude": -83.025484,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "range_interpolation"
+    "geocode_accuracy": "range_interpolation",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/mini-moes-burgers-scarborough/",
@@ -2442,11 +2503,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T17:26:53+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.744518,
     "longitude": -79.298272,
     "coordinates_source": "geocoded",
@@ -2478,11 +2540,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T14:58:42+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.408459,
     "longitude": -79.805192,
     "coordinates_source": "geocoded",
@@ -2514,11 +2577,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-11-18T00:48:51+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.655082,
     "longitude": -79.380014,
     "coordinates_source": "geocoded",
@@ -2550,11 +2614,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-11-18T00:51:05+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.207813,
     "longitude": -79.889825,
     "coordinates_source": "geocoded",
@@ -2586,11 +2651,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-11-18T00:49:54+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.08174,
     "longitude": -79.08084,
     "coordinates_source": "geocoded",
@@ -2622,11 +2688,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-11-18T00:50:41+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/paramount-fine-foods-union-station/",
@@ -2654,11 +2721,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-11-18T00:47:16+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/paramount-fine-foods-victoria-park-sheppard/",
@@ -2686,11 +2754,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-11-18T00:49:22+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.775612,
     "longitude": -79.32566,
     "coordinates_source": "geocoded",
@@ -2732,7 +2801,8 @@
     "latitude": 43.086106,
     "longitude": -79.084945,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/pizzally-scarborough/",
@@ -2761,11 +2831,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T17:22:35+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.765911,
     "longitude": -79.190802,
     "coordinates_source": "geocoded",
@@ -2806,7 +2877,8 @@
     "latitude": 43.64022,
     "longitude": -79.624832,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/sahib-mandi-grill/",
@@ -2843,7 +2915,8 @@
     "latitude": 43.802254,
     "longitude": -79.49101,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/sobeys-london/",
@@ -2889,7 +2962,8 @@
     "latitude": 42.985422,
     "longitude": -81.291018,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/sobeys-mississauga/",
@@ -2967,11 +3041,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-11-18T00:40:06+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.558532,
     "longitude": -79.74154,
     "coordinates_source": "geocoded",
@@ -3012,7 +3087,8 @@
     "latitude": 43.742634,
     "longitude": -79.698582,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-restaurants/the-kebob/",
@@ -3041,11 +3117,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T15:39:52+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "restaurant",
     "latitude": 43.713215,
     "longitude": -79.633356,
     "coordinates_source": "geocoded",
@@ -3087,7 +3164,8 @@
     "latitude": 43.713215,
     "longitude": -79.633356,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/hma-certified-stores/al-kabeer-halal-meat-inc/",
@@ -3124,7 +3202,8 @@
     "latitude": 43.725593,
     "longitude": -79.286066,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "store"
   },
   {
     "id": "/hma-certified-stores/al-khair-halal-meats-grocers/",
@@ -3161,7 +3240,8 @@
     "latitude": 43.716127,
     "longitude": -79.634327,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "store"
   },
   {
     "id": "/hma-certified-stores/al-nour-halal-meat-and-grocery/",
@@ -3190,11 +3270,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-04T03:49:25+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "store",
     "latitude": 43.794564,
     "longitude": -79.235963,
     "coordinates_source": "geocoded",
@@ -3235,7 +3316,8 @@
     "latitude": 43.379583,
     "longitude": -80.29925,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "store"
   },
   {
     "id": "/hma-certified-stores/al-tawakul-halal-foods-inc/",
@@ -3263,11 +3345,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T19:12:21+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "store",
     "latitude": 43.822954,
     "longitude": -79.248494,
     "coordinates_source": "geocoded",
@@ -3300,11 +3383,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-04T03:54:23+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "store",
     "latitude": 43.759461,
     "longitude": -79.223606,
     "coordinates_source": "geocoded",
@@ -3337,11 +3421,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-04T03:57:49+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "store"
   },
   {
     "id": "/hma-certified-stores/iqbal-foods-birchmount/",
@@ -3378,7 +3463,8 @@
     "latitude": 43.705548,
     "longitude": -79.267374,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "range_interpolation"
+    "geocode_accuracy": "range_interpolation",
+    "place_type": "store"
   },
   {
     "id": "/hma-certified-stores/iqbal-foods-brampton/",
@@ -3407,11 +3493,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T18:08:14+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "store",
     "latitude": 43.667274,
     "longitude": -79.735308,
     "coordinates_source": "geocoded",
@@ -3444,11 +3531,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T18:04:53+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "store",
     "latitude": 43.863505,
     "longitude": -79.011444,
     "coordinates_source": "geocoded",
@@ -3481,11 +3569,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T18:48:11+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "store",
     "latitude": 43.550821,
     "longitude": -79.689347,
     "coordinates_source": "geocoded",
@@ -3518,11 +3607,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-04T03:31:53+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "store",
     "latitude": 43.773955,
     "longitude": -79.340166,
     "coordinates_source": "geocoded",
@@ -3559,7 +3649,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "store"
   },
   {
     "id": "/hma-certified-stores/new-al-rehman-halal-meat/",
@@ -3596,7 +3687,8 @@
     "latitude": 43.742996,
     "longitude": -79.603602,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "store"
   },
   {
     "id": "/hma-certified-stores/sargent-farms-milton/",
@@ -3625,11 +3717,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-04T03:29:29+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "store"
   },
   {
     "id": "/hma-certified-stores/sargent-farms-mississauga/",
@@ -3658,11 +3751,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-04T03:30:38+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "store",
     "latitude": 43.567377,
     "longitude": -79.651643,
     "coordinates_source": "geocoded",
@@ -3695,11 +3789,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T18:58:02+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "store",
     "latitude": 43.703233,
     "longitude": -79.644119,
     "coordinates_source": "geocoded",
@@ -3732,11 +3827,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-04T03:36:00+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "store",
     "latitude": 43.840724,
     "longitude": -79.252898,
     "coordinates_source": "geocoded",
@@ -3769,11 +3865,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-04T03:37:54+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "store",
     "latitude": 43.853432,
     "longitude": -79.257034,
     "coordinates_source": "geocoded",
@@ -3806,11 +3903,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-04T03:38:19+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "store",
     "latitude": 43.713491,
     "longitude": -79.335799,
     "coordinates_source": "geocoded",
@@ -3851,7 +3949,8 @@
     "latitude": 43.726535,
     "longitude": -79.284174,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "store"
   },
   {
     "id": "/hma-processed-meat-deli-products/9-star-foods/",
@@ -3921,7 +4020,8 @@
     "latitude": 43.742956,
     "longitude": -79.607942,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/hma-processed-meat-deli-products/al-shamas-food-products/",
@@ -4140,7 +4240,8 @@
     "latitude": 43.694892,
     "longitude": -79.664076,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/hma-processed-meat-deli-products/delices-al-manar-imane/",
@@ -4207,7 +4308,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "producer"
   },
   {
     "id": "/hma-processed-meat-deli-products/fino-fine-foods/",
@@ -4246,7 +4348,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "producer"
   },
   {
     "id": "/hma-processed-meat-deli-products/fresh-and-fresh-al-azeem-foods/",
@@ -4413,7 +4516,8 @@
     "latitude": 43.769248,
     "longitude": -79.564077,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/hma-processed-meat-deli-products/halal-fine-foods/",
@@ -4772,7 +4876,8 @@
     "latitude": 43.681864,
     "longitude": -79.587477,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/hma-processed-meat-deli-products/halalmeals-ca/",
@@ -4799,11 +4904,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-12-03T19:48:37+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "producer"
   },
   {
     "id": "/hma-processed-meat-deli-products/halco/",
@@ -4990,7 +5096,8 @@
     "latitude": 43.777095,
     "longitude": -79.232133,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/hma-processed-meat-deli-products/iqbal-foods/",
@@ -5047,7 +5154,8 @@
     "latitude": 43.706587,
     "longitude": -79.351482,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/hma-processed-meat-deli-products/mina-halal-chicken/",
@@ -5274,7 +5382,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "producer"
   },
   {
     "id": "/hma-processed-meat-deli-products/solmaz-foods/",
@@ -5765,7 +5874,8 @@
     "latitude": 43.62666,
     "longitude": -79.527882,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/hma-processed-meat-deli-products/spice-it-up-foods/",
@@ -5868,7 +5978,8 @@
     "latitude": 49.186057,
     "longitude": -123.083964,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/hma-processed-meat-deli-products/spiked-burger-co/",
@@ -5907,7 +6018,8 @@
     "latitude": 43.791918,
     "longitude": -79.236845,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/hma-processed-meat-deli-products/sufra/",
@@ -5946,7 +6058,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "producer"
   },
   {
     "id": "/hma-processed-meat-deli-products/the-third-pole-products-inc/",
@@ -5985,11 +6098,12 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2025-11-18T01:30:05+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
+    "place_type": "producer",
     "latitude": 43.669308,
     "longitude": -79.67039,
     "coordinates_source": "geocoded",
@@ -6048,7 +6162,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "producer"
   },
   {
     "id": "/hma-processed-meat-deli-products/wholesome-cravings/",
@@ -6140,7 +6255,8 @@
     "latitude": 43.721369,
     "longitude": -79.281136,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/home-businesses/firdaws-foods/",
@@ -6219,7 +6335,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "producer"
   },
   {
     "id": "/home-businesses/hawa-glow/",
@@ -6257,7 +6374,8 @@
     "latitude": 49.192529,
     "longitude": -123.111314,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/hot-n-spicy/",
@@ -6296,7 +6414,8 @@
     "latitude": 43.761628,
     "longitude": -79.22565,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/iqbal-foods-oakville/",
@@ -6333,7 +6452,8 @@
     "latitude": 43.455534,
     "longitude": -79.686855,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "store"
   },
   {
     "id": "/kajun-chicken-seafood/",
@@ -6371,7 +6491,8 @@
     "latitude": 43.764727,
     "longitude": -79.191626,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/non-meat-products/bakkers-supply-house/",
@@ -6409,7 +6530,8 @@
     "latitude": 49.102481,
     "longitude": -122.683615,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/broadgrain-commodities-inc/",
@@ -6479,7 +6601,8 @@
     "latitude": 43.64947,
     "longitude": -79.377141,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/cana-packing/",
@@ -6537,7 +6660,8 @@
     "latitude": 44.711239,
     "longitude": -63.588204,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/canadian-oats-milling/",
@@ -6739,7 +6863,8 @@
     "latitude": 53.975022,
     "longitude": -113.383582,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "range_interpolation"
+    "geocode_accuracy": "range_interpolation",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/canoil-canada-ltd/",
@@ -6797,7 +6922,8 @@
     "latitude": 43.528916,
     "longitude": -79.681433,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/cestoil-chemical-inc/",
@@ -6839,7 +6965,8 @@
     "latitude": 43.881432,
     "longitude": -78.767518,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/chatime/",
@@ -7159,7 +7286,8 @@
     "latitude": 43.848968,
     "longitude": -79.324039,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/coast-cranberries-ltd/",
@@ -7209,7 +7337,8 @@
     "latitude": 49.205609,
     "longitude": -122.617937,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/crush-dynamics/",
@@ -7255,7 +7384,8 @@
     "latitude": 49.584573,
     "longitude": -119.673641,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/ddrops/",
@@ -7325,7 +7455,8 @@
     "latitude": 43.783025,
     "longitude": -79.563234,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/eastcoast-wild-blueberry/",
@@ -7371,7 +7502,8 @@
     "latitude": 45.415478,
     "longitude": -63.532607,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/elite-dairy-ltd/",
@@ -7445,7 +7577,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/feta-cheese/",
@@ -7771,7 +7904,8 @@
     "latitude": 43.698897,
     "longitude": -79.659076,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/flavorsum-canada/",
@@ -7905,7 +8039,8 @@
     "latitude": 43.635401,
     "longitude": -79.648659,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/fountain-food-and-beverages-ltd/",
@@ -8023,7 +8158,8 @@
     "latitude": 43.628759,
     "longitude": -79.624438,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/galaxy-sprinkles/",
@@ -8065,7 +8201,8 @@
     "latitude": 43.71181,
     "longitude": -79.570487,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/greenjeeva/",
@@ -8098,7 +8235,8 @@
     "latitude": 49.118954,
     "longitude": -122.813299,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/hewitts-dairy/",
@@ -8340,7 +8478,8 @@
     "latitude": 42.957562,
     "longitude": -80.04105,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/hunter-amenities/",
@@ -8410,7 +8549,8 @@
     "latitude": 43.381347,
     "longitude": -79.782885,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/industrial-filter-manufacturing-limited/",
@@ -8456,7 +8596,8 @@
     "latitude": 44.779021,
     "longitude": -79.911285,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/italpasta/",
@@ -9007,7 +9148,8 @@
     "latitude": 43.72179,
     "longitude": -79.688775,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/itn-food-corporation/",
@@ -9037,7 +9179,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/jiangzhinxing/",
@@ -9091,7 +9234,8 @@
     "latitude": 50.301416,
     "longitude": -89.04063,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "street_center"
+    "geocode_accuracy": "street_center",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/kerrs-candy/",
@@ -9125,7 +9269,8 @@
     "latitude": 43.513885,
     "longitude": -79.679784,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/liv-metta/",
@@ -9252,7 +9397,8 @@
     "latitude": 43.878029,
     "longitude": -79.257531,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/metro-tea/",
@@ -13286,7 +13432,8 @@
     "latitude": 43.61184,
     "longitude": -79.529069,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/mimi-foods/",
@@ -13532,7 +13679,8 @@
     "latitude": 43.819629,
     "longitude": -79.523243,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/myzel-organics/",
@@ -13674,7 +13822,8 @@
     "latitude": 42.946539,
     "longitude": -79.337772,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "range_interpolation"
+    "geocode_accuracy": "range_interpolation",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/ontario-impex-of-canada/",
@@ -14292,7 +14441,8 @@
     "latitude": 43.651895,
     "longitude": -79.706332,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/ovino/",
@@ -14346,7 +14496,8 @@
     "latitude": 43.611873,
     "longitude": -80.036852,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "street_center"
+    "geocode_accuracy": "street_center",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/p3-products-ltd/",
@@ -14408,7 +14559,8 @@
     "latitude": 49.117824,
     "longitude": -122.060961,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/puratos-canada-inc/",
@@ -14446,7 +14598,8 @@
     "latitude": 49.12812,
     "longitude": -123.095764,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/qingdao/",
@@ -14536,7 +14689,8 @@
     "latitude": 48.945188,
     "longitude": -88.259445,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "range_interpolation"
+    "geocode_accuracy": "range_interpolation",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/robertet-canada-inc/",
@@ -14754,7 +14908,8 @@
     "latitude": 43.820804,
     "longitude": -79.340519,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/solina-canada-inc/",
@@ -14808,7 +14963,8 @@
     "latitude": 43.73754,
     "longitude": -79.322913,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/temuss-products-canada-limited/",
@@ -14846,7 +15002,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/think-new-foods/",
@@ -14904,7 +15061,8 @@
     "latitude": 43.371898,
     "longitude": -79.773926,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/tsm-foods/",
@@ -15034,7 +15192,8 @@
     "latitude": 43.804031,
     "longitude": -79.417883,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/vadilal-industries-inc/",
@@ -15288,7 +15447,8 @@
     "latitude": 43.624676,
     "longitude": -79.670907,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   },
   {
     "id": "/non-meat-products/vanderpols-eggs-ltd/",
@@ -15350,7 +15510,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "producer"
   },
   {
     "id": "/north-kabab/",
@@ -15390,7 +15551,8 @@
     "latitude": 43.744638,
     "longitude": -79.219681,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/sun-chinese-cuisine/",
@@ -15427,7 +15589,8 @@
     "latitude": 43.536558,
     "longitude": -79.726221,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   },
   {
     "id": "/the-honest-burgers-and-fried-chicken/",
@@ -15462,6 +15625,7 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMA"
+    "certifier": "HMA",
+    "place_type": "restaurant"
   }
 ]

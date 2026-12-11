@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-10T22:13:04Z",
+  "last_checked": "2026-12-11T10:37:44Z",
   "source": "pages",
   "counts": {
     "certified": 164,
@@ -9,23 +9,19 @@
   "changes": {
     "certified": {
       "added": [],
-      "removed": [
-        "/hma-processed-meat-deli-products/bite-yo/"
-      ]
+      "removed": []
     },
     "recently_certified": {
       "added": [],
       "removed": []
     },
     "decertified": {
-      "added": [
-        "/hma-processed-meat-deli-products/bite-yo/"
-      ],
+      "added": [],
       "removed": []
     }
   },
-  "pages_planned": 56,
-  "pages_read": 53,
+  "pages_planned": 55,
+  "pages_read": 54,
   "blocked": false,
   "failed_pages": [
     "/d-spot-toronto/"

@@ -70,6 +70,7 @@
     "latitude": 43.711647,
     "longitude": -79.678341,
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "producer"
   }
 ]
