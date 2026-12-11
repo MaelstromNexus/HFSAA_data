@@ -40,7 +40,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "404-burgers",
@@ -76,11 +77,12 @@
     ],
     "sitemap_lastmod": "2026-11-10",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "a1-food-grocery",
@@ -123,7 +125,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "abdu-market",
@@ -166,7 +169,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "abdu-restaurant",
@@ -208,7 +212,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "ace-shawarma-burgers",
@@ -249,7 +254,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "adal-meat-market",
@@ -292,7 +298,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "adal-meat-market-1",
@@ -331,11 +338,12 @@
     ],
     "sitemap_lastmod": "2026-09-17",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "addys-bbq",
@@ -377,7 +385,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "adnan-halal-meat",
@@ -420,7 +429,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "affan-indo-chinese-bangladeshi-restaurant",
@@ -461,7 +471,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "afghan-asian-halal-market",
@@ -500,11 +511,12 @@
     ],
     "sitemap_lastmod": "2026-08-09",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
+    "place_type": "store",
     "coordinates_source": "geocoded",
     "geocode_accuracy": "rooftop"
   },
@@ -545,11 +557,12 @@
     ],
     "sitemap_lastmod": "2026-08-13",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "afghan-kabob",
@@ -590,7 +603,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "ahar-restaurant",
@@ -632,7 +646,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "ahmed-meat-and-grocery",
@@ -674,7 +689,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "ajwaah-sweets",
@@ -716,7 +732,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "other"
   },
   {
     "id": "al-amin-grocery",
@@ -758,7 +775,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "al-baik-restaurant-fried-chicken",
@@ -800,7 +818,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "al-barakah-halal-meat-decatur",
@@ -839,11 +858,12 @@
     ],
     "sitemap_lastmod": "2026-09-13",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "al-barakah-halal-meat-duluth",
@@ -882,11 +902,12 @@
     ],
     "sitemap_lastmod": "2026-09-13",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "al-fajr-halal-slaughterhouse",
@@ -927,7 +948,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": true,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "al-falah-meats",
@@ -972,7 +994,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "al-falah-meats-1",
@@ -1017,7 +1040,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "al-fatah-meat-and-grocery",
@@ -1060,7 +1084,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "al-forqan",
@@ -1103,7 +1128,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "al-furqan-traders",
@@ -1138,11 +1164,12 @@
     ],
     "sitemap_lastmod": "2026-07-24",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "al-halal-zaiqa",
@@ -1185,7 +1212,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "al-hijrah-meat-grocery",
@@ -1228,7 +1256,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "al-maaedah-zabiha-halal-chicken",
@@ -1267,7 +1296,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "al-madina-supermarket",
@@ -1309,7 +1339,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "al-maidah-indian-restaurant",
@@ -1351,7 +1382,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "al-maidah-mandi-house",
@@ -1393,7 +1425,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "al-maidah-mandi-house-1",
@@ -1431,11 +1464,12 @@
     ],
     "sitemap_lastmod": "2026-09-28",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "al-manakeesh-lombard",
@@ -1471,11 +1505,12 @@
     ],
     "sitemap_lastmod": "2026-11-18",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "al-mawa-eats",
@@ -1515,7 +1550,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "al-medinah-restaurant",
@@ -1558,7 +1594,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "al-meezan-poultry",
@@ -1597,7 +1634,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "al-mehran-restaurant",
@@ -1639,7 +1677,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "al-mezaan-meat-grocery",
@@ -1682,7 +1721,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "al-noor-",
@@ -1714,7 +1754,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "al-noor-halal-poultry",
@@ -1753,7 +1794,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "al-noor-meat-and-grocery",
@@ -1796,7 +1838,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "al-saeed-zabiha-halal-poultry",
@@ -1835,7 +1878,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "al-safa-restaurant",
@@ -1876,7 +1920,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "al-salam-bakery",
@@ -1912,11 +1957,12 @@
     ],
     "sitemap_lastmod": "2026-12-01",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "al-souq",
@@ -1958,7 +2004,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "al-syed-halal-meat-grocery",
@@ -1996,11 +2043,12 @@
     ],
     "sitemap_lastmod": "2026-12-10",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "al-tayyab-halal-meat-grocery",
@@ -2043,7 +2091,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "alaadeen-wholesale-markets",
@@ -2085,7 +2134,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "aladin-halal-meat",
@@ -2127,7 +2177,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "ali-baba-grocery",
@@ -2170,7 +2221,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "ali-baba-grocery-takeout-catering",
@@ -2213,7 +2265,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "ali-baba-kabab",
@@ -2250,11 +2303,12 @@
     ],
     "sitemap_lastmod": "2026-12-01",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "ali-nihari",
@@ -2297,7 +2351,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "ali-traders-inc",
@@ -2340,7 +2395,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "alif-meat-packing",
@@ -2381,7 +2437,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "aliyans",
@@ -2415,7 +2472,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "alsham-supermarket",
@@ -2458,7 +2516,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "alsham-supermarket-takeout-catering",
@@ -2501,7 +2560,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "amana-food-market",
@@ -2544,7 +2604,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "amana-halal-llc",
@@ -2584,7 +2645,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "ameera-food",
@@ -2627,7 +2689,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "anmol-meat-grocery",
@@ -2670,7 +2733,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "anmol-south-asian-kitchen",
@@ -2713,7 +2777,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "ar-razzaq-supermart",
@@ -2755,7 +2820,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": true,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "arzu",
@@ -2796,7 +2862,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "asada-mexican-grill-aurora-naperville",
@@ -2836,7 +2903,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "asia-grocers",
@@ -2879,7 +2947,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "asia-grocers-1",
@@ -2922,7 +2991,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "av-farms-halal-transactions-plant-44801",
@@ -2956,7 +3026,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "az-halal-meat-and-grocery",
@@ -2999,7 +3070,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "aziz-halal-plants-44947-21198",
@@ -3041,7 +3113,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "azka-events-catering-addys-bbq-elmont-party-hall",
@@ -3080,7 +3153,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "badr-halal-meat-plant-llc",
@@ -3122,7 +3196,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "baitullaham-groceries",
@@ -3164,7 +3239,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "baladi-fresh-market",
@@ -3207,7 +3283,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "balanced-meals-for-all",
@@ -3251,7 +3328,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "baraka-halal",
@@ -3293,7 +3371,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "barbq-nite",
@@ -3334,7 +3413,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "barbq-tonight",
@@ -3377,7 +3457,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "bartella-farms",
@@ -3417,7 +3498,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "baya-halal-meats",
@@ -3451,7 +3533,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "bbq-chicken-waukegan",
@@ -3486,11 +3569,12 @@
     ],
     "sitemap_lastmod": "2026-11-19",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "bbq-king",
@@ -3533,7 +3617,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "bbq-king-express-pizzeria",
@@ -3576,7 +3661,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "bbqland-restaurant-",
@@ -3618,7 +3704,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "beirut-bites",
@@ -3655,11 +3742,12 @@
     ],
     "sitemap_lastmod": "2026-10-23",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "bengal-halal-meat-farm",
@@ -3694,11 +3782,12 @@
     ],
     "sitemap_lastmod": "2026-11-30",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "billydoe-meats-plant-46262",
@@ -3741,7 +3830,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "bismillah-halal-live-poultry-not-valid-for-wholesale-supply",
@@ -3780,7 +3870,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "bismillah-live-poultry",
@@ -3819,7 +3910,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "bismillah-market",
@@ -3862,7 +3954,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "bismillah-restaurant",
@@ -3905,7 +3998,49 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
+  },
+  {
+    "id": "bison-burger",
+    "url": "https://hmsusa.org/certified-detail/bison-burger",
+    "name": "Bison Burger",
+    "schema_type": "Restaurant",
+    "category": "Restaurants",
+    "status": "REINSTATED / RECERTIFIED",
+    "metro_area": null,
+    "street_address": "598 Potter Rd, Des Plaines, IL 60016",
+    "city": "Maine Township",
+    "state": "Illinois",
+    "country": "United States Of America",
+    "latitude": 42.043363,
+    "longitude": -87.860112,
+    "phone": "(224) 601-4031",
+    "email": null,
+    "website": "http://www.zombieburgershakelab.com/",
+    "certification_number": 112,
+    "valid_through": "2027-12-31",
+    "hours": {
+      "Monday": "10:00 AM -11:00 PM",
+      "Tuesday": "10:00 AM -11:00 PM",
+      "Wednesday": "10:00 AM -11:00 PM",
+      "Thursday": "10:00 AM -11:00 PM",
+      "Friday": "10:00 AM -11:00 PM",
+      "Saturday": "10:00 AM -11:00 PM",
+      "Sunday": "10:00 AM -11:00 PM"
+    },
+    "certified_products": [
+      "Chicken",
+      "Beef"
+    ],
+    "sitemap_lastmod": "2026-12-10",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
+    "certification_expired": false,
+    "stale": false,
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "bite-burst",
@@ -3945,7 +4080,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "bloom-bazaar-",
@@ -3986,7 +4122,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "brewer-livestock-meat",
@@ -4027,7 +4164,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "browns-chicken-only-this-location",
@@ -4067,7 +4205,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "buckeye-butcher",
@@ -4109,7 +4248,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "buffalo-bazar-east",
@@ -4151,7 +4291,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "buffalo-fresh",
@@ -4194,7 +4335,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "buffalo-fresh-2",
@@ -4237,7 +4379,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "bundoo-khan-express",
@@ -4280,7 +4423,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "bundoo-khan-restaurant",
@@ -4323,7 +4467,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "burger-buzz",
@@ -4364,7 +4509,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "burger-moovment",
@@ -4404,7 +4550,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "burger-zone",
@@ -4445,7 +4592,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "burgermania-39-street",
@@ -4486,7 +4634,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "burgermania-40-street",
@@ -4527,7 +4676,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "burgershah",
@@ -4563,11 +4713,12 @@
     ],
     "sitemap_lastmod": "2026-12-08",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "burgery",
@@ -4608,7 +4759,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "burkii",
@@ -4645,11 +4797,12 @@
     ],
     "sitemap_lastmod": "2026-10-05",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "burns-road-foods-1",
@@ -4691,7 +4844,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "busn-halal-from-the-streets-of-nyc",
@@ -4732,7 +4886,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "butcher-bros-zabiha-halal",
@@ -4775,7 +4930,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "byrds-hot-chicken",
@@ -4815,7 +4971,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "byrds-hot-chicken-bolingbrook",
@@ -4850,11 +5007,12 @@
     ],
     "sitemap_lastmod": "2026-08-03",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "byrds-hot-chicken-chicago",
@@ -4893,7 +5051,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "byrds-hot-chicken-libertyville",
@@ -4933,7 +5092,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "byrds-hot-chicken-lombard",
@@ -4972,7 +5132,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "byrds-hot-chicken-naperville",
@@ -5012,7 +5173,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "byrds-hot-chicken-novi",
@@ -5051,7 +5213,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "byrds-hot-chicken-schaumburg",
@@ -5090,7 +5253,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "byrds-hot-chicken-schereville",
@@ -5129,7 +5293,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "byrds-hot-chicken-skokie",
@@ -5168,7 +5333,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "byrds-hot-chicken-union-station",
@@ -5207,7 +5373,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "cafe-bethak",
@@ -5247,7 +5414,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "campus-town-grill",
@@ -5288,7 +5456,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "capital-meats",
@@ -5330,7 +5499,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "carnivorehouse",
@@ -5372,7 +5542,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "cater-corner",
@@ -5411,11 +5582,12 @@
     ],
     "sitemap_lastmod": "2026-08-09",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "centro-burgers-and-shakes",
@@ -5458,7 +5630,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "charminar-restaurant",
@@ -5501,7 +5674,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "chaudhry-halal-meats",
@@ -5542,7 +5716,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "chawdhury-farm-meat-processing",
@@ -5583,7 +5758,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "chicago-live-poultry",
@@ -5622,7 +5798,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "chicago-prime-supply",
@@ -5658,11 +5835,12 @@
     ],
     "sitemap_lastmod": "2026-08-20",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "chicago-pros",
@@ -5700,11 +5878,12 @@
     ],
     "sitemap_lastmod": "2026-11-04",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "chick-n-kick",
@@ -5745,7 +5924,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "chickasha-meat-company",
@@ -5779,7 +5959,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "chopped-cheese-pizza",
@@ -5820,7 +6001,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "classic-meat",
@@ -5863,7 +6045,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "cloud-naan",
@@ -5903,7 +6086,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "coconut-hill",
@@ -5946,7 +6130,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "coconut-hill-kitchen",
@@ -5989,7 +6174,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "community-grocery",
@@ -6031,7 +6217,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "corfu-foods-plant-1614",
@@ -6063,7 +6250,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "creek-ranch",
@@ -6105,7 +6293,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "crescent-food",
@@ -6146,7 +6335,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "crescent-food-",
@@ -6185,7 +6375,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "crescent-foods",
@@ -6224,7 +6415,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "crescent-foods-",
@@ -6263,7 +6455,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "crescent-foods-1",
@@ -6302,7 +6495,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "crescent-foods-plant-20214-breaded-chicken-nuggets-breast-chunks",
@@ -6341,7 +6535,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "crescent-foods-plant-20214-chicken-breast-breaded-tenders",
@@ -6380,7 +6575,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "crescent-moon",
@@ -6421,7 +6617,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "daallo-halal-meat-and-grocery",
@@ -6464,7 +6661,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "daily-foods-and-halal-market",
@@ -6506,7 +6704,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "dastarkhwan",
@@ -6548,7 +6747,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "dastarkhwan-signature",
@@ -6591,7 +6791,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "datar-gyro-grill",
@@ -6633,7 +6834,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "datar-halal-meat-and-grocery",
@@ -6676,7 +6878,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "deccan-delights",
@@ -6718,7 +6921,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "deccan-grill-irving",
@@ -6761,7 +6965,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "deccan-meats",
@@ -6801,7 +7006,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "deccani-zaiqah",
@@ -6844,7 +7050,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "delhi-darbar",
@@ -6887,7 +7094,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "delicious-eatery",
@@ -6931,7 +7139,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "deshi-foods-inc-not-valid-for-wholesale-supply",
@@ -6964,7 +7173,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "deshi-halal-supermarket",
@@ -7006,7 +7216,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "desi-dhaaba",
@@ -7046,7 +7257,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "desi-needs",
@@ -7089,7 +7301,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "desi-needs-1",
@@ -7129,7 +7342,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "desi-needs-3",
@@ -7164,7 +7378,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "desi-super-market",
@@ -7205,7 +7420,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "dfw-halal-meat",
@@ -7248,7 +7464,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "dhaka-restaurant",
@@ -7290,7 +7507,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "dillsburg-halal-meat",
@@ -7332,7 +7550,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "diyaanaat-llc",
@@ -7375,7 +7594,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "dosa-and-biryani-house",
@@ -7417,7 +7637,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "drippin-bites",
@@ -7457,7 +7678,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "dumpling-ninja",
@@ -7484,11 +7706,12 @@
     ],
     "sitemap_lastmod": "2026-11-02",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "eatzy-chinese",
@@ -7531,7 +7754,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "emaan-grocery-halal-meat",
@@ -7573,7 +7797,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "emir-halal-foods",
@@ -7607,7 +7832,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "everything-halal",
@@ -7648,7 +7874,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "everything-halal-1",
@@ -7681,11 +7908,12 @@
     "certified_products": [],
     "sitemap_lastmod": "2026-09-13",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": true,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "fahrenheit",
@@ -7725,7 +7953,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "faith-meats",
@@ -7756,7 +7985,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "falafel-grill",
@@ -7797,7 +8027,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "farmers-india-market",
@@ -7840,7 +8071,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "fatima-brand",
@@ -7873,7 +8105,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "fatima-grocery-inc",
@@ -7916,7 +8149,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "fibis",
@@ -7957,7 +8191,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "fiery-hot-nashville-chicken",
@@ -7996,7 +8231,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "fiesta-healthy-mexican-grill-1",
@@ -8037,7 +8273,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "filli-cafe",
@@ -8078,7 +8315,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "filli-cafe-floral-park",
@@ -8114,11 +8352,12 @@
     ],
     "sitemap_lastmod": "2026-12-08",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": true,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "fire-stone-grill-pizza",
@@ -8160,7 +8399,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "firin-bakery",
@@ -8200,7 +8440,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "fish-corner",
@@ -8243,7 +8484,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": true,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "flame-on-peri-peri-grill",
@@ -8283,7 +8525,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "flamin-bites",
@@ -8325,7 +8568,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "foodland-supermarket",
@@ -8368,7 +8612,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "foster-food-market-az-international",
@@ -8410,7 +8655,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "fres-halal-meat",
@@ -8452,7 +8698,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "fresh-fresh-al-azeem",
@@ -8483,7 +8730,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "fyve-bros",
@@ -8523,7 +8771,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "georgia-meats",
@@ -8561,11 +8810,12 @@
     ],
     "sitemap_lastmod": "2026-10-14",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "great-halal",
@@ -8608,7 +8858,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": true,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "great-lakes-poultry",
@@ -8647,7 +8898,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "green-valley-meat-market",
@@ -8690,7 +8942,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "gridley-beef",
@@ -8725,11 +8978,12 @@
     ],
     "sitemap_lastmod": "2026-11-10",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "grillwaale",
@@ -8763,7 +9017,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "guac-time-mexican-grill-chicago",
@@ -8799,11 +9054,12 @@
     ],
     "sitemap_lastmod": "2026-12-01",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "guac-time-mexican-grill-only-this-location",
@@ -8843,7 +9099,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "guacado-mexican-grill",
@@ -8879,11 +9136,12 @@
     ],
     "sitemap_lastmod": "2026-09-30",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "guacado-mexican-grill-only-this-location",
@@ -8924,7 +9182,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "gugu-chicken",
@@ -8964,7 +9223,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "gyro-hut-and-grill",
@@ -9005,7 +9265,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "habeeb-meat-stop",
@@ -9048,7 +9309,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "hadramout-restaurant-bakery",
@@ -9090,7 +9352,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "halal-bros-kabab-grill",
@@ -9131,7 +9394,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "halal-burger-skokie",
@@ -9167,11 +9431,12 @@
     ],
     "sitemap_lastmod": "2026-08-03",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "halal-eatz",
@@ -9213,7 +9478,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "halal-eatz-1",
@@ -9254,7 +9520,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "halal-eatz-framingham",
@@ -9291,11 +9558,12 @@
     ],
     "sitemap_lastmod": "2026-12-02",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "halal-eatz-revere",
@@ -9336,7 +9604,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "halal-express-cusine",
@@ -9378,7 +9647,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "halal-express-mart",
@@ -9421,7 +9691,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "halal-express-mart-take-out",
@@ -9464,7 +9735,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "halal-factory",
@@ -9507,7 +9779,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "halal-farms-usa-inc-plant-20263",
@@ -9549,7 +9822,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "halal-food-studio",
@@ -9592,7 +9866,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "halal-grill-market",
@@ -9635,7 +9910,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "halal-mandi-house",
@@ -9678,7 +9954,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "halal-mart-1",
@@ -9721,7 +9998,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "halal-meat-slaughterhouse",
@@ -9763,7 +10041,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "halal-meats-and-provisions",
@@ -9807,7 +10086,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "halal-n-tayyib-meat-shares",
@@ -9850,7 +10130,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "halal-pizza-food",
@@ -9893,7 +10174,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "halal-pizza-grill",
@@ -9931,11 +10213,12 @@
     ],
     "sitemap_lastmod": "2026-09-09",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "halal-pizza-point",
@@ -9975,7 +10258,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "halal-pride-farms",
@@ -10006,7 +10290,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "halal-smash-burger-phillies",
@@ -10047,7 +10332,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "halal-smash-burger-phillies-1",
@@ -10088,7 +10374,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "halal-way-79",
@@ -10131,7 +10418,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": true,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "halalables-meal-kit",
@@ -10164,7 +10452,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "halalicious-foods-",
@@ -10207,7 +10496,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "hamza-slaughterhouse",
@@ -10245,11 +10535,12 @@
     ],
     "sitemap_lastmod": "2026-10-28",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "hangry-joes-hot-chicken",
@@ -10288,7 +10579,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "hangry-joes-hot-chicken-1",
@@ -10327,7 +10619,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "happy-halal-meats",
@@ -10367,7 +10660,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "harbs-farm",
@@ -10409,7 +10703,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "harbs-farm-halal-meat-packing",
@@ -10452,7 +10747,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "hayters-farm",
@@ -10463,7 +10759,7 @@
     "status": "CERTIFIED",
     "metro_area": null,
     "street_address": "37467 Dashwood Rd, South Huron, ON N0M 1N0, Canada",
-    "city": "Exeter",
+    "city": "South Huron",
     "state": "Ontario",
     "country": "Canada",
     "latitude": 43.34445,
@@ -10486,13 +10782,14 @@
       "Whole-Turkey-Only",
       "(With-Halal-and/or-HMS-Logo)"
     ],
-    "sitemap_lastmod": "2026-11-10",
+    "sitemap_lastmod": "2026-12-10",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "hello-shawarma-bolingbrook",
@@ -10533,7 +10830,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "hello-shawarma-lombard",
@@ -10574,7 +10872,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "hello-shawarma-niles",
@@ -10615,7 +10914,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "herscher-al-bawadi-halal-meat-locker",
@@ -10657,7 +10957,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "hitit-burger",
@@ -10697,7 +10998,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "hms-zabiha-depot",
@@ -10736,11 +11038,12 @@
     ],
     "sitemap_lastmod": "2026-10-08",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "hni-foods",
@@ -10783,7 +11086,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "holy-buckets",
@@ -10822,7 +11126,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-buckets-1",
@@ -10862,7 +11167,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-buckets-lombard",
@@ -10902,7 +11208,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-burger-albany",
@@ -10944,7 +11251,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-burger-beverly",
@@ -10986,7 +11294,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-burger-buffalo",
@@ -11028,7 +11337,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-burger-dallas",
@@ -11068,7 +11378,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-burger-dc",
@@ -11106,11 +11417,12 @@
     ],
     "sitemap_lastmod": "2026-09-28",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-burger-jersey-city",
@@ -11152,7 +11464,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-burger-lawrence",
@@ -11190,11 +11503,12 @@
     ],
     "sitemap_lastmod": "2026-10-23",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-burger-middletown",
@@ -11236,7 +11550,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-burger-pisctataway",
@@ -11278,7 +11593,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-burger-richmond",
@@ -11319,7 +11635,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-cow-astoria",
@@ -11361,7 +11678,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-cow-burgers",
@@ -11401,7 +11719,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-cow-burgers-temple-hills",
@@ -11443,7 +11762,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-cow-elmont",
@@ -11485,7 +11805,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-cow-fulton-street",
@@ -11527,7 +11848,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-cow-hicksville",
@@ -11569,7 +11891,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-cow-hillside",
@@ -11611,7 +11934,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-cow-midtown",
@@ -11653,7 +11977,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-cow-mount-vernon",
@@ -11695,7 +12020,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-cow-oakland-gardens",
@@ -11737,7 +12063,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-cow-restaurant-inc",
@@ -11779,7 +12106,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-cow-selden",
@@ -11821,7 +12149,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-cow-uniondale",
@@ -11863,7 +12192,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-cow-woodland-park",
@@ -11905,7 +12235,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "holy-smash",
@@ -11945,7 +12276,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "hot-spot",
@@ -11986,7 +12318,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "house-of-biryani",
@@ -12027,7 +12360,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "hussain-catering",
@@ -12071,7 +12405,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "hussaini-homestead",
@@ -12111,7 +12446,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "hyderabad-house",
@@ -12154,7 +12490,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "hyderabad-house-devon",
@@ -12197,7 +12534,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "hyderabad-house-jc",
@@ -12239,7 +12577,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "hyderabad-kitchen",
@@ -12282,7 +12621,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "hyderabad-palace",
@@ -12325,7 +12665,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "hyndman-halal-meat",
@@ -12359,7 +12700,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "ihsan-farms-hand-zabiha-plant",
@@ -12398,7 +12740,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "imperial-biryani",
@@ -12439,7 +12782,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "imperial-farms",
@@ -12481,7 +12825,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "india-house",
@@ -12524,7 +12869,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "india-market-2",
@@ -12562,11 +12908,12 @@
     ],
     "sitemap_lastmod": "2026-12-06",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "indian-street-food-by-tawakkul",
@@ -12608,7 +12955,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "indo-pak-meat-grocery",
@@ -12651,7 +12999,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "indopak-halal-fresh-market-1",
@@ -12694,7 +13043,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "iqra-grocery-and-zabiha-halal-meat",
@@ -12737,7 +13087,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "jans-shawarma-pizza-and-cafe",
@@ -12773,11 +13124,12 @@
     ],
     "sitemap_lastmod": "2026-09-02",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "jbeez",
@@ -12820,7 +13172,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "jersey-kabob-platters-grill",
@@ -12857,11 +13210,12 @@
     ],
     "sitemap_lastmod": "2026-12-02",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "jerusalem-farms",
@@ -12894,7 +13248,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "jj-fish-chicken",
@@ -12933,7 +13288,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "jk-kabab-express-niles",
@@ -12970,7 +13326,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "jk-kabab-naperville",
@@ -13008,11 +13365,12 @@
     ],
     "sitemap_lastmod": "2026-09-03",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "just-halal-chicken",
@@ -13043,7 +13401,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "kabab-house",
@@ -13086,7 +13445,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "kabab-king-grill",
@@ -13129,7 +13489,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "kabab-king-grill-1",
@@ -13172,7 +13533,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "kabab-mahal",
@@ -13213,7 +13575,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "kababjees",
@@ -13255,7 +13618,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "kababjees-selden",
@@ -13297,7 +13661,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "kabul-house",
@@ -13336,11 +13701,12 @@
     ],
     "sitemap_lastmod": "2026-07-24",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "kaizr-indo-mediterranean-grill",
@@ -13378,11 +13744,12 @@
     ],
     "sitemap_lastmod": "2026-12-02",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "kamyab-mart-inc",
@@ -13425,7 +13792,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "karachi-restaurant",
@@ -13468,7 +13836,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "kawran-bazar-supermarket",
@@ -13511,7 +13880,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "kebab-uncle-",
@@ -13553,7 +13923,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "kebab-uncle-plano",
@@ -13595,7 +13966,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "kgn-farms",
@@ -13629,7 +14001,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "khaja-brothers",
@@ -13665,11 +14038,12 @@
     ],
     "sitemap_lastmod": "2026-09-03",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "khan-bbq",
@@ -13712,7 +14086,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "khan-brothers-meat-and-grocery",
@@ -13755,7 +14130,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "khanums-kitchen",
@@ -13798,7 +14174,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "khorasan-kabab",
@@ -13839,7 +14216,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "king-halal",
@@ -13882,7 +14260,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "king-halal-meats-inc",
@@ -13924,7 +14303,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "kolachi-kitchen",
@@ -13967,7 +14347,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "kolachi-tandoori-grill",
@@ -14010,7 +14391,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "krunchy-krust",
@@ -14051,7 +14433,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "la-charanga-mexican-halal",
@@ -14092,7 +14475,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "la-estacion-mela-restaurant",
@@ -14134,7 +14518,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "labbaik-karahi-restaurant",
@@ -14177,7 +14562,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "labelle-farms-inc",
@@ -14209,7 +14595,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "lahori-delight-plant-id-940",
@@ -14236,11 +14623,12 @@
     ],
     "sitemap_lastmod": "2026-11-11",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "lasani-zabiha-halal-meat-grocers",
@@ -14283,7 +14671,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "lazzat-uzbek-restaurant",
@@ -14324,7 +14713,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "legacy-agricultural-farms",
@@ -14365,7 +14755,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "levant-pizza",
@@ -14397,7 +14788,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "lil-hala-baby-food",
@@ -14428,7 +14820,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "little-asia-bazar-",
@@ -14468,7 +14861,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "locust-point-farms",
@@ -14507,7 +14901,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "love-me-mochi-name-changed",
@@ -14547,7 +14942,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "m-cube",
@@ -14590,7 +14986,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "maa-supermarket",
@@ -14633,7 +15030,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "madina-grocers",
@@ -14676,7 +15074,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "madina-market",
@@ -14719,7 +15118,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "madina-market-kitchen",
@@ -14762,7 +15162,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "madina-traders-inc",
@@ -14803,7 +15204,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "mahi-restaurant-bakery",
@@ -14841,11 +15243,12 @@
     ],
     "sitemap_lastmod": "2026-10-10",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "mairaj-distributors",
@@ -14888,7 +15291,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "makkah-catering",
@@ -14932,7 +15336,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "makkah-mart",
@@ -14975,7 +15380,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "makki-mart",
@@ -15018,7 +15424,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "mannan-bakery",
@@ -15064,7 +15471,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "mannan-bakery-and-grill",
@@ -15108,7 +15516,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "mannan-bakery-factory",
@@ -15153,7 +15562,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "mannan-bakery-restaurant",
@@ -15199,7 +15609,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "mannan-halal-supermarket",
@@ -15243,7 +15654,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "mannan-halal-supermarket-1",
@@ -15287,7 +15699,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "mannan-halal-supermarket-2",
@@ -15331,7 +15744,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "mannan-supermarket",
@@ -15375,7 +15789,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "mannan-sweets-restaurant",
@@ -15418,7 +15833,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "marhaba-foods",
@@ -15461,7 +15877,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "marias-halal-pizzeria",
@@ -15502,7 +15919,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "marias-halal-pizzeria-1",
@@ -15543,7 +15961,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "marias-halal-pizzeria-2",
@@ -15584,7 +16003,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "market-place-on-oakton-only-products-labeled-as-hms",
@@ -15627,7 +16047,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "mars-halal-market",
@@ -15670,7 +16091,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "masala-magic",
@@ -15713,7 +16135,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "mazadar-mediterranean-kitchen",
@@ -15755,7 +16178,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "meat-dough-products-with-hms-logo-only",
@@ -15789,7 +16213,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "mecca-grocery",
@@ -15832,7 +16257,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "mecca-halal-meat-inc",
@@ -15874,7 +16300,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "medina-farms",
@@ -15909,11 +16336,12 @@
     ],
     "sitemap_lastmod": "2026-12-08",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "mediterranean-market",
@@ -15956,7 +16384,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "mediterranean-oasis-food-take-out",
@@ -15999,7 +16428,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "mediterranean-oasis-meat-market",
@@ -16042,7 +16472,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "mega-meats-and-mega-halal-poultry",
@@ -16085,7 +16516,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "mehfil-kitchen",
@@ -16128,7 +16560,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "mehrab-super-market",
@@ -16163,7 +16596,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "melted-bites",
@@ -16202,7 +16636,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "midwest-zabiha-halal",
@@ -16244,7 +16679,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "mighty-halal-1",
@@ -16284,7 +16720,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "milliy-family-restaurant",
@@ -16326,7 +16763,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "mills-county-meat-company",
@@ -16366,7 +16804,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "mina-bazar",
@@ -16409,7 +16848,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "minnesota-halal-meat",
@@ -16450,7 +16890,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "mintza-",
@@ -16492,7 +16933,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "miraaj-halal-farms",
@@ -16502,12 +16944,12 @@
     "category": "Slaughterhouse",
     "status": "CERTIFIED",
     "metro_area": null,
-    "street_address": "Dundalk, ON, Canada",
+    "street_address": "Dundalk, ON N0C 1B0, Canada",
     "city": "Dundalk",
-    "state": "Maryland",
-    "country": "United States Of America",
-    "latitude": 39.2574114,
-    "longitude": -76.5236745,
+    "state": "Ontario",
+    "country": "Canada",
+    "latitude": 44.167665,
+    "longitude": -80.393568,
     "phone": "(647) 462-2470",
     "email": null,
     "website": "https://www.miraajhalalfarms.com/",
@@ -16525,13 +16967,14 @@
     "certified_products": [
       "Chicken"
     ],
-    "sitemap_lastmod": "2026-11-10",
+    "sitemap_lastmod": "2026-12-10",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "mirchi-boyz",
@@ -16571,7 +17014,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "mochinut-murphy",
@@ -16607,11 +17051,12 @@
     ],
     "sitemap_lastmod": "2026-09-12",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "moho-mexican-grill",
@@ -16651,7 +17096,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "montpack-abbaitor-saint-germain",
@@ -16661,15 +17107,15 @@
     "category": "Slaughterhouse",
     "status": "CERTIFIED",
     "metro_area": null,
-    "street_address": "Quebec, Canada",
-    "city": "Quebec",
+    "street_address": "Québec City, QC, Canada",
+    "city": "Québec City",
     "state": "Quebec",
     "country": "Canada",
-    "latitude": 52.939916,
-    "longitude": -73.549136,
+    "latitude": 46.813082,
+    "longitude": -71.20746,
     "phone": "(450) 665-9524",
     "email": null,
-    "website": "http://www.gouv.qc.ca/",
+    "website": "http://www.ville.quebec.qc.ca/index.aspx",
     "certification_number": 709,
     "valid_through": "2026-12-31",
     "hours": {
@@ -16685,13 +17131,14 @@
       "Veal",
       "Packages Carrying HMS Logo Only"
     ],
-    "sitemap_lastmod": "2026-11-10",
+    "sitemap_lastmod": "2026-12-10",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "moon-restaurant",
@@ -16733,7 +17180,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "moon-supermarket",
@@ -16775,7 +17223,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "mostafa-awkal-zabiha-halal-meat-market",
@@ -16819,7 +17268,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "mr-broast-rosemont",
@@ -16859,7 +17309,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "mughal-bakery",
@@ -16901,7 +17352,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "other"
   },
   {
     "id": "my-halal-meat",
@@ -16944,7 +17396,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "najaf-halal-meat-company",
@@ -16986,7 +17439,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "nawaz-gulshan",
@@ -17028,7 +17482,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "nay-restaurant",
@@ -17069,7 +17524,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "nayab-mart",
@@ -17112,7 +17568,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "new-england-meat-company-21183",
@@ -17154,7 +17611,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "new-hira-farms",
@@ -17197,7 +17655,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "new-madinah-market-aurora",
@@ -17240,7 +17699,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "new-naan-on-devon",
@@ -17283,7 +17743,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "new-nayab-mart-aurora",
@@ -17326,7 +17787,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "new-shamiana-meat-grocery",
@@ -17369,7 +17831,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "new-york-city-halal-grill-aria-kabab",
@@ -17411,7 +17874,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "new-zaiqa",
@@ -17453,7 +17917,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "noor-n-spice-kitchen",
@@ -17495,7 +17960,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "northumberland-lamb",
@@ -17513,7 +17979,7 @@
     "longitude": -63.245608,
     "phone": "902-895-4262",
     "email": null,
-    "website": "http://northumberlamb.ca/",
+    "website": null,
     "certification_number": 3313,
     "valid_through": "2026-12-31",
     "hours": {
@@ -17528,13 +17994,14 @@
     "certified_products": [
       "Lamb"
     ],
-    "sitemap_lastmod": "2026-11-10",
+    "sitemap_lastmod": "2026-12-10",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "nur-halal-meat-groceries-1",
@@ -17570,7 +18037,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "nur-halal-meats",
@@ -17615,7 +18083,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "nyc-halal-eats",
@@ -17656,7 +18125,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "nyc-halal-eats-1",
@@ -17697,7 +18167,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "nyc-halal-eats-3",
@@ -17738,7 +18209,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "nyc-halal-eats-lombard",
@@ -17779,7 +18251,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "nyc-halal-eats-niles",
@@ -17820,7 +18293,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "nyc-halal-eats-warren",
@@ -17861,7 +18335,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "olague-farms-meat-packing-inc-state-plant-23548",
@@ -17903,7 +18378,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "olive-garlic-pizzeria",
@@ -17944,7 +18420,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "omg-nafisas-kitchen",
@@ -17987,7 +18464,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "one-stop-india-restaurant",
@@ -18027,7 +18505,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "orange-grove-market-slaughter-house-distributor",
@@ -18070,7 +18549,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "owais-foods",
@@ -18113,7 +18593,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "ozone-park-supermarket-halal-meat",
@@ -18155,7 +18636,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "palli-supermarket",
@@ -18197,7 +18679,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "papineau-locker-inc-state-plant-130-00157",
@@ -18236,7 +18719,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "pariwaar-delights",
@@ -18278,7 +18762,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "pariwaar-delights-1",
@@ -18320,7 +18805,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "pennsylvania-poultry-farms",
@@ -18355,11 +18841,12 @@
     ],
     "sitemap_lastmod": "2026-07-24",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "peoria-bazaar",
@@ -18400,7 +18887,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "perdesi-grill",
@@ -18443,7 +18931,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "perdesi-grocers",
@@ -18486,7 +18975,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "perdesi-grocersgl-heights",
@@ -18529,7 +19019,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "peshawar-restaurant",
@@ -18572,7 +19063,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "pinn-oak-farms",
@@ -18612,7 +19104,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "pita-hummus",
@@ -18654,7 +19147,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "pita-kabobz",
@@ -18696,7 +19190,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "pizza-lab-grill",
@@ -18736,7 +19231,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "pizza-stop",
@@ -18777,7 +19273,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "pizza-stop-wylie",
@@ -18817,7 +19314,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "plymouth-halal-market",
@@ -18860,7 +19358,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "poblanos-piri-piri",
@@ -18901,7 +19400,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "prairie-meats",
@@ -18943,7 +19443,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "prime-distribution",
@@ -18986,7 +19487,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "prime-halal-market",
@@ -19024,11 +19526,12 @@
     ],
     "sitemap_lastmod": "2026-11-11",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "punjab-halal-meat-grill",
@@ -19070,7 +19573,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "qasim-zabiha-halal-meat",
@@ -19112,7 +19616,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "qasri-hills-all-chicken-lamb-beef-processed-further-processed-and-packaged-retail-wholesale-products",
@@ -19153,7 +19658,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "queen-city-kabab-market-",
@@ -19191,11 +19697,12 @@
     ],
     "sitemap_lastmod": "2026-12-02",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "rahim-sons-halal-meat",
@@ -19227,7 +19734,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "rahmat-meat-grocery",
@@ -19269,7 +19777,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "raja-bazaar-brookfield",
@@ -19312,7 +19821,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "raja-bazaar-milwaukee",
@@ -19355,7 +19865,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "rayans-halal-market",
@@ -19398,7 +19909,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "red-meat",
@@ -19435,11 +19947,12 @@
     ],
     "sitemap_lastmod": "2026-07-24",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "rezas-restaurant",
@@ -19481,7 +19994,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "rickshaw-pakistani-indian-street-eats",
@@ -19522,7 +20036,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "rooh-nutrition",
@@ -19554,7 +20069,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "other"
   },
   {
     "id": "royal-pizza",
@@ -19587,7 +20103,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "rs-zabiha-halal-meat-grocery",
@@ -19630,7 +20147,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "ruby-indo-pak-grocery-inc",
@@ -19673,7 +20191,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "rude-rooster",
@@ -19713,7 +20232,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "ruman-chai-shai-restaurant",
@@ -19756,7 +20276,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "sabri-nihari",
@@ -19799,7 +20320,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "saffron-restaurant",
@@ -19841,7 +20363,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "saffron-restaurant-westmont-il",
@@ -19883,7 +20406,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "saffron-salsa",
@@ -19923,7 +20447,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "sagar-chinese-bellerose",
@@ -19960,11 +20485,12 @@
     ],
     "sitemap_lastmod": "2026-12-02",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "sagar-chinese-jackson-heights",
@@ -20001,11 +20527,12 @@
     ],
     "sitemap_lastmod": "2026-12-02",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "sagar-chinese-jamaica",
@@ -20042,11 +20569,12 @@
     ],
     "sitemap_lastmod": "2026-12-02",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "sagar-restaurant-only-this-restaurant-verify-address",
@@ -20088,7 +20616,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "salaam-market",
@@ -20130,7 +20659,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "salam-market",
@@ -20168,11 +20698,12 @@
     ],
     "sitemap_lastmod": "2026-09-22",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "saleha-corner-store",
@@ -20214,7 +20745,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "sals-hot-chicken",
@@ -20250,11 +20782,12 @@
     ],
     "sitemap_lastmod": "2026-10-07",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "sals-nashville-hot-chicken",
@@ -20293,7 +20826,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "sals-nashville-hot-chicken-1",
@@ -20332,7 +20866,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "samosa-paradise",
@@ -20375,7 +20910,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "samsons-bone-broth",
@@ -20407,7 +20943,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "san-culinary",
@@ -20447,7 +20984,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "see-outside-holy-burger-southfield",
@@ -20487,7 +21025,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "serena-restaurant",
@@ -20529,7 +21068,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "shadaab-indo-pak-restaurant",
@@ -20568,11 +21108,12 @@
     ],
     "sitemap_lastmod": "2026-12-09",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "shahirizada-fresh-meat-market",
@@ -20615,7 +21156,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "shams-halal-market",
@@ -20658,7 +21200,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "shawarma-grill-at-lakeview",
@@ -20695,11 +21238,12 @@
     ],
     "sitemap_lastmod": "2026-12-09",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "shawarma-grill-on-devon",
@@ -20736,11 +21280,12 @@
     ],
     "sitemap_lastmod": "2026-12-09",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "shawarma-spot",
@@ -20777,11 +21322,12 @@
     ],
     "sitemap_lastmod": "2026-10-12",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "sheeba-mandi-house",
@@ -20822,7 +21368,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "sheeba-meat-grocery",
@@ -20865,7 +21412,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "sheikhs-n-burgers-1",
@@ -20906,7 +21454,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "sheikhs-n-burgers-jericho",
@@ -20947,7 +21496,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "sherins-halal-meat-grocery",
@@ -20989,7 +21539,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "shree-sai-grocery",
@@ -21030,7 +21581,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "sibukhari-waqas-muslim",
@@ -21071,7 +21623,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "slammin-pizza",
@@ -21112,7 +21665,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "slappin-chick-hicksville",
@@ -21153,7 +21707,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "slappin-chick-selden",
@@ -21194,7 +21749,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "slaw-burger",
@@ -21234,7 +21790,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "slaw-burger-1",
@@ -21274,7 +21831,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "slaw-burger-plainfield",
@@ -21310,11 +21868,12 @@
     ],
     "sitemap_lastmod": "2026-08-09",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "smash-n-stack",
@@ -21350,11 +21909,12 @@
     ],
     "sitemap_lastmod": "2026-11-06",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "smokin-grill-xpress",
@@ -21396,7 +21956,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "sorry-mommy",
@@ -21437,7 +21998,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "sothern-burn-chicken",
@@ -21476,7 +22038,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "souq-fresh-market",
@@ -21519,7 +22082,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "souq-fresh-market-kitchen",
@@ -21558,11 +22122,12 @@
     ],
     "sitemap_lastmod": "2026-11-30",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "souq-kitchen",
@@ -21601,11 +22166,12 @@
     ],
     "sitemap_lastmod": "2026-11-17",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "spice-bazaar",
@@ -21648,7 +22214,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "spice-wok",
@@ -21689,7 +22256,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "st-helens-meat-packers",
@@ -21699,15 +22267,15 @@
     "category": "Slaughterhouse",
     "status": "CERTIFIED",
     "metro_area": null,
-    "street_address": "1 Glen Scarlett Rd, Toronto, ON M6N 1P5, Canada",
+    "street_address": "1 Glen Scarlett Rd, Old Toronto, ON M6N 1P5, Canada",
     "city": "Toronto",
-    "state": "Toronto",
+    "state": "Ontario",
     "country": "Canada",
     "latitude": 43.674602,
     "longitude": -79.472963,
     "phone": "http://www.sthelensmeat.com/",
     "email": null,
-    "website": "http://www.sthelensmeat.com/",
+    "website": null,
     "certification_number": 693,
     "valid_through": "2026-12-31",
     "hours": {
@@ -21722,13 +22290,14 @@
     "certified_products": [
       "Beef"
     ],
-    "sitemap_lastmod": "2026-11-10",
+    "sitemap_lastmod": "2026-12-10",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "star-packing",
@@ -21770,7 +22339,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "student-burger",
@@ -21810,7 +22380,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "subah-cafe",
@@ -21850,7 +22421,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "subzi-mundi",
@@ -21893,7 +22465,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "sufia-roots",
@@ -21924,7 +22497,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "sultans-fusion-mandi-more",
@@ -21962,11 +22536,12 @@
     ],
     "sitemap_lastmod": "2026-11-27",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "sumaq-mediterranean-grill",
@@ -22008,7 +22583,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "sun-tzu",
@@ -22045,11 +22621,12 @@
     ],
     "sitemap_lastmod": "2026-09-07",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": true,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "sundarbans-fish-bazar",
@@ -22092,7 +22669,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "superior-farms-m-2800",
@@ -22124,7 +22702,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "superior-farms-m-5883",
@@ -22164,7 +22743,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "sweet-reserve-bakery",
@@ -22204,7 +22784,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "sweet-reserve-cafe-bakery-schaumburg",
@@ -22244,7 +22825,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "sweet-reserve-cafe-bakery-skokie",
@@ -22284,7 +22866,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "sycamore-halal-meat",
@@ -22327,7 +22910,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "syedis-kitchen-zabiha-halal-butchery",
@@ -22370,7 +22954,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "tabaq-restaurant",
@@ -22413,7 +22998,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "taco-express-mexican-grill",
@@ -22449,11 +23035,12 @@
     ],
     "sitemap_lastmod": "2026-09-02",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": true,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "tahoora-sweet-bakery",
@@ -22494,7 +23081,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "other"
   },
   {
     "id": "taiba-farms",
@@ -22535,7 +23123,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "taj-grill-gyro",
@@ -22576,7 +23165,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "taj-restaurant-and-banquet",
@@ -22615,11 +23205,12 @@
     ],
     "sitemap_lastmod": "2026-09-30",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "tallow-rise",
@@ -22646,11 +23237,12 @@
     ],
     "sitemap_lastmod": "2026-10-15",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "tandoori-al-badia",
@@ -22693,7 +23285,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "tandoori-restaurant",
@@ -22736,7 +23329,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "taqueria-los-sombreros",
@@ -22777,7 +23371,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "taqueria-los-sombreros-1",
@@ -22818,7 +23413,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "taqwa-farms",
@@ -22857,7 +23453,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "taste-halal",
@@ -22898,7 +23495,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": true,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "taste-on-fire",
@@ -22935,11 +23533,12 @@
     ],
     "sitemap_lastmod": "2026-08-15",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "tawakkul-restaurant",
@@ -22981,7 +23580,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "tempura-",
@@ -23015,7 +23615,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "texas-all-grass-fed",
@@ -23058,7 +23659,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "texas-hand-slaughter-halal-meat",
@@ -23098,11 +23700,12 @@
     ],
     "sitemap_lastmod": "2026-11-18",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "texas-king-irving",
@@ -23145,7 +23748,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "texas-king-irving-1",
@@ -23188,7 +23792,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": true,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "the-gyro-king",
@@ -23225,11 +23830,12 @@
     ],
     "sitemap_lastmod": "2026-08-12",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "the-halal-burger",
@@ -23269,7 +23875,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "the-halal-burger-1",
@@ -23309,7 +23916,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "the-halal-distributor",
@@ -23351,7 +23959,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "the-halal-steakhouse",
@@ -23393,7 +24002,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "the-port-of-peri-peri-astoria",
@@ -23429,11 +24039,12 @@
     ],
     "sitemap_lastmod": "2026-08-19",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": true,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "the-port-of-peri-peri-east-rutherford",
@@ -23474,7 +24085,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "tim-tims-halal-grill",
@@ -23514,7 +24126,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "times-square-kitchen",
@@ -23556,7 +24169,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "tiratwist",
@@ -23587,7 +24201,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "other"
   },
   {
     "id": "towne-market",
@@ -23630,7 +24245,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "transylvania-meat-co",
@@ -23661,7 +24277,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "trenton-halal-packing",
@@ -23699,11 +24316,12 @@
     ],
     "sitemap_lastmod": "2026-10-23",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "true-north-foods",
@@ -23713,15 +24331,15 @@
     "category": "Slaughterhouse",
     "status": "CERTIFIED",
     "metro_area": null,
-    "street_address": "Winnipeg, Canada",
+    "street_address": "Winnipeg, MB, Canada",
     "city": "Winnipeg",
-    "state": "Missouri",
-    "country": "United States Of America",
-    "latitude": 37.6044889,
-    "longitude": -92.30222,
+    "state": "Manitoba",
+    "country": "Canada",
+    "latitude": 49.895422,
+    "longitude": -97.138514,
     "phone": "(204) 797-1036",
     "email": null,
-    "website": "http://truenorthfoods.ca/",
+    "website": "http://www.winnipeg.ca/interhom/",
     "certification_number": 726,
     "valid_through": "2026-12-31",
     "hours": {
@@ -23736,13 +24354,14 @@
     "certified_products": [
       "Beef"
     ],
-    "sitemap_lastmod": "2026-11-10",
+    "sitemap_lastmod": "2026-12-10",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "turan-uyghur-kitchen",
@@ -23783,7 +24402,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "turan-uyghur-kitchen-houston",
@@ -23825,7 +24445,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "turan-uyghur-kitchen-katy",
@@ -23867,7 +24488,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "umma-brothers",
@@ -23910,7 +24532,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "urban-crust-pizza-grill",
@@ -23951,7 +24574,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "urooj-caterers-and-bbq",
@@ -23995,7 +24619,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "us-halal-meat",
@@ -24035,7 +24660,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "valley-meat-packing-corp",
@@ -24077,7 +24703,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "villa-palermo",
@@ -24117,7 +24744,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "vita-vita-international",
@@ -24165,7 +24793,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "other"
   },
   {
     "id": "wah-taj",
@@ -24208,7 +24837,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "walden-groceries",
@@ -24251,7 +24881,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "watan-market",
@@ -24293,7 +24924,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "we-got-meat-farms",
@@ -24334,7 +24966,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "westminster-meat-packing-inc",
@@ -24375,7 +25008,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "wholesale-halal-meat",
@@ -24417,7 +25051,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "wok-flame",
@@ -24458,7 +25093,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": true,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "wok-grill",
@@ -24499,7 +25135,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "world-fresh-market",
@@ -24542,7 +25179,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "world-of-spice",
@@ -24581,11 +25219,12 @@
     ],
     "sitemap_lastmod": "2026-08-11",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "yaman-halal-meat",
@@ -24627,7 +25266,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "yay-nuts",
@@ -24654,11 +25294,12 @@
     ],
     "sitemap_lastmod": "2026-12-02",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "yunus-halal-meat",
@@ -24696,11 +25337,12 @@
     ],
     "sitemap_lastmod": "2026-09-15",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "zabiha-chicken-and-sub",
@@ -24741,7 +25383,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "zabiha-halal-meat-processors",
@@ -24785,7 +25428,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "zacs-burger",
@@ -24826,7 +25470,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "zahid-nihari",
@@ -24869,7 +25514,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "zaika-restaurant-",
@@ -24908,11 +25554,12 @@
     ],
     "sitemap_lastmod": "2026-09-03",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "restaurant"
   },
   {
     "id": "zam-zam-fresh-market",
@@ -24955,7 +25602,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "zam-zam-market",
@@ -24994,11 +25642,12 @@
     ],
     "sitemap_lastmod": "2026-10-12",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "checked_on": "2026-12-10",
+    "last_seen": "2026-12-11",
+    "checked_on": "2026-12-11",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "zbest-foods",
@@ -25032,7 +25681,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "producer"
   },
   {
     "id": "zeenat-by-mariam-aslam-2",
@@ -25072,7 +25722,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "other"
   },
   {
     "id": "zem-zem-grocery",
@@ -25115,7 +25766,8 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   },
   {
     "id": "zubaidah-halal-meat-grocery",
@@ -25158,6 +25810,7 @@
     "checked_on": "2026-12-10",
     "certification_expired": false,
     "stale": false,
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   }
 ]

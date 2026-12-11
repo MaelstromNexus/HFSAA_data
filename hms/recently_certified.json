@@ -1,5 +1,42 @@
 [
   {
+    "id": "bison-burger",
+    "url": "https://hmsusa.org/certified-detail/bison-burger",
+    "name": "Bison Burger",
+    "schema_type": "Restaurant",
+    "category": "Restaurants",
+    "status": "REINSTATED / RECERTIFIED",
+    "metro_area": null,
+    "street_address": "598 Potter Rd, Des Plaines, IL 60016",
+    "city": "Maine Township",
+    "state": "Illinois",
+    "country": "United States Of America",
+    "latitude": 42.043363,
+    "longitude": -87.860112,
+    "phone": "(224) 601-4031",
+    "email": null,
+    "website": "http://www.zombieburgershakelab.com/",
+    "certification_number": 112,
+    "valid_through": "2027-12-31",
+    "hours": {
+      "Monday": "10:00 AM -11:00 PM",
+      "Tuesday": "10:00 AM -11:00 PM",
+      "Wednesday": "10:00 AM -11:00 PM",
+      "Thursday": "10:00 AM -11:00 PM",
+      "Friday": "10:00 AM -11:00 PM",
+      "Saturday": "10:00 AM -11:00 PM",
+      "Sunday": "10:00 AM -11:00 PM"
+    },
+    "certified_products": [
+      "Chicken",
+      "Beef"
+    ],
+    "sitemap_lastmod": "2026-12-10",
+    "certified_on": "2026-12-11",
+    "certifier": "HMS",
+    "place_type": "restaurant"
+  },
+  {
     "id": "al-syed-halal-meat-grocery",
     "url": "https://hmsusa.org/certified-detail/al-syed-halal-meat-grocery",
     "name": "Al-Syed Halal Meat & Grocery",
@@ -35,6 +72,7 @@
     ],
     "sitemap_lastmod": "2026-12-10",
     "certified_on": "2026-12-10",
-    "certifier": "HMS"
+    "certifier": "HMS",
+    "place_type": "store"
   }
 ]

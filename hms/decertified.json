@@ -23,8 +23,9 @@
     "sitemap_lastmod": "2026-11-20",
     "decertified_on": "2026-12-10",
     "decertified_reason": "status: NO LONGER CERTIFIED",
-    "checked_on": "2026-12-10",
+    "checked_on": "2026-12-11",
     "certifier": "HMS",
+    "place_type": "restaurant",
     "coordinates_source": "geocoded",
     "geocode_accuracy": "range_interpolation"
   },
@@ -52,8 +53,9 @@
     "sitemap_lastmod": "2026-11-20",
     "decertified_on": "2026-12-10",
     "decertified_reason": "status: NO LONGER CERTIFIED",
-    "checked_on": "2026-12-10",
+    "checked_on": "2026-12-11",
     "certifier": "HMS",
+    "place_type": "store",
     "coordinates_source": "geocoded",
     "geocode_accuracy": "range_interpolation"
   },
@@ -84,6 +86,7 @@
     "checked_on": "2026-12-10",
     "certifier": "HMS",
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "rooftop"
+    "geocode_accuracy": "rooftop",
+    "place_type": "restaurant"
   }
 ]
