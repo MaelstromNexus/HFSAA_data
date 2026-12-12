@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-11T10:37:44Z",
+  "last_checked": "2026-12-12T10:13:18Z",
   "source": "pages",
   "counts": {
     "certified": 164,
@@ -265,5 +265,6 @@
     "/sun-chinese-cuisine/",
     "/the-honest-burgers-and-fried-chicken/"
   ],
+  "cross_certified": 0,
   "certifier": "HMA"
 }

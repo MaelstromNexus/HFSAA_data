@@ -71,6 +71,26 @@
     "longitude": -79.678341,
     "coordinates_source": "geocoded",
     "geocode_accuracy": "rooftop",
-    "place_type": "producer"
+    "place_type": "producer",
+    "street": "7956 Torbram Rd. Unit-13&14. Brampton Ontario L6T 5A2",
+    "city": null,
+    "region": null,
+    "postal_code": "L6T 5A2",
+    "country_code": "CA",
+    "scope": "partial",
+    "scope_note": null,
+    "certified_items": [
+      "Chicken Samosa",
+      "Beef Samosa",
+      "Chicken Spring Roll",
+      "Beef Spring Rolls",
+      "Chicken Kebab",
+      "Beef Kabab",
+      "Chapli Kabab Chicken",
+      "Chapli Kebab Beef",
+      "Chapli Kabab Goat"
+    ],
+    "not_certified": null,
+    "certified": false
   }
 ]
