@@ -1,16 +1,16 @@
 {
-  "last_checked": "2026-12-11T10:31:07Z",
+  "last_checked": "2026-12-12T10:06:39Z",
   "source": "function",
   "counts": {
-    "certified": 317,
+    "certified": 316,
     "recently_certified": 44,
-    "decertified": 20
+    "decertified": 21
   },
   "changes": {
     "certified": {
       "added": [],
       "removed": [
-        "faa42ca6-0222-4a94-a152-242600324e3c"
+        "bbde8d98-208e-4a46-bb43-95834ed51e70"
       ]
     },
     "recently_certified": {
@@ -19,10 +19,11 @@
     },
     "decertified": {
       "added": [
-        "faa42ca6-0222-4a94-a152-242600324e3c"
+        "bbde8d98-208e-4a46-bb43-95834ed51e70"
       ],
       "removed": []
     }
   },
+  "cross_certified": 10,
   "certifier": "HFSAA"
 }
