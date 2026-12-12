@@ -27,7 +27,16 @@
     "certifier": "HMS",
     "place_type": "restaurant",
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "range_interpolation"
+    "geocode_accuracy": "range_interpolation",
+    "street": "10S410 Kingery Hwy ste. 1",
+    "region": "IL",
+    "postal_code": "60527",
+    "country_code": "US",
+    "scope": null,
+    "scope_note": null,
+    "certified_items": [],
+    "not_certified": null,
+    "certified": false
   },
   {
     "id": "al-musawwir-zabiha-halal-market",
@@ -57,7 +66,16 @@
     "certifier": "HMS",
     "place_type": "store",
     "coordinates_source": "geocoded",
-    "geocode_accuracy": "range_interpolation"
+    "geocode_accuracy": "range_interpolation",
+    "street": "10S410 Kingery Hwy ste. 1",
+    "region": "IL",
+    "postal_code": "60527",
+    "country_code": "US",
+    "scope": null,
+    "scope_note": null,
+    "certified_items": [],
+    "not_certified": null,
+    "certified": false
   },
   {
     "id": "bbq-king-express-plano",
@@ -87,6 +105,15 @@
     "certifier": "HMS",
     "coordinates_source": "geocoded",
     "geocode_accuracy": "rooftop",
-    "place_type": "restaurant"
+    "place_type": "restaurant",
+    "street": "6900 ALMA DR",
+    "region": "TX",
+    "postal_code": "75023",
+    "country_code": "US",
+    "scope": null,
+    "scope_note": null,
+    "certified_items": [],
+    "not_certified": null,
+    "certified": false
   }
 ]

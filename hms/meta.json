@@ -1,21 +1,21 @@
 {
-  "last_checked": "2026-12-11T10:41:41Z",
+  "last_checked": "2026-12-12T10:17:08Z",
   "source": "pages",
   "counts": {
-    "certified": 613,
-    "recently_certified": 2,
+    "certified": 614,
+    "recently_certified": 3,
     "decertified": 3
   },
   "changes": {
     "certified": {
       "added": [
-        "bison-burger"
+        "gyro-king-halal"
       ],
       "removed": []
     },
     "recently_certified": {
       "added": [
-        "bison-burger"
+        "gyro-king-halal"
       ],
       "removed": []
     },
@@ -255,6 +255,7 @@
     "guacado-mexican-grill-only-this-location",
     "gugu-chicken",
     "gyro-hut-and-grill",
+    "gyro-king-halal",
     "habeeb-meat-stop",
     "hadramout-restaurant-bakery",
     "halal-bros-kabab-grill",
@@ -648,5 +649,6 @@
     "zem-zem-grocery",
     "zubaidah-halal-meat-grocery"
   ],
+  "cross_certified": 10,
   "certifier": "HMS"
 }

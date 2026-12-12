@@ -1,5 +1,56 @@
 [
   {
+    "id": "gyro-king-halal",
+    "url": "https://hmsusa.org/certified-detail/gyro-king-halal",
+    "name": "GYRO KING HALAL",
+    "schema_type": "Restaurant",
+    "category": "Restaurants",
+    "status": "CERTIFIED",
+    "metro_area": "Houston",
+    "street_address": "7705 Westheimer Rd, Houston, TX 77063, USA",
+    "city": "Houston",
+    "state": "Texas",
+    "country": "United States Of America",
+    "latitude": 29.737176,
+    "longitude": -95.503973,
+    "phone": "(281) 974-1818",
+    "email": null,
+    "website": null,
+    "certification_number": 3449,
+    "valid_through": "2027-12-31",
+    "hours": {
+      "Monday": "11:00 AM -11:00 PM",
+      "Tuesday": "11:00 AM -11:00 PM",
+      "Wednesday": "11:00 AM -11:00 PM",
+      "Thursday": "11:00 AM -11:00 PM",
+      "Friday": "11:00 AM -12:00 AM",
+      "Saturday": "11:00 AM -12:00 AM",
+      "Sunday": "11:00 AM -11:00 PM"
+    },
+    "certified_products": [
+      "Chicken",
+      "Lamb",
+      "Beef"
+    ],
+    "sitemap_lastmod": "2026-12-11",
+    "certified_on": "2026-12-12",
+    "certifier": "HMS",
+    "place_type": "restaurant",
+    "street": "7705 Westheimer Rd",
+    "region": "TX",
+    "postal_code": "77063",
+    "country_code": "US",
+    "scope": "partial",
+    "scope_note": "Chicken, Lamb, Beef",
+    "certified_items": [
+      "Chicken",
+      "Lamb",
+      "Beef"
+    ],
+    "not_certified": null,
+    "certified": true
+  },
+  {
     "id": "bison-burger",
     "url": "https://hmsusa.org/certified-detail/bison-burger",
     "name": "Bison Burger",
@@ -34,7 +85,19 @@
     "sitemap_lastmod": "2026-12-10",
     "certified_on": "2026-12-11",
     "certifier": "HMS",
-    "place_type": "restaurant"
+    "place_type": "restaurant",
+    "street": "598 Potter Rd",
+    "region": "IL",
+    "postal_code": "60016",
+    "country_code": "US",
+    "scope": "partial",
+    "scope_note": "Chicken, Beef",
+    "certified_items": [
+      "Chicken",
+      "Beef"
+    ],
+    "not_certified": null,
+    "certified": true
   },
   {
     "id": "al-syed-halal-meat-grocery",
@@ -73,6 +136,20 @@
     "sitemap_lastmod": "2026-12-10",
     "certified_on": "2026-12-10",
     "certifier": "HMS",
-    "place_type": "store"
+    "place_type": "store",
+    "street": "22 C Hempstead Tpke",
+    "region": "NY",
+    "postal_code": "11735",
+    "country_code": "US",
+    "scope": "partial",
+    "scope_note": "Chicken, Lamb, Goat, Beef",
+    "certified_items": [
+      "Chicken",
+      "Lamb",
+      "Goat",
+      "Beef"
+    ],
+    "not_certified": null,
+    "certified": true
   }
 ]
