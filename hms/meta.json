@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-12T10:17:08Z",
+  "last_checked": "2026-12-13T10:26:27Z",
   "source": "pages",
   "counts": {
     "certified": 614,
@@ -8,15 +8,11 @@
   },
   "changes": {
     "certified": {
-      "added": [
-        "gyro-king-halal"
-      ],
+      "added": [],
       "removed": []
     },
     "recently_certified": {
-      "added": [
-        "gyro-king-halal"
-      ],
+      "added": [],
       "removed": []
     },
     "decertified": {
