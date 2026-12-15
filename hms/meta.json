@@ -1,27 +1,33 @@
 {
-  "last_checked": "2026-12-14T10:54:44Z",
+  "last_checked": "2026-12-15T10:40:21Z",
   "source": "pages",
   "counts": {
-    "certified": 614,
+    "certified": 612,
     "recently_certified": 3,
-    "decertified": 3
+    "decertified": 5
   },
   "changes": {
     "certified": {
       "added": [],
-      "removed": []
+      "removed": [
+        "royal-pizza",
+        "salaam-market"
+      ]
     },
     "recently_certified": {
       "added": [],
       "removed": []
     },
     "decertified": {
-      "added": [],
+      "added": [
+        "royal-pizza",
+        "salaam-market"
+      ],
       "removed": []
     }
   },
   "pages_planned": 88,
-  "pages_read": 88,
+  "pages_read": 86,
   "blocked": false,
   "failed_pages": [],
   "unknown_statuses": {
@@ -507,7 +513,6 @@
     "rezas-restaurant",
     "rickshaw-pakistani-indian-street-eats",
     "rooh-nutrition",
-    "royal-pizza",
     "rs-zabiha-halal-meat-grocery",
     "ruby-indo-pak-grocery-inc",
     "rude-rooster",
@@ -520,7 +525,6 @@
     "sagar-chinese-jackson-heights",
     "sagar-chinese-jamaica",
     "sagar-restaurant-only-this-restaurant-verify-address",
-    "salaam-market",
     "salam-market",
     "saleha-corner-store",
     "sals-hot-chicken",
