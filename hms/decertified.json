@@ -13,7 +13,7 @@
     "country": "United States Of America",
     "latitude": 42.8809956,
     "longitude": -78.8395363,
-    "phone": "(716) 400-3286",
+    "phone": "+17164003286",
     "email": null,
     "website": null,
     "certification_number": 3154,
@@ -47,7 +47,8 @@
     "certified": false,
     "also_certified_by": [],
     "decertified_on": "2026-12-15",
-    "decertified_reason": "removed from listing"
+    "decertified_reason": "removed from listing",
+    "phone_text": "(716) 400-3286"
   },
   {
     "id": "salaam-market",
@@ -63,7 +64,7 @@
     "country": "United States Of America",
     "latitude": 37.614108,
     "longitude": -77.496142,
-    "phone": "(804) 262-9950",
+    "phone": "+18042629950",
     "email": null,
     "website": null,
     "certification_number": 3284,
@@ -107,7 +108,8 @@
     "certified": false,
     "also_certified_by": [],
     "decertified_on": "2026-12-15",
-    "decertified_reason": "removed from listing"
+    "decertified_reason": "removed from listing",
+    "phone_text": "(804) 262-9950"
   },
   {
     "id": "al-musawwir-zabiha-halal-kitchen",
@@ -146,7 +148,8 @@
     "scope_note": null,
     "certified_items": [],
     "not_certified": null,
-    "certified": false
+    "certified": false,
+    "phone_text": null
   },
   {
     "id": "al-musawwir-zabiha-halal-market",
@@ -185,7 +188,8 @@
     "scope_note": null,
     "certified_items": [],
     "not_certified": null,
-    "certified": false
+    "certified": false,
+    "phone_text": null
   },
   {
     "id": "bbq-king-express-plano",
@@ -211,11 +215,11 @@
     "sitemap_lastmod": "2026-11-20",
     "decertified_on": "2026-12-10",
     "decertified_reason": "status: NO LONGER CERTIFIED",
-    "checked_on": "2026-12-10",
+    "checked_on": "2026-12-16",
     "certifier": "HMS",
+    "place_type": "restaurant",
     "coordinates_source": "geocoded",
     "geocode_accuracy": "rooftop",
-    "place_type": "restaurant",
     "street": "6900 ALMA DR",
     "region": "TX",
     "postal_code": "75023",
@@ -224,6 +228,7 @@
     "scope_note": null,
     "certified_items": [],
     "not_certified": null,
+    "phone_text": null,
     "certified": false
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-15T10:40:21Z",
+  "last_checked": "2026-12-16T00:45:56Z",
   "source": "pages",
   "counts": {
     "certified": 612,
@@ -9,25 +9,19 @@
   "changes": {
     "certified": {
       "added": [],
-      "removed": [
-        "royal-pizza",
-        "salaam-market"
-      ]
+      "removed": []
     },
     "recently_certified": {
       "added": [],
       "removed": []
     },
     "decertified": {
-      "added": [
-        "royal-pizza",
-        "salaam-market"
-      ],
+      "added": [],
       "removed": []
     }
   },
   "pages_planned": 88,
-  "pages_read": 86,
+  "pages_read": 88,
   "blocked": false,
   "failed_pages": [],
   "unknown_statuses": {

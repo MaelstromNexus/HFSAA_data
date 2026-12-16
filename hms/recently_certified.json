@@ -13,7 +13,7 @@
     "country": "United States Of America",
     "latitude": 29.737176,
     "longitude": -95.503973,
-    "phone": "(281) 974-1818",
+    "phone": "+12819741818",
     "email": null,
     "website": null,
     "certification_number": 3449,
@@ -48,7 +48,8 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true
+    "certified": true,
+    "phone_text": "(281) 974-1818"
   },
   {
     "id": "bison-burger",
@@ -64,7 +65,7 @@
     "country": "United States Of America",
     "latitude": 42.043363,
     "longitude": -87.860112,
-    "phone": "(224) 601-4031",
+    "phone": "+12246014031",
     "email": null,
     "website": "http://www.zombieburgershakelab.com/",
     "certification_number": 112,
@@ -97,7 +98,8 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true
+    "certified": true,
+    "phone_text": "(224) 601-4031"
   },
   {
     "id": "al-syed-halal-meat-grocery",
@@ -113,7 +115,7 @@
     "country": "United States Of America",
     "latitude": 40.729427,
     "longitude": -73.462278,
-    "phone": "(516) 280-7477",
+    "phone": "+15162807477",
     "email": null,
     "website": null,
     "certification_number": 3371,
@@ -150,6 +152,7 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true
+    "certified": true,
+    "phone_text": "(516) 280-7477"
   }
 ]
