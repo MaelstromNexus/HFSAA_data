@@ -18,7 +18,7 @@
     "website": null,
     "certification_number": 3154,
     "valid_through": "2026-12-31",
-    "hours": {},
+    "hours": null,
     "certified_products": [
       "Chicken",
       "Lamb",
@@ -48,7 +48,12 @@
     "also_certified_by": [],
     "decertified_on": "2026-12-15",
     "decertified_reason": "removed from listing",
-    "phone_text": "(716) 400-3286"
+    "phone_text": "(716) 400-3286",
+    "display_name": "Royal Pizza",
+    "name_note": null,
+    "certificate_number": 3154,
+    "source_url": "https://hmsusa.org/certified-detail/royal-pizza",
+    "expired": false
   },
   {
     "id": "salaam-market",
@@ -70,13 +75,13 @@
     "certification_number": 3284,
     "valid_through": "2026-12-31",
     "hours": {
-      "Monday": "10:00 AM -7:00 PM",
-      "Tuesday": "10:00 AM -7:00 PM",
-      "Wednesday": "10:00 AM -7:00 PM",
-      "Thursday": "10:00 AM -7:00 PM",
-      "Friday": "10:00 AM -7:00 PM",
-      "Saturday": "10:00 AM -7:00 PM",
-      "Sunday": "10:00 AM -7:00 PM"
+      "Monday": "10:00 AM – 7:00 PM",
+      "Tuesday": "10:00 AM – 7:00 PM",
+      "Wednesday": "10:00 AM – 7:00 PM",
+      "Thursday": "10:00 AM – 7:00 PM",
+      "Friday": "10:00 AM – 7:00 PM",
+      "Saturday": "10:00 AM – 7:00 PM",
+      "Sunday": "10:00 AM – 7:00 PM"
     },
     "certified_products": [
       "Chicken",
@@ -109,7 +114,12 @@
     "also_certified_by": [],
     "decertified_on": "2026-12-15",
     "decertified_reason": "removed from listing",
-    "phone_text": "(804) 262-9950"
+    "phone_text": "(804) 262-9950",
+    "display_name": "Salaam Market",
+    "name_note": null,
+    "certificate_number": 3284,
+    "source_url": "https://hmsusa.org/certified-detail/salaam-market",
+    "expired": false
   },
   {
     "id": "al-musawwir-zabiha-halal-kitchen",
@@ -130,12 +140,12 @@
     "website": null,
     "certification_number": 3377,
     "valid_through": null,
-    "hours": {},
+    "hours": null,
     "certified_products": [],
     "sitemap_lastmod": "2026-11-20",
     "decertified_on": "2026-12-10",
     "decertified_reason": "status: NO LONGER CERTIFIED",
-    "checked_on": "2026-12-11",
+    "checked_on": "2026-12-16",
     "certifier": "HMS",
     "place_type": "restaurant",
     "coordinates_source": "geocoded",
@@ -148,8 +158,13 @@
     "scope_note": null,
     "certified_items": [],
     "not_certified": null,
+    "phone_text": null,
     "certified": false,
-    "phone_text": null
+    "display_name": "AL MUSAWWIR ZABIHA HALAL KITCHEN",
+    "name_note": null,
+    "certificate_number": 3377,
+    "source_url": "https://hmsusa.org/certified-detail/al-musawwir-zabiha-halal-kitchen",
+    "expired": null
   },
   {
     "id": "al-musawwir-zabiha-halal-market",
@@ -170,12 +185,12 @@
     "website": null,
     "certification_number": 3378,
     "valid_through": null,
-    "hours": {},
+    "hours": null,
     "certified_products": [],
     "sitemap_lastmod": "2026-11-20",
     "decertified_on": "2026-12-10",
     "decertified_reason": "status: NO LONGER CERTIFIED",
-    "checked_on": "2026-12-11",
+    "checked_on": "2026-12-16",
     "certifier": "HMS",
     "place_type": "store",
     "coordinates_source": "geocoded",
@@ -188,8 +203,13 @@
     "scope_note": null,
     "certified_items": [],
     "not_certified": null,
+    "phone_text": null,
     "certified": false,
-    "phone_text": null
+    "display_name": "Al-Musawwir Zabiha Halal Market",
+    "name_note": null,
+    "certificate_number": 3378,
+    "source_url": "https://hmsusa.org/certified-detail/al-musawwir-zabiha-halal-market",
+    "expired": null
   },
   {
     "id": "bbq-king-express-plano",
@@ -210,7 +230,7 @@
     "website": null,
     "certification_number": 142,
     "valid_through": null,
-    "hours": {},
+    "hours": null,
     "certified_products": [],
     "sitemap_lastmod": "2026-11-20",
     "decertified_on": "2026-12-10",
@@ -229,6 +249,11 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "certified": false,
+    "display_name": "BBQ King Express (Plano)",
+    "name_note": null,
+    "certificate_number": 142,
+    "source_url": "https://hmsusa.org/certified-detail/bbq-king-express-plano",
+    "expired": null
   }
 ]

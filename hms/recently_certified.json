@@ -19,13 +19,13 @@
     "certification_number": 3449,
     "valid_through": "2027-12-31",
     "hours": {
-      "Monday": "11:00 AM -11:00 PM",
-      "Tuesday": "11:00 AM -11:00 PM",
-      "Wednesday": "11:00 AM -11:00 PM",
-      "Thursday": "11:00 AM -11:00 PM",
-      "Friday": "11:00 AM -12:00 AM",
-      "Saturday": "11:00 AM -12:00 AM",
-      "Sunday": "11:00 AM -11:00 PM"
+      "Monday": "11:00 AM – 11:00 PM",
+      "Tuesday": "11:00 AM – 11:00 PM",
+      "Wednesday": "11:00 AM – 11:00 PM",
+      "Thursday": "11:00 AM – 11:00 PM",
+      "Friday": "11:00 AM – 12:00 AM",
+      "Saturday": "11:00 AM – 12:00 AM",
+      "Sunday": "11:00 AM – 11:00 PM"
     },
     "certified_products": [
       "Chicken",
@@ -49,7 +49,14 @@
     ],
     "not_certified": null,
     "certified": true,
-    "phone_text": "(281) 974-1818"
+    "phone_text": "(281) 974-1818",
+    "display_name": "GYRO KING HALAL",
+    "name_note": null,
+    "certificate_number": 3449,
+    "source_url": "https://hmsusa.org/certified-detail/gyro-king-halal",
+    "expired": false,
+    "checked_on": "2026-12-15",
+    "stale": false
   },
   {
     "id": "bison-burger",
@@ -71,13 +78,13 @@
     "certification_number": 112,
     "valid_through": "2027-12-31",
     "hours": {
-      "Monday": "10:00 AM -11:00 PM",
-      "Tuesday": "10:00 AM -11:00 PM",
-      "Wednesday": "10:00 AM -11:00 PM",
-      "Thursday": "10:00 AM -11:00 PM",
-      "Friday": "10:00 AM -11:00 PM",
-      "Saturday": "10:00 AM -11:00 PM",
-      "Sunday": "10:00 AM -11:00 PM"
+      "Monday": "10:00 AM – 11:00 PM",
+      "Tuesday": "10:00 AM – 11:00 PM",
+      "Wednesday": "10:00 AM – 11:00 PM",
+      "Thursday": "10:00 AM – 11:00 PM",
+      "Friday": "10:00 AM – 11:00 PM",
+      "Saturday": "10:00 AM – 11:00 PM",
+      "Sunday": "10:00 AM – 11:00 PM"
     },
     "certified_products": [
       "Chicken",
@@ -99,7 +106,14 @@
     ],
     "not_certified": null,
     "certified": true,
-    "phone_text": "(224) 601-4031"
+    "phone_text": "(224) 601-4031",
+    "display_name": "Bison Burger",
+    "name_note": null,
+    "certificate_number": 112,
+    "source_url": "https://hmsusa.org/certified-detail/bison-burger",
+    "expired": false,
+    "checked_on": "2026-12-11",
+    "stale": false
   },
   {
     "id": "al-syed-halal-meat-grocery",
@@ -121,13 +135,13 @@
     "certification_number": 3371,
     "valid_through": "2027-12-31",
     "hours": {
-      "Monday": "10:00 AM -10:00 PM",
-      "Tuesday": "10:00 AM -10:00 PM",
-      "Wednesday": "10:00 AM -10:00 PM",
-      "Thursday": "10:00 AM -10:00 PM",
-      "Friday": "10:00 AM -10:00 PM",
-      "Saturday": "10:00 AM -10:00 PM",
-      "Sunday": "10:00 AM -10:00 PM"
+      "Monday": "10:00 AM – 10:00 PM",
+      "Tuesday": "10:00 AM – 10:00 PM",
+      "Wednesday": "10:00 AM – 10:00 PM",
+      "Thursday": "10:00 AM – 10:00 PM",
+      "Friday": "10:00 AM – 10:00 PM",
+      "Saturday": "10:00 AM – 10:00 PM",
+      "Sunday": "10:00 AM – 10:00 PM"
     },
     "certified_products": [
       "Chicken",
@@ -153,6 +167,13 @@
     ],
     "not_certified": null,
     "certified": true,
-    "phone_text": "(516) 280-7477"
+    "phone_text": "(516) 280-7477",
+    "display_name": "Al-Syed Halal Meat & Grocery",
+    "name_note": null,
+    "certificate_number": 3371,
+    "source_url": "https://hmsusa.org/certified-detail/al-syed-halal-meat-grocery",
+    "expired": false,
+    "checked_on": "2026-12-16",
+    "stale": false
   }
 ]
