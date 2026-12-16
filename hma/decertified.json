@@ -92,6 +92,12 @@
     ],
     "not_certified": null,
     "certified": false,
-    "phone_text": "905-799-9345"
+    "phone_text": "905-799-9345",
+    "hours": null,
+    "display_name": "Bite Yo / Imperial Foods",
+    "name_note": null,
+    "certificate_number": null,
+    "source_url": "https://hmacanada.org/hma-processed-meat-deli-products/bite-yo/",
+    "expired": null
   }
 ]
