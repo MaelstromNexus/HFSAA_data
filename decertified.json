@@ -32,7 +32,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "Sham Farms",
+    "name_note": "Butcher Dept Only",
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "2b285ca7-09dd-4e61-a479-b98e428f4874",
@@ -67,7 +76,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "YAAAS TEA Farmingdale",
+    "name_note": null,
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "6613529b-7884-4791-b51b-3240e45bbbdf",
@@ -102,7 +120,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "Jasmine Restaurant & Market",
+    "name_note": null,
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "5459ac53-2c26-4974-add3-60994b8cb16c",
@@ -137,7 +164,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "Pista House",
+    "name_note": null,
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "d964243a-890c-4344-b8fd-36d116c391b7",
@@ -172,7 +208,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "Falafel Corner",
+    "name_note": null,
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "8ac14cef-ed49-41a7-8748-3b85c6893cb3",
@@ -207,7 +252,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "Gyro King",
+    "name_note": null,
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "bbb9d325-b93f-493a-8a61-9e45fcc9c158",
@@ -242,7 +296,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "Fattoush",
+    "name_note": null,
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "8ea7abd2-a31c-49e4-bb87-0b30b4ec35a4",
@@ -277,7 +340,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "Mars Kitchen",
+    "name_note": null,
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "66a1a0db-415b-41be-a637-d67d0bd7aab9",
@@ -312,7 +384,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "Guac Time Mexican Grill",
+    "name_note": null,
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "26bc1717-3c9a-4231-a694-5f0f4ecdbb0c",
@@ -347,7 +428,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "Charo Chicken Lakewood (HALAL)",
+    "name_note": null,
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "3f3248d3-71c8-4202-8135-537f404d084e",
@@ -382,7 +472,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "Myanmar Thai Foods",
+    "name_note": null,
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "f73f6067-874c-4bba-ad00-dbc0893ab0b6",
@@ -417,7 +516,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "The Lady Bawarchi",
+    "name_note": null,
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "354cf6ac-1067-4f1c-89da-a17a45c39387",
@@ -452,7 +560,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "Hyderabad House",
+    "name_note": null,
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "75953e4b-60ac-437b-ad1b-450458fe093f",
@@ -487,7 +604,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "Pak Sweets on Devon",
+    "name_note": null,
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "dd808cac-00aa-474f-96e7-41bde08489d0",
@@ -522,7 +648,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "Shaghf Cafe Villa park",
+    "name_note": null,
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "56289ddb-cace-40ed-9e85-087549be5b86",
@@ -557,7 +692,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "Atams Pizza & Wings",
+    "name_note": null,
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "e9b6feb6-66c5-4ae9-aae6-113b4ec4845c",
@@ -592,7 +736,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "Haafiz Food Mart",
+    "name_note": "Butcher Dept Only",
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "3330b478-0909-4842-9d56-639cadcc452e",
@@ -627,7 +780,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "Habibi's Hot Chicken",
+    "name_note": null,
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "78567246-e43e-4581-9a5d-fe97e6e024d9",
@@ -662,7 +824,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "Greens N Grills",
+    "name_note": null,
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "eb0c8a41-88f3-4b17-8fed-02164b45f0b5",
@@ -697,7 +868,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "Habibi's Hot Chicken",
+    "name_note": null,
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "0032b302-f6c7-44ef-bd9e-0dfa98c7fae9",
@@ -732,6 +912,15 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "The Fryer House - Nebraska Ave",
+    "name_note": null,
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   }
 ]

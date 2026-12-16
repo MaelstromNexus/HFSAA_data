@@ -32,7 +32,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Indus Food of Laurel",
+    "name_note": "Butcher Dept. Only",
+    "certificate_number": "M-B05DFC9C07",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-B05DFC9C07",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "7603eb46-ebdd-48a0-a5b8-60aa735d4e29",
@@ -67,7 +76,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Halal Hunan Village",
+    "name_note": null,
+    "certificate_number": "R-B5D3A8526E",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-B5D3A8526E",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "576d97de-1319-4d3a-9fe6-a765dd64b8a0",
@@ -102,7 +120,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "REDWHITE BONELESS RAMEN",
+    "name_note": null,
+    "certificate_number": "R-91458A63DE",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-91458A63DE",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "74ad5242-6932-4b49-808b-83cbf530c066",
@@ -137,7 +164,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "The Asiatique Bistro",
+    "name_note": null,
+    "certificate_number": "R-ECFF469B6D",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-ECFF469B6D",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "65ab3f76-9724-4593-b25a-45f0b4b05c6c",
@@ -172,7 +208,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": false
+    "hours": null,
+    "certified": false,
+    "display_name": "Al Huda market",
+    "name_note": "Butcher Dept. Only",
+    "certificate_number": null,
+    "source_url": null,
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "e063bd51-82aa-4c13-9b2c-3fdde61687c7",
@@ -207,7 +252,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Hyderabad Delights",
+    "name_note": null,
+    "certificate_number": "R-37796855F6",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-37796855F6",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "3cbd67e8-35ba-463f-a94b-d255a7d21410",
@@ -242,7 +296,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Daily Drops Burmese Cuisine",
+    "name_note": null,
+    "certificate_number": "R-FBF665CE62",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-FBF665CE62",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "68e34283-738e-420f-b267-96269ea21fa9",
@@ -277,7 +340,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "ZAFRAAN",
+    "name_note": null,
+    "certificate_number": "R-D1EC003F24",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-D1EC003F24",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "d068e52f-859f-412d-8a91-cd6af14bf975",
@@ -312,7 +384,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Guac Time Mexican Grill",
+    "name_note": null,
+    "certificate_number": "R-FB45197599",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-FB45197599",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "3756b400-fd82-4aef-9c49-9b5e5661fa4b",
@@ -347,7 +428,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "The Port Of Peri Peri Des Plaines",
+    "name_note": null,
+    "certificate_number": "R-DFA7E4374F",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-DFA7E4374F",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "18d1ce2e-678a-4af6-b68c-5e8931c24dac",
@@ -382,7 +472,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Vasco’s PeriPeri Naperville",
+    "name_note": null,
+    "certificate_number": "R-0F8803F81F",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-0F8803F81F",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "3667c4ba-17d6-4c75-a383-ab8c507c2d95",
@@ -417,7 +516,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "FiLLi Cafe",
+    "name_note": null,
+    "certificate_number": "R-414128FA15",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-414128FA15",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "e0f6e945-6b4d-4011-a577-f3011222310b",
@@ -452,7 +560,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Medina Bazaar Indian & Pakistani",
+    "name_note": "Butcher Dept. Only",
+    "certificate_number": "M-FB53D5EF64",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-FB53D5EF64",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "22015d33-683e-48ef-8358-46ae6162f693",
@@ -487,7 +604,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Namkeen Hot Chicken",
+    "name_note": null,
+    "certificate_number": "R-5B284598D4",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-5B284598D4",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "6758522b-c62e-4e91-bc3f-81e35977e4fc",
@@ -522,7 +648,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "La Familia Tacos - Halal Mexican Grill",
+    "name_note": null,
+    "certificate_number": "R-7B33EC658A",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-7B33EC658A",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "685a7a6c-bfeb-492c-ab25-b336da6aaa5e",
@@ -557,7 +692,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Buns on Fire Brookfield",
+    "name_note": null,
+    "certificate_number": "R-4FEDFE717B",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-4FEDFE717B",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "74d1ca67-794e-4fcc-9e83-e709cd420b3c",
@@ -592,7 +736,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Eden’s Butchery & Deli",
+    "name_note": "Butcher Dept. Only",
+    "certificate_number": "M-EAD41B252C",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-EAD41B252C",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "b3617395-ad26-4d8e-af23-da72b01ee0e8",
@@ -627,7 +780,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Crave Thai Halal",
+    "name_note": null,
+    "certificate_number": "R-78D2C085B9",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-78D2C085B9",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "99f750b3-b917-4e64-bbb7-dc91c06ab4ec",
@@ -662,7 +824,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Buns on Fire Brookfield",
+    "name_note": null,
+    "certificate_number": "R-4FEDFE717B",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-4FEDFE717B",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "fad126a2-57f8-4510-ae5c-82eea93be740",
@@ -697,7 +868,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Chi Tea- Hot Chicken, Burgers, & Wings",
+    "name_note": null,
+    "certificate_number": "R-4F246698A3",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-4F246698A3",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "640fff49-cc41-4ee0-b025-de5f1fd9dba3",
@@ -732,7 +912,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "The Burger Shop",
+    "name_note": null,
+    "certificate_number": "R-16D2F7C353",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-16D2F7C353",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "124250e2-1aa6-4afc-af58-dc39e3edc4b9",
@@ -767,7 +956,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Zingsters - Palo Alto",
+    "name_note": null,
+    "certificate_number": "R-7FE5F44062",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-7FE5F44062",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "359f5706-3260-4dc4-9186-40c00109dbc2",
@@ -802,7 +1000,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Al's Hot Chicken",
+    "name_note": null,
+    "certificate_number": "R-ADDEB6EAE7",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-ADDEB6EAE7",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "a6f11dec-95b9-4156-96a3-93e286b2bb53",
@@ -837,7 +1044,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "YoYo Burgers and Chicken",
+    "name_note": null,
+    "certificate_number": "R-B05CB79074",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-B05CB79074",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "fb64f58f-097f-4a8e-b74e-d76d0071ffba",
@@ -872,7 +1088,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "My Thai Halal Kitchen",
+    "name_note": null,
+    "certificate_number": "R-897015F331",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-897015F331",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "1beec9b3-2e95-4dfa-bc37-28e11db2d3bc",
@@ -907,7 +1132,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "SALT burgers + fries",
+    "name_note": null,
+    "certificate_number": "R-25933796CE",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-25933796CE",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "ffb2ad70-eadf-4422-adbb-c9026863ff9a",
@@ -942,7 +1176,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Naz's Halal Food - Lombard",
+    "name_note": null,
+    "certificate_number": "R-39C00AA5F2",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-39C00AA5F2",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "15c9f0c6-8bea-43d3-8f3d-2a5d8ea1df67",
@@ -977,7 +1220,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Tallowing",
+    "name_note": null,
+    "certificate_number": "R-BB600A4B9B",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-BB600A4B9B",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "e3ee4feb-0559-47a5-aec9-3390f7deb734",
@@ -1012,7 +1264,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Desilicious",
+    "name_note": null,
+    "certificate_number": "R-C890F32A2F",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-C890F32A2F",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "5a3e876e-f2df-4bca-8224-555733b11057",
@@ -1047,7 +1308,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Momo N Curry",
+    "name_note": null,
+    "certificate_number": "R-D7AFAC92FE",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-D7AFAC92FE",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "ea24c371-6d1d-49af-ac53-a1a417bf05fc",
@@ -1082,7 +1352,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Pizza Track",
+    "name_note": null,
+    "certificate_number": "R-0DD0E70B02",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-0DD0E70B02",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "0bab8c18-997d-4ffb-8cbd-8fb97c7e5387",
@@ -1117,7 +1396,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Makkah Mart",
+    "name_note": "Butcher Dept. Only",
+    "certificate_number": "M-933E9D0123",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-933E9D0123",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "d10cd0c8-837b-43f4-824d-0494b038b7d9",
@@ -1152,7 +1440,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Mideastern Mart",
+    "name_note": "Butcher Dept. Only",
+    "certificate_number": "M-E804CE471F",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-E804CE471F",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "afd01bfe-7e72-477c-a9ef-4dbcdbcf5771",
@@ -1187,7 +1484,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Zaitoon Kitchen",
+    "name_note": null,
+    "certificate_number": "R-3167E06147",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-3167E06147",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "844b125b-43a8-4b30-a986-351d710e59b0",
@@ -1222,7 +1528,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Naz's Halal Food - Lakeview",
+    "name_note": null,
+    "certificate_number": "R-4ECA9C7AD8",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-4ECA9C7AD8",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "ad5f6c52-25d9-4e77-8e4e-4494c810d7dc",
@@ -1257,7 +1572,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "PitStop Eatery",
+    "name_note": null,
+    "certificate_number": "R-C206D8AAD3",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-C206D8AAD3",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "e49800cc-153c-415b-88da-3cb0760ef960",
@@ -1292,7 +1616,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Triveni Supermarket",
+    "name_note": "Butcher Dept. Only",
+    "certificate_number": "M-2DD8971438",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-2DD8971438",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "c80c58af-e65f-4b72-936b-5f8b58cec568",
@@ -1327,7 +1660,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Frontier Karahi House",
+    "name_note": null,
+    "certificate_number": "R-EA192D46E1",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-EA192D46E1",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "7eeac588-2fcc-4eec-83a9-bc0c7523efa5",
@@ -1362,7 +1704,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Eggholic - Indian Street Food",
+    "name_note": null,
+    "certificate_number": "R-8BF1625029",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-8BF1625029",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "9a8ef03f-0c5c-4ace-8ad8-7f8c2efa22c7",
@@ -1397,7 +1748,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Halal Brothers Chicken",
+    "name_note": null,
+    "certificate_number": "R-ED03E7D7CA",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-ED03E7D7CA",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "5b132d1d-3f67-4b9c-a8f1-b66f0f638b93",
@@ -1432,7 +1792,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Safa Restaurant",
+    "name_note": null,
+    "certificate_number": "R-51965975C3",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-51965975C3",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "cec9e016-9fe0-4394-a466-b0b03a2e88a6",
@@ -1467,7 +1836,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Wing Zing - Wings Crafted with Passion I Zabiha Halal Wings & Smash Burgers in Lombard, IL",
+    "name_note": null,
+    "certificate_number": "R-5D2AEAFECE",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-5D2AEAFECE",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "fed5c8fa-2ea2-47ee-9948-5b776bff8391",
@@ -1502,7 +1880,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Bumper 2 Burger - Bridgeview",
+    "name_note": null,
+    "certificate_number": "R-8F7564624E",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-8F7564624E",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   },
   {
     "id": "a7607a6c-0ad6-482a-a7cc-fa962d3c87ce",
@@ -1537,6 +1924,15 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true
+    "hours": null,
+    "certified": true,
+    "display_name": "Port of Peri Peri",
+    "name_note": null,
+    "certificate_number": "R-E9A157D511",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-E9A157D511",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-16",
+    "stale": false
   }
 ]
