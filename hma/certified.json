@@ -7,10 +7,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "1-800-924-6810",
+    "phone": "+18009246810",
     "email": null,
     "address": "86 Moyal Court, Vaughan, ON. Canada, L4K 4R8",
-    "website": "www.auroranutrascience.com",
+    "website": "https://www.auroranutrascience.com",
     "certified_products_note": null,
     "products": [
       {
@@ -83,8 +83,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-10-08T18:15:58+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -118,6 +118,7 @@
       "Active-Liposomal® Vitamin C Capsules"
     ],
     "not_certified": null,
+    "phone_text": "1-800-924-6810",
     "certified": true,
     "also_certified_by": []
   },
@@ -129,10 +130,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "(514) 333-0039",
+    "phone": "+15143330039",
     "email": "info@bellgrain.com",
     "address": "3625 36e Av, Pointe-aux-Trembles, Montréal, QC, H1A 3K1",
-    "website": "www.bellgrain.com",
+    "website": "https://www.bellgrain.com",
     "certified_products_note": null,
     "products": [
       {
@@ -173,8 +174,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-09-18T22:59:39+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -200,6 +201,7 @@
       "Onion Powder"
     ],
     "not_certified": null,
+    "phone_text": "(514) 333-0039",
     "certified": true,
     "also_certified_by": []
   },
@@ -211,10 +213,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "416-368-0786",
+    "phone": "+14163680786",
     "email": "blazeburgerco@gmail.com",
     "address": "208 Queens Quay W, Toronto, ON M5J 2Y5",
-    "website": "www.blazeburger.ca",
+    "website": "https://www.blazeburger.ca",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -231,8 +233,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-09-19T00:31:08+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -250,6 +252,7 @@
     "scope_note": "All menu items prepared at this outlet are HMA Certified.",
     "certified_items": [],
     "not_certified": null,
+    "phone_text": "416-368-0786",
     "certified": true,
     "also_certified_by": []
   },
@@ -261,10 +264,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": "Simy Oliel",
-    "phone": "514-374-2700",
+    "phone": "+15143742700",
     "email": "info@canko.ca",
     "address": "8575 8e Avenue, Montréal, QC H1Z 2X2, Canada",
-    "website": "canko.ca",
+    "website": "https://canko.ca",
     "certified_products_note": "For a full list of certified products click here",
     "products": [],
     "not_certified_note": null,
@@ -276,8 +279,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-09-22T17:19:26+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -295,6 +298,7 @@
     "scope_note": "For a full list of certified products click here",
     "certified_items": [],
     "not_certified": null,
+    "phone_text": "514-374-2700",
     "certified": true,
     "also_certified_by": []
   },
@@ -306,10 +310,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "226-350-7841",
+    "phone": "+12263507841",
     "email": "windsor@chainsmoker.ca",
     "address": "Unit 1 , 1690 Huron Church Road, Windsor , Ontario N9C 2L1",
-    "website": "www.chainsmoker.ca",
+    "website": "https://www.chainsmoker.ca",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -328,12 +332,16 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-09-19T00:02:28+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
     "place_type": "restaurant",
+    "latitude": 42.286313,
+    "longitude": -83.056692,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop",
     "street": "Unit 1",
     "city": "Windsor",
     "region": "ON",
@@ -343,6 +351,7 @@
     "scope_note": "All menu items prepared at this outlet are HMA Certified.",
     "certified_items": [],
     "not_certified": null,
+    "phone_text": "226-350-7841",
     "certified": true,
     "also_certified_by": []
   },
@@ -354,10 +363,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": "Contact: Muhammad Ghauri",
-    "phone": "519- 621 8155",
+    "phone": "+15196218155",
     "email": null,
     "address": "800 Franklin Blvr, Cambridge, ON, N1R 7Z1",
-    "website": "www.cluckskitchen.com",
+    "website": "https://www.cluckskitchen.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -376,8 +385,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-10-09T22:41:43+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -395,6 +404,7 @@
     "scope_note": "All menu items prepared at this outlet are HMA Certified.",
     "certified_items": [],
     "not_certified": null,
+    "phone_text": "519- 621 8155",
     "certified": true,
     "also_certified_by": []
   },
@@ -406,10 +416,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "905-686-3100",
+    "phone": "+19056863100",
     "email": null,
     "address": "# B1A - 77 Billy Bishop Way, North York, ON, M3K 2C8",
-    "website": "www.dspotdessert.com",
+    "website": "https://www.dspotdessert.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": "The sausages and brisket at this location are not presently certified. Efforts are underway to secure certified supplies. This does not imply that the current products are not halal. We appreciate your understanding.",
@@ -428,8 +438,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-07-14T14:52:29+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -447,6 +457,7 @@
     "scope_note": "All menu items prepared at this outlet are HMA Certified.",
     "certified_items": [],
     "not_certified": "The sausages and brisket at this location are not presently certified. Efforts are underway to secure certified supplies. This does not imply that the current products are not halal. We appreciate your understanding.",
+    "phone_text": "905-686-3100",
     "certified": true,
     "also_certified_by": []
   },
@@ -458,7 +469,7 @@
     "section": "Home Business",
     "label": "Certified Company",
     "contact": "Farhaana Yunas",
-    "phone": "647 823 2724",
+    "phone": "+16478232724",
     "email": null,
     "address": "37 - 1160 King Rd, Burlington, Ontario",
     "website": null,
@@ -524,7 +535,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "647 823 2724"
   },
   {
     "id": "/grillados-dixie/",
@@ -534,10 +546,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "(905) 625-5558",
+    "phone": "+19056255558",
     "email": null,
     "address": "5165 Dixie Rd Unit 2B, Mississauga, ON L4W 4G1",
-    "website": "Grillados.ca",
+    "website": "https://Grillados.ca",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -555,8 +567,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-07-15T09:47:46+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -574,6 +586,7 @@
     "scope_note": "All menu items prepared at this outlet are HMA Certified.",
     "certified_items": [],
     "not_certified": null,
+    "phone_text": "(905) 625-5558",
     "certified": true,
     "also_certified_by": []
   },
@@ -585,7 +598,7 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "416-282-9898",
+    "phone": "+14162829898",
     "email": null,
     "address": "4379 Kingston Road Scarborough, Ontario M1E 2M9",
     "website": null,
@@ -624,7 +637,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "416-282-9898"
   },
   {
     "id": "/hma-certified-restaurants/b-boyz-the-burger-architects/",
@@ -653,21 +667,26 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-03-25T14:02:37+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
     "place_type": "restaurant",
+    "latitude": 43.756664,
+    "longitude": -79.76273,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop",
     "street": "905-790-037",
-    "city": null,
-    "region": null,
+    "city": "Brampton",
+    "region": "ON",
     "postal_code": null,
     "country_code": "CA",
     "scope": "whole",
     "scope_note": "All menu items prepared at this outlet are HMA Certified.",
     "certified_items": [],
     "not_certified": null,
+    "phone_text": null,
     "certified": true,
     "also_certified_by": []
   },
@@ -679,10 +698,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "519-304-9505",
+    "phone": "+15193049505",
     "email": null,
     "address": "800 Franklin Blvd, Unit A4, Cambridge, ON, N1r 7Z1",
-    "website": "www.bobashack.ca",
+    "website": "https://www.bobashack.ca",
     "certified_products_note": "All meals prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -718,7 +737,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "519-304-9505"
   },
   {
     "id": "/hma-certified-restaurants/boba-shack-erin-mills/",
@@ -728,10 +748,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "905-320- 0227",
+    "phone": "+19053200227",
     "email": null,
     "address": "4099 Erin Mills Pkwy #16, Mississauga, ON L5L 3P9",
-    "website": "www.bobashack.ca",
+    "website": "https://www.bobashack.ca",
     "certified_products_note": "All meals prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -767,7 +787,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905-320- 0227"
   },
   {
     "id": "/hma-certified-restaurants/boba-shack-guelph/",
@@ -777,10 +798,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "519-766-4646",
+    "phone": "+15197664646",
     "email": null,
     "address": "470 Woodlawn Rd E, Guelph, ON N1E 1B9",
-    "website": "www.bobashack.ca",
+    "website": "https://www.bobashack.ca",
     "certified_products_note": "All meals prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -816,7 +837,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "519-766-4646"
   },
   {
     "id": "/hma-certified-restaurants/boba-shack-st-catherines/",
@@ -826,10 +848,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "905 641 1113",
+    "phone": "+19056411113",
     "email": null,
     "address": "191 Welland Ave Unit #7, St. Catharines, ON L2R 2P3",
-    "website": "www.bobashack.ca",
+    "website": "https://www.bobashack.ca",
     "certified_products_note": "All meals prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -865,7 +887,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905 641 1113"
   },
   {
     "id": "/hma-certified-restaurants/chachees-chai-cafe-scarborough/",
@@ -875,10 +898,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "416 752 8787",
+    "phone": "+14167528787",
     "email": "Lebovic@chacheeschaicafe.com",
     "address": "69 Lebovic Ave D-101 Scarborough",
-    "website": "chacheeschaicafe.com",
+    "website": "https://chacheeschaicafe.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -914,7 +937,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "416 752 8787"
   },
   {
     "id": "/hma-certified-restaurants/chachees-chai-cafe-thorncliffe/",
@@ -924,10 +948,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "647-917-6664",
+    "phone": "+16479176664",
     "email": "Lebovic@chacheeschaicafe.com",
     "address": "62 Overlea Blvd unit 7b, East York, ON M4H 1C4",
-    "website": "chacheeschaicafe.com",
+    "website": "https://chacheeschaicafe.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -963,7 +987,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "647-917-6664"
   },
   {
     "id": "/hma-certified-restaurants/chainsmoker-urban-barbecue/",
@@ -973,10 +998,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "416-755-1222",
+    "phone": "+14167551222",
     "email": null,
     "address": "1892 Lawrence Ave E, Scarborough, ON M1R 2Y5",
-    "website": "chainsmoker.ca",
+    "website": "https://chainsmoker.ca",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -992,8 +1017,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-09-19T00:00:41+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -1011,6 +1036,7 @@
     "scope_note": "All menu items prepared at this outlet are HMA Certified.",
     "certified_items": [],
     "not_certified": null,
+    "phone_text": "416-755-1222",
     "certified": true,
     "also_certified_by": []
   },
@@ -1022,7 +1048,7 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "905-239-4040",
+    "phone": "+19052394040",
     "email": null,
     "address": "2200 Brock Rd Pickering C1V – 2P8",
     "website": null,
@@ -1057,7 +1083,12 @@
     "certified_items": [],
     "not_certified": "Samosas are not certified.",
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "latitude": 43.858638,
+    "longitude": -79.07952,
+    "coordinates_source": "manual",
+    "geocode_accuracy": null,
+    "phone_text": "905-239-4040"
   },
   {
     "id": "/hma-certified-restaurants/chicken-kitchen-lawrence/",
@@ -1067,10 +1098,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "416-913-8155",
+    "phone": "+14169138155",
     "email": null,
     "address": "3701 – 3715 Lawrence Ave E M1G 1P7",
-    "website": "www.chickenkitchen.ca",
+    "website": "https://www.chickenkitchen.ca",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -1106,7 +1137,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "416-913-8155"
   },
   {
     "id": "/hma-certified-restaurants/chicken-kitchen-pickering/",
@@ -1116,10 +1148,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "519-621-8155",
+    "phone": "+15196218155",
     "email": null,
     "address": "1900 Dixie Rd Unit 6, Pickering, ON L1V 6M4",
-    "website": "www.chickenkitchen.ca",
+    "website": "https://www.chickenkitchen.ca",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -1155,7 +1187,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "519-621-8155"
   },
   {
     "id": "/hma-certified-restaurants/chicken-kitchen-warden-lawrence/",
@@ -1165,10 +1198,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "416-752-8155",
+    "phone": "+14167528155",
     "email": null,
     "address": "2086A Lawrence Ave E, Scarborough, ON M1R 2Z5, Canada",
-    "website": "www.chickenkitchen.ca",
+    "website": "https://www.chickenkitchen.ca",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -1204,7 +1237,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "416-752-8155"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-brantford/",
@@ -1214,10 +1248,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "548-338-0218",
+    "phone": "+15483380218",
     "email": null,
     "address": "181 Lynden Rd, Unit B5, Brantford, ON, N3R8A7",
-    "website": "www.dspotdessert.com",
+    "website": "https://www.dspotdessert.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -1256,7 +1290,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "548-338-0218"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-cambridge/",
@@ -1266,10 +1301,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "519-623-3000",
+    "phone": "+15196233000",
     "email": null,
     "address": "480 Hespeler Rd, Unit 17A, Cambridge, ON, N1R7R9",
-    "website": "www.dspotdessert.com",
+    "website": "https://www.dspotdessert.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -1308,7 +1343,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "519-623-3000"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-dessert-cafe-toronto-stockyards/",
@@ -1318,10 +1354,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "416-604-1016",
+    "phone": "+14166041016",
     "email": null,
     "address": "2583 St Clair Ave W Unit C7, Toronto, ON M6N 4Z5",
-    "website": "www.dspotdessert.com",
+    "website": "https://www.dspotdessert.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -1360,7 +1396,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "416-604-1016"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-dessert-oakville/",
@@ -1370,10 +1407,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "289-837-0977",
+    "phone": "+12898370977",
     "email": null,
     "address": "2501 Hampshire Gate Unit 1A-1, Oakville, ON L6H 6C8",
-    "website": "www.dspotdessert.com",
+    "website": "https://www.dspotdessert.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -1412,7 +1449,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "289-837-0977"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-dessert-scarborough-lebovic/",
@@ -1422,10 +1460,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "647-349-7746",
+    "phone": "+16473497746",
     "email": null,
     "address": "51 Lebovic Ave, Scarborough, ON M1L 4W1",
-    "website": "www.dspotdessert.com",
+    "website": "https://www.dspotdessert.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -1464,7 +1502,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "647-349-7746"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-desserts-ajax/",
@@ -1474,10 +1513,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "905-686-3100",
+    "phone": "+19056863100",
     "email": null,
     "address": "7 Rossland Rd. E. Unitl 101, Ajax, ON L1T 0H1",
-    "website": "www.dspotdessert.com",
+    "website": "https://www.dspotdessert.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -1496,8 +1535,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-05-08T15:30:06+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -1515,6 +1554,7 @@
     "scope_note": "All menu items prepared at this outlet are HMA Certified.",
     "certified_items": [],
     "not_certified": null,
+    "phone_text": "905-686-3100",
     "certified": true,
     "also_certified_by": []
   },
@@ -1526,10 +1566,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "416-551-0355",
+    "phone": "+14165510355",
     "email": null,
     "address": "2058 Ellesmere Rd Unit 6, Scarborough, ON M1H 2V6",
-    "website": "www.dspotdessert.com",
+    "website": "https://www.dspotdessert.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -1548,8 +1588,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-05-08T15:32:38+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -1567,6 +1607,7 @@
     "scope_note": "All menu items prepared at this outlet are HMA Certified.",
     "certified_items": [],
     "not_certified": null,
+    "phone_text": "416-551-0355",
     "certified": true,
     "also_certified_by": []
   },
@@ -1578,10 +1619,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "905-826-9595",
+    "phone": "+19058269595",
     "email": null,
     "address": "5955 Latimer Dr Unit 4, Mississauga, ON L5V 0B7",
-    "website": "www.dspotdessert.com",
+    "website": "https://www.dspotdessert.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -1620,7 +1661,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905-826-9595"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-kanata/",
@@ -1630,10 +1672,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "613-599-3828",
+    "phone": "+16135993828",
     "email": null,
     "address": "790 Kanata Ave., Kanata, ON K2T 1H9",
-    "website": "www.dspotdessert.com",
+    "website": "https://www.dspotdessert.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -1672,7 +1714,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "613-599-3828"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-kitchener/",
@@ -1682,10 +1725,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "519-894-5222",
+    "phone": "+15198945222",
     "email": null,
     "address": "225 Fairway Rd S UNIT 1002, Kitchener, ON N2C 1X2",
-    "website": "www.dspotdessert.com",
+    "website": "https://www.dspotdessert.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -1724,7 +1767,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "519-894-5222"
   },
   {
     "id": "/hma-certified-restaurants/dspot-desserts-barrie/",
@@ -1734,10 +1778,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "705-726-5222",
+    "phone": "+17057265222",
     "email": null,
     "address": "279 Yonge St Unit 15, Barrie, ON L4N 7T9",
-    "website": "www.dspotdessert.com",
+    "website": "https://www.dspotdessert.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -1776,7 +1820,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "705-726-5222"
   },
   {
     "id": "/hma-certified-restaurants/dspot-desserts-brampton/",
@@ -1786,10 +1831,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "365-544-2491",
+    "phone": "+13655442491",
     "email": null,
     "address": "1 Wexford Road, Unit 7A, Brampton, ON, L6Z2WL",
-    "website": "www.dspotdessert.com",
+    "website": "https://www.dspotdessert.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -1828,7 +1873,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "365-544-2491"
   },
   {
     "id": "/hma-certified-restaurants/dspot-desserts-cafe-windsor/",
@@ -1838,10 +1884,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "519-254-3538",
+    "phone": "+15192543538",
     "email": null,
     "address": "1475 Huron Church Rd Unit 4, Windsor, ON N9C 2K9",
-    "website": "www.dspotdessert.com",
+    "website": "https://www.dspotdessert.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -1860,8 +1906,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-08-10T22:29:44+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -1879,6 +1925,7 @@
     "scope_note": "All menu items prepared at this outlet are HMA Certified.",
     "certified_items": [],
     "not_certified": null,
+    "phone_text": "519-254-3538",
     "certified": true,
     "also_certified_by": []
   },
@@ -1890,10 +1937,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "905-257-1584",
+    "phone": "+19052571584",
     "email": null,
     "address": "6435 Erin Mills Parkway, Unit C04, Mississauga, ON L5N 4H4",
-    "website": "www.dspotdessert.com",
+    "website": "https://www.dspotdessert.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -1932,7 +1979,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905-257-1584"
   },
   {
     "id": "/hma-certified-restaurants/dspot-desserts-markham/",
@@ -1942,10 +1990,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "289-554-7700",
+    "phone": "+12895547700",
     "email": null,
     "address": "7700 Markham Rd Unit 3B, Markham, ON L3S 4S1",
-    "website": "www.dspotdessert.com",
+    "website": "https://www.dspotdessert.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -1984,7 +2032,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "289-554-7700"
   },
   {
     "id": "/hma-certified-restaurants/dspot-desserts-mississauga-dixie/",
@@ -1994,10 +2043,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "905-206-0008",
+    "phone": "+19052060008",
     "email": null,
     "address": "5165 Dixie Rd, Unit 7, Mississauga, ON, L4W 4GI",
-    "website": "www.dspotdessert.com",
+    "website": "https://www.dspotdessert.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -2016,8 +2065,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-02-19T13:58:18+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -2035,6 +2084,7 @@
     "scope_note": "All menu items prepared at this outlet are HMA Certified.",
     "certified_items": [],
     "not_certified": null,
+    "phone_text": "905-206-0008",
     "certified": true,
     "also_certified_by": []
   },
@@ -2046,10 +2096,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "905-773-9699",
+    "phone": "+19057739699",
     "email": null,
     "address": "12270 Yonge St Unit A-1, Richmond Hill, ON L4E 0W5",
-    "website": "www.dspotdessert.com",
+    "website": "https://www.dspotdessert.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -2088,7 +2138,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905-773-9699"
   },
   {
     "id": "/hma-certified-restaurants/dspot-hamilton/",
@@ -2098,10 +2149,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "647-643-7768",
+    "phone": "+16476437768",
     "email": null,
     "address": "990 Upper Wentworth St. Unit 9, Hamilton, ON L9A 4V9",
-    "website": "www.dspotdessert.com",
+    "website": "https://www.dspotdessert.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -2140,7 +2191,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "647-643-7768"
   },
   {
     "id": "/hma-certified-restaurants/dspot-oshawa/",
@@ -2150,10 +2202,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "905-404-9906",
+    "phone": "+19054049906",
     "email": null,
     "address": "1280 Clearbrook Dr Unit 2A, Oshawa, ON L1K 3G6",
-    "website": "www.dspotdessert.com",
+    "website": "https://www.dspotdessert.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -2192,7 +2244,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905-404-9906"
   },
   {
     "id": "/hma-certified-restaurants/fortinos-bolton/",
@@ -2205,7 +2258,7 @@
     "phone": null,
     "email": null,
     "address": "487 Queen St S, Bolton, ON L7E 2B4",
-    "website": "www.fortinos.ca",
+    "website": "https://www.fortinos.ca",
     "certified_products_note": "HMA Certified Seasoned whole chicken.",
     "products": [],
     "not_certified_note": null,
@@ -2241,7 +2294,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": null
   },
   {
     "id": "/hma-certified-restaurants/fortinos-brampton-mountainash/",
@@ -2254,7 +2308,7 @@
     "phone": null,
     "email": null,
     "address": "55 Mountainash Rd, Brampton, ON L6R 1W4, Canada",
-    "website": "www.fortinos.ca",
+    "website": "https://www.fortinos.ca",
     "certified_products_note": "HMA Certified Seasoned whole chicken.",
     "products": [],
     "not_certified_note": null,
@@ -2290,7 +2344,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": null
   },
   {
     "id": "/hma-certified-restaurants/fortinos-brampton-quarry-edge/",
@@ -2303,7 +2358,7 @@
     "phone": null,
     "email": null,
     "address": "60 Quarry Edge Dr, Brampton, ON L6V 4K2, Canada",
-    "website": "www.fortinos.ca",
+    "website": "https://www.fortinos.ca",
     "certified_products_note": "HMA Certified Seasoned whole chicken.",
     "products": [],
     "not_certified_note": null,
@@ -2339,7 +2394,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": null
   },
   {
     "id": "/hma-certified-restaurants/fortinos-brampton-worthington/",
@@ -2352,7 +2408,7 @@
     "phone": null,
     "email": null,
     "address": "35 Worthington Ave, Brampton, ON L7A 2Y7, Canada",
-    "website": "www.fortinos.ca",
+    "website": "https://www.fortinos.ca",
     "certified_products_note": "HMA Certified Seasoned whole chicken.",
     "products": [],
     "not_certified_note": null,
@@ -2388,7 +2444,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": null
   },
   {
     "id": "/hma-certified-restaurants/fortinos-dundurn/",
@@ -2401,7 +2458,7 @@
     "phone": null,
     "email": null,
     "address": "B, 50 Dundurn St S B, Hamilton, ON L8P 4W3, Canada",
-    "website": "www.fortinos.ca",
+    "website": "https://www.fortinos.ca",
     "certified_products_note": "HMA Certified Seasoned whole chicken.",
     "products": [],
     "not_certified_note": null,
@@ -2437,7 +2494,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": null
   },
   {
     "id": "/hma-certified-restaurants/fortinos-etobicoke-queens-plate/",
@@ -2450,7 +2508,7 @@
     "phone": null,
     "email": null,
     "address": "330 Queens Plate Dr, Etobicoke, ON M9W 7J7, Canada",
-    "website": "www.fortinos.ca",
+    "website": "https://www.fortinos.ca",
     "certified_products_note": "HMA Certified Seasoned whole chicken.",
     "products": [],
     "not_certified_note": null,
@@ -2486,7 +2544,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": null
   },
   {
     "id": "/hma-certified-restaurants/fortinos-main-st-hamilton/",
@@ -2496,10 +2555,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "(905) 308-9045",
+    "phone": "+19053089045",
     "email": null,
     "address": "1579 Main St W, Hamilton, ON L8S 1E6",
-    "website": "www.fortinos.ca",
+    "website": "https://www.fortinos.ca",
     "certified_products_note": "HMA Certified Seasoned whole chicken.",
     "products": [],
     "not_certified_note": null,
@@ -2535,7 +2594,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "(905) 308-9045"
   },
   {
     "id": "/hma-certified-restaurants/fortinos-oakville-neyagawa/",
@@ -2548,7 +2608,7 @@
     "phone": null,
     "email": null,
     "address": "Neyagawa, 493 Dundas St W, Oakville, ON L6M 1L9, Canada",
-    "website": "www.fortinos.ca",
+    "website": "https://www.fortinos.ca",
     "certified_products_note": "HMA Certified Seasoned whole chicken.",
     "products": [],
     "not_certified_note": null,
@@ -2584,7 +2644,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": null
   },
   {
     "id": "/hma-certified-restaurants/fortinos-stoney-creek/",
@@ -2597,7 +2658,7 @@
     "phone": null,
     "email": null,
     "address": "102 Hwy 8, Stoney Creek, ON L8G 4H3, Canada",
-    "website": "www.fortinos.ca",
+    "website": "https://www.fortinos.ca",
     "certified_products_note": "HMA Certified Seasoned whole chicken.",
     "products": [],
     "not_certified_note": null,
@@ -2629,7 +2690,12 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "latitude": 43.222604,
+    "longitude": -79.748678,
+    "coordinates_source": "manual",
+    "geocode_accuracy": null,
+    "phone_text": null
   },
   {
     "id": "/hma-certified-restaurants/fortinos-vaughan/",
@@ -2642,7 +2708,7 @@
     "phone": null,
     "email": null,
     "address": "2911 Major MacKenzie Dr., Vaughan, ON L6A 3N9",
-    "website": "www.fortinos.ca",
+    "website": "https://www.fortinos.ca",
     "certified_products_note": "HMA Certified Seasoned whole chicken.",
     "products": [],
     "not_certified_note": null,
@@ -2678,7 +2744,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": null
   },
   {
     "id": "/hma-certified-restaurants/galitos-flame-grilled-chicken-cambridge/",
@@ -2688,10 +2755,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "(519) 620-0725",
+    "phone": "+15196200725",
     "email": null,
     "address": "545 Hespeler Rd #109, Cambridge, ON N1R 6J2",
-    "website": "www.galitoschicken.com",
+    "website": "https://www.galitoschicken.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -2730,7 +2797,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "(519) 620-0725"
   },
   {
     "id": "/hma-certified-restaurants/jaffys-premium-grill/",
@@ -2740,10 +2808,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "(416)-561-6281",
+    "phone": "+14165616281",
     "email": null,
     "address": "2283 Argentia Road, Suite 9, L5N 5Z2, Mississauga, Ontario",
-    "website": "www.jaffyspremiumgrill.com",
+    "website": "https://www.jaffyspremiumgrill.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -2779,7 +2847,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "(416)-561-6281"
   },
   {
     "id": "/hma-certified-restaurants/kara-mia-oakville/",
@@ -2789,10 +2858,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "(905) 537-0000",
+    "phone": "+19055370000",
     "email": "info@karamia.ca",
     "address": "2501 Hampshire Gate #7b, Oakville, ON L6H 6C8",
-    "website": "karamia.ca",
+    "website": "https://karamia.ca",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -2808,8 +2877,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-05-20T16:01:19+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -2827,6 +2896,7 @@
     "scope_note": "All menu items prepared at this outlet are HMA Certified.",
     "certified_items": [],
     "not_certified": null,
+    "phone_text": "(905) 537-0000",
     "certified": true,
     "also_certified_by": []
   },
@@ -2838,10 +2908,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "613 248 0500",
+    "phone": "+16132480500",
     "email": "info@karamia.ca",
     "address": "1910 St. Laurent Blvd Unit 7, Ottawa, ON K1G 1A4",
-    "website": "karamia.ca",
+    "website": "https://karamia.ca",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -2877,7 +2947,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "613 248 0500"
   },
   {
     "id": "/hma-certified-restaurants/kara-mia/",
@@ -2887,10 +2958,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "(905) 201-5672",
+    "phone": "+19052015672",
     "email": "info@karamia.ca",
     "address": "7690 Markham Road, Markham, ON, Canada L3S3K1",
-    "website": "karamia.ca",
+    "website": "https://karamia.ca",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -2906,8 +2977,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-05-20T16:00:01+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -2925,6 +2996,7 @@
     "scope_note": "All menu items prepared at this outlet are HMA Certified.",
     "certified_items": [],
     "not_certified": null,
+    "phone_text": "(905) 201-5672",
     "certified": true,
     "also_certified_by": []
   },
@@ -2936,10 +3008,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "519- 885 -6767",
+    "phone": "+15198856767",
     "email": null,
     "address": "655 Parkside Drive, ON, N2L 5E7",
-    "website": "www.karahipoint.com",
+    "website": "https://www.karahipoint.com",
     "certified_products_note": null,
     "products": [],
     "not_certified_note": null,
@@ -2975,7 +3047,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "519- 885 -6767"
   },
   {
     "id": "/hma-certified-restaurants/lahore-tikka-house/",
@@ -2985,10 +3058,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "(416) 406-1668",
+    "phone": "+14164061668",
     "email": null,
     "address": "1365 Gerrard St E, Toronto, Ontario, M4L 1Z3",
-    "website": "www.lahoretikkahouse.com",
+    "website": "https://www.lahoretikkahouse.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -3027,7 +3100,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "(416) 406-1668"
   },
   {
     "id": "/hma-certified-restaurants/lajawab/",
@@ -3037,10 +3111,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "416-519-4145",
+    "phone": "+14165194145",
     "email": null,
     "address": "264 Markham Rd, Scarborough, ON M1J 3C5, Canada",
-    "website": "www.lajawabfoods.ca",
+    "website": "https://www.lajawabfoods.ca",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -3077,7 +3151,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "416-519-4145"
   },
   {
     "id": "/hma-certified-restaurants/loblawslakeshore-and-bathurst/",
@@ -3087,7 +3162,7 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": "Thomas Moran, Store Manager",
-    "phone": "416-366-5036",
+    "phone": "+14163665036",
     "email": "mon01424@loblaw.ca",
     "address": "500 Lakeshore West, Toronto ON. M5V 1A5",
     "website": "https://www.loblaws.ca/",
@@ -3125,7 +3200,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "416-366-5036"
   },
   {
     "id": "/hma-certified-restaurants/mamas-meat-shoppe/",
@@ -3135,7 +3211,7 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "(519) 967 9001",
+    "phone": "+15199679001",
     "email": null,
     "address": "1277 Grand Marais Rd W, Windsor, ON N9E 1E1",
     "website": null,
@@ -3174,7 +3250,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "(519) 967 9001"
   },
   {
     "id": "/hma-certified-restaurants/mini-moes-burgers-scarborough/",
@@ -3184,10 +3261,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "647-351-6637",
+    "phone": "+16473516637",
     "email": null,
     "address": "1961 Lawrence Ave E #1, Scarborough, ON M1R 2Y8",
-    "website": "www.minimoes.ca",
+    "website": "https://www.minimoes.ca",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -3224,7 +3301,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "647-351-6637"
   },
   {
     "id": "/hma-certified-restaurants/paramount-fine-foods-burlington/",
@@ -3234,10 +3312,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "905-331-0099",
+    "phone": "+19053310099",
     "email": "burlington@paramountfinefoods.com",
     "address": "2535 Appleby Line Unit #3, Burlington, Ont. L7L 0B6",
-    "website": "www.paramountfinefoods.com",
+    "website": "https://www.paramountfinefoods.com",
     "certified_products_note": "All meals prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -3272,7 +3350,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905-331-0099"
   },
   {
     "id": "/hma-certified-restaurants/paramount-fine-foods-downtown-toronto/",
@@ -3285,7 +3364,7 @@
     "phone": null,
     "email": null,
     "address": "Paramount Fine Foods 253 Younge St, Toronto",
-    "website": "www.paramountfinefoods.com",
+    "website": "https://www.paramountfinefoods.com",
     "certified_products_note": "All meals prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -3320,7 +3399,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": null
   },
   {
     "id": "/hma-certified-restaurants/paramount-fine-foods-hamilton/",
@@ -3330,10 +3410,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "905-385-2222",
+    "phone": "+19053852222",
     "email": null,
     "address": "1441 Upper James St, Hamilton, ON L9B 1K2",
-    "website": "www.paramountfinefoods.com",
+    "website": "https://www.paramountfinefoods.com",
     "certified_products_note": "All meals prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -3368,7 +3448,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905-385-2222"
   },
   {
     "id": "/hma-certified-restaurants/paramount-fine-foods-niagara-falls/",
@@ -3381,7 +3462,7 @@
     "phone": null,
     "email": null,
     "address": "6380 Fallsview Blvd R9, Niagara Falls, ON L2G 7X5",
-    "website": "www.paramountfinefoods.com",
+    "website": "https://www.paramountfinefoods.com",
     "certified_products_note": "All meals prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -3416,7 +3497,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": null
   },
   {
     "id": "/hma-certified-restaurants/paramount-fine-foods-t3-airport/",
@@ -3429,7 +3511,7 @@
     "phone": null,
     "email": null,
     "address": "Terminal 3, Toronto Pearson International Airport, Mississauga, ON L5P 1B2",
-    "website": "www.paramountfinefoods.com",
+    "website": "https://www.paramountfinefoods.com",
     "certified_products_note": "All meals prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -3460,7 +3542,12 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "latitude": 43.684981,
+    "longitude": -79.618813,
+    "coordinates_source": "manual",
+    "geocode_accuracy": null,
+    "phone_text": null
   },
   {
     "id": "/hma-certified-restaurants/paramount-fine-foods-union-station/",
@@ -3470,10 +3557,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "416-304-9112",
+    "phone": "+14163049112",
     "email": "paramountunionstation@gmail.com",
     "address": "Union Station Food Crt-Unit 471, Toronto Ontario, M5J 1E6",
-    "website": "www.paramountfinefoods.com",
+    "website": "https://www.paramountfinefoods.com",
     "certified_products_note": "All meals prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -3504,7 +3591,12 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "latitude": 43.644709,
+    "longitude": -79.380135,
+    "coordinates_source": "manual",
+    "geocode_accuracy": null,
+    "phone_text": "416-304-9112"
   },
   {
     "id": "/hma-certified-restaurants/paramount-fine-foods-victoria-park-sheppard/",
@@ -3517,7 +3609,7 @@
     "phone": null,
     "email": null,
     "address": "2450 Sheppard Avenue E, North York, ON, M2J 4W6",
-    "website": "www.paramountfinefoods.com",
+    "website": "https://www.paramountfinefoods.com",
     "certified_products_note": "All meals prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -3552,7 +3644,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": null
   },
   {
     "id": "/hma-certified-restaurants/passage-to-india/",
@@ -3562,10 +3655,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "905-371-3444",
+    "phone": "+19053713444",
     "email": null,
     "address": "5546 Robinson St. Niagara Falls, ON L2G 2A8",
-    "website": "www.passage2india.ca",
+    "website": "https://www.passage2india.ca",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -3602,7 +3695,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905-371-3444"
   },
   {
     "id": "/hma-certified-restaurants/pizzally-scarborough/",
@@ -3612,10 +3706,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "416 474 7777",
+    "phone": "+14164747777",
     "email": "info@pizzally.ca",
     "address": "4383 Kingston Road Scarborough M1E 2N2",
-    "website": "www.pizzally.ca",
+    "website": "https://www.pizzally.ca",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -3651,7 +3745,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "416 474 7777"
   },
   {
     "id": "/hma-certified-restaurants/royal-jasmine/",
@@ -3661,10 +3756,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "905-602-1688",
+    "phone": "+19056021688",
     "email": null,
     "address": "5165 Dixie Road,L4W4G1 Mississauga",
-    "website": "www.royaljasmine.ca",
+    "website": "https://www.royaljasmine.ca",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -3700,7 +3795,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905-602-1688"
   },
   {
     "id": "/hma-certified-restaurants/sahib-mandi-grill/",
@@ -3710,7 +3806,7 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "(905) 553-9509",
+    "phone": "+19055539509",
     "email": "sahibcanadainc@gmail.com",
     "address": "2104 Hwy 7, #1 , Concord ON L4K 2S9",
     "website": null,
@@ -3749,7 +3845,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "(905) 553-9509"
   },
   {
     "id": "/hma-certified-restaurants/sobeys-london/",
@@ -3759,7 +3856,7 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "519-471-3560",
+    "phone": "+15194713560",
     "email": "Bob.Green@sobeys.com",
     "address": "661 Wonderland Road North, London, ON, N6H 0H9",
     "website": null,
@@ -3810,7 +3907,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "519-471-3560"
   },
   {
     "id": "/hma-certified-restaurants/sobeys-mississauga/",
@@ -3820,7 +3918,7 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": "Krista Melee (store manager)",
-    "phone": "905-858-2899",
+    "phone": "+19058582899",
     "email": "sby922mgr@sobeys.com",
     "address": "5602 Tenth Line West, Mississauga L5M 7L9",
     "website": null,
@@ -3921,7 +4019,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905-858-2899"
   },
   {
     "id": "/hma-certified-restaurants/the-kabab-shoppe/",
@@ -3931,7 +4030,7 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "(289) 667-4222",
+    "phone": "+12896674222",
     "email": "m.ali00259@gmail.com",
     "address": "2880 Queen St E #10, Brampton, ON L6S 6H",
     "website": null,
@@ -3970,7 +4069,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "(289) 667-4222"
   },
   {
     "id": "/hma-certified-restaurants/the-kebob/",
@@ -3980,10 +4080,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "905-678-2324",
+    "phone": "+19056782324",
     "email": null,
     "address": "3417 Derry Road East Mississauga, ON L4T 1A8 Canada",
-    "website": "www.TheKebob.com",
+    "website": "https://www.TheKebob.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": "Meals prepared with Paya.",
@@ -4019,7 +4119,8 @@
     "certified_items": [],
     "not_certified": "Meals prepared with Paya.",
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905-678-2324"
   },
   {
     "id": "/hma-certified-restaurants/yumys-chicken-mississauga/",
@@ -4029,10 +4130,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "905-671-1113",
+    "phone": "+19056711113",
     "email": null,
     "address": "3417 Derry Road E, Unit 103, Mississauga ON. L4T 1A8",
-    "website": "www.yumys.ca",
+    "website": "https://www.yumys.ca",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -4069,7 +4170,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905-671-1113"
   },
   {
     "id": "/hma-certified-stores/al-kabeer-halal-meat-inc/",
@@ -4079,7 +4181,7 @@
     "section": null,
     "label": "Certified Store",
     "contact": null,
-    "phone": "437 992 0155",
+    "phone": "+14379920155",
     "email": "Alkabeermeat@gmail.com",
     "address": "787 Warden Ave. UNIT 6, Scarborough, ON M1L 4C2, Canada",
     "website": null,
@@ -4098,8 +4200,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-03-10T16:59:31+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -4117,6 +4219,7 @@
     "scope_note": "Only Fresh Chicken, Beef, Veal, Lamb, Goat & Sheep",
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
+    "phone_text": "437 992 0155",
     "certified": true,
     "also_certified_by": []
   },
@@ -4128,7 +4231,7 @@
     "section": null,
     "label": "Certified Store",
     "contact": null,
-    "phone": "647-393-3381",
+    "phone": "+16473933381",
     "email": null,
     "address": "7125 Goreway Dr unit #3, Mississauga Ontario",
     "website": null,
@@ -4167,7 +4270,8 @@
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "647-393-3381"
   },
   {
     "id": "/hma-certified-stores/al-nour-halal-meat-and-grocery/",
@@ -4177,7 +4281,7 @@
     "section": null,
     "label": "Certified Store",
     "contact": "Yusuf Manju",
-    "phone": "416-297-0786",
+    "phone": "+14162970786",
     "email": null,
     "address": "5650 Sheppard ave east. Scarborough. M1B 5P6",
     "website": null,
@@ -4216,7 +4320,8 @@
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "416-297-0786"
   },
   {
     "id": "/hma-certified-stores/al-rahmah-foods/",
@@ -4226,10 +4331,10 @@
     "section": null,
     "label": "Certified Store",
     "contact": null,
-    "phone": "548-889-5658",
+    "phone": "+15488895658",
     "email": null,
     "address": "B5 800, Franklin Boulevard, Cambridge, ON",
-    "website": "www.alrahmahfood.ca",
+    "website": "https://www.alrahmahfood.ca",
     "certified_products_note": "Only Fresh Chicken, Beef & Veal.",
     "products": [],
     "not_certified_note": "Frozen products, ox tail, cowfeet, turkey & Quail.",
@@ -4265,7 +4370,8 @@
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "548-889-5658"
   },
   {
     "id": "/hma-certified-stores/al-tawakul-halal-foods-inc/",
@@ -4275,7 +4381,7 @@
     "section": null,
     "label": "Certified Store",
     "contact": null,
-    "phone": "416-299-0786",
+    "phone": "+14162990786",
     "email": null,
     "address": "2820 Markham Road, Torornto ontario M1X 1E6",
     "website": null,
@@ -4313,7 +4419,8 @@
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "416-299-0786"
   },
   {
     "id": "/hma-certified-stores/bombay-bazaar/",
@@ -4323,7 +4430,7 @@
     "section": null,
     "label": "Certified Store",
     "contact": null,
-    "phone": "647 929 9668",
+    "phone": "+16479299668",
     "email": "safi.china@icloud.com",
     "address": "3601 Lawrence Ave East. Scarborough, ON M1G 1P5",
     "website": null,
@@ -4362,7 +4469,8 @@
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "647 929 9668"
   },
   {
     "id": "/hma-certified-stores/house-of-halal-meat/",
@@ -4372,7 +4480,7 @@
     "section": null,
     "label": "Certified Store",
     "contact": null,
-    "phone": "647-828-2525",
+    "phone": "+16478282525",
     "email": null,
     "address": "120- 45 Overlea Blvd, East York Center, Toronto ON M4H 1C3",
     "website": null,
@@ -4398,8 +4506,8 @@
     "certifier": "HMA",
     "place_type": "store",
     "street": "120- 45 Overlea Blvd",
-    "city": null,
-    "region": null,
+    "city": "East York",
+    "region": "ON",
     "postal_code": "M4H 1C3",
     "country_code": "CA",
     "scope": "partial",
@@ -4407,7 +4515,12 @@
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "latitude": 43.705483,
+    "longitude": -79.346456,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop",
+    "phone_text": "647-828-2525"
   },
   {
     "id": "/hma-certified-stores/iqbal-foods-birchmount/",
@@ -4417,10 +4530,10 @@
     "section": null,
     "label": "Certified Store",
     "contact": null,
-    "phone": "416-698-1786",
+    "phone": "+14166981786",
     "email": null,
     "address": "462 Birchmount Rd, Scarborough, ON, M1K 1NB",
-    "website": "www.Iqbalfoods.ca",
+    "website": "https://www.Iqbalfoods.ca",
     "certified_products_note": "Only Fresh Chicken, Beef, Veal, Lamb, Goat & Sheep",
     "products": [],
     "not_certified_note": "Frozen products, ox tail, cowfeet, turkey & Quail.",
@@ -4436,8 +4549,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-10-05T20:43:22+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -4455,6 +4568,7 @@
     "scope_note": "Only Fresh Chicken, Beef, Veal, Lamb, Goat & Sheep",
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
+    "phone_text": "416-698-1786",
     "certified": true,
     "also_certified_by": []
   },
@@ -4466,10 +4580,10 @@
     "section": null,
     "label": "Certified Store",
     "contact": null,
-    "phone": "437-212-3066",
+    "phone": "+14372123066",
     "email": null,
     "address": "499 Main St S, Brampton, ON L6Y 1N7",
-    "website": "www.Iqbalfoods.ca",
+    "website": "https://www.Iqbalfoods.ca",
     "certified_products_note": "Only Fresh Chicken, Beef, Veal, Lamb, Goat & Sheep",
     "products": [],
     "not_certified_note": "Frozen products, ox tail, cowfeet, turkey & Quail.",
@@ -4505,7 +4619,8 @@
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "437-212-3066"
   },
   {
     "id": "/hma-certified-stores/iqbal-foods-inc-ajax/",
@@ -4515,10 +4630,10 @@
     "section": null,
     "label": "Certified Store",
     "contact": null,
-    "phone": "905-239-7868",
+    "phone": "+19052397868",
     "email": null,
     "address": "289 Kingston Rd E #1, Ajax, ON L1Z 1G1",
-    "website": "www.Iqbalfoods.ca",
+    "website": "https://www.Iqbalfoods.ca",
     "certified_products_note": "Only Fresh Chicken, Beef, Veal, Lamb, Goat & Sheep",
     "products": [],
     "not_certified_note": "Frozen products, ox tail, cowfeet, turkey & Quail.",
@@ -4554,7 +4669,8 @@
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905-239-7868"
   },
   {
     "id": "/hma-certified-stores/iqbal-foods-mississauga/",
@@ -4564,10 +4680,10 @@
     "section": null,
     "label": "Certified Store",
     "contact": null,
-    "phone": "905-820-3300",
+    "phone": "+19058203300",
     "email": null,
     "address": "4099 Erinmills Parkway, Mississauga, Ont. L5L3P9",
-    "website": "www.Iqbalfoods.ca",
+    "website": "https://www.Iqbalfoods.ca",
     "certified_products_note": "Only Fresh Chicken, Beef, Veal, Lamb, Goat & Sheep",
     "products": [],
     "not_certified_note": "Frozen products, ox tail, cowfeet, turkey & Quail.",
@@ -4603,7 +4719,8 @@
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905-820-3300"
   },
   {
     "id": "/hma-certified-stores/iqbal-foods-north-york/",
@@ -4613,10 +4730,10 @@
     "section": null,
     "label": "Certified Store",
     "contact": null,
-    "phone": "437-880-7720",
+    "phone": "+14378807720",
     "email": null,
     "address": "107 Parkway Forest Dr, North York, ON M2J 1L8, Canada",
-    "website": "www.Iqbalfoods.ca",
+    "website": "https://www.Iqbalfoods.ca",
     "certified_products_note": "Only Fresh Chicken, Beef, Veal, Lamb, Goat & Sheep",
     "products": [],
     "not_certified_note": "Frozen products, ox tail, cowfeet, turkey & Quail.",
@@ -4652,7 +4769,8 @@
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "437-880-7720"
   },
   {
     "id": "/hma-certified-stores/iqbal-foods-thorncliffe/",
@@ -4662,10 +4780,10 @@
     "section": null,
     "label": "Certified Store",
     "contact": null,
-    "phone": "416-467-0177",
+    "phone": "+14164670177",
     "email": null,
     "address": "100, Thorncliffe Park Dr.",
-    "website": "www.Iqbalfoods.ca",
+    "website": "https://www.Iqbalfoods.ca",
     "certified_products_note": "Only Fresh Chicken, Beef, Veal, Lamb, Goat & Sheep",
     "products": [],
     "not_certified_note": "Frozen products, ox tail, cowfeet, turkey & Quail.",
@@ -4697,7 +4815,12 @@
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "latitude": 43.708833,
+    "longitude": -79.344399,
+    "coordinates_source": "manual",
+    "geocode_accuracy": null,
+    "phone_text": "416-467-0177"
   },
   {
     "id": "/hma-certified-stores/new-al-rehman-halal-meat/",
@@ -4707,7 +4830,7 @@
     "section": null,
     "label": "Certified Store",
     "contact": null,
-    "phone": "416-850-3369",
+    "phone": "+14168503369",
     "email": null,
     "address": "112-101 Westmore Dr., Toronto, M9V 3Y6",
     "website": null,
@@ -4726,8 +4849,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-22T08:32:19+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -4745,6 +4868,7 @@
     "scope_note": "Only Fresh Chicken, Beef, Veal, Lamb, Goat & Sheep",
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
+    "phone_text": "416-850-3369",
     "certified": true,
     "also_certified_by": []
   },
@@ -4759,7 +4883,7 @@
     "phone": null,
     "email": null,
     "address": "(905) 878-4401 ex 45; 181 Mill St. Milton, ON L9T 1S3",
-    "website": "www.sargentfarms.ca/where-to-buy",
+    "website": "https://www.sargentfarms.ca/where-to-buy",
     "certified_products_note": "All chicken products are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -4782,8 +4906,8 @@
     "certifier": "HMA",
     "place_type": "store",
     "street": "(905) 878-4401 ex 45",
-    "city": null,
-    "region": null,
+    "city": "Milton",
+    "region": "ON",
     "postal_code": null,
     "country_code": "CA",
     "scope": "partial",
@@ -4791,7 +4915,12 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "latitude": 43.513198,
+    "longitude": -79.884906,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop",
+    "phone_text": null
   },
   {
     "id": "/hma-certified-stores/sargent-farms-mississauga/",
@@ -4801,10 +4930,10 @@
     "section": null,
     "label": "Certified Store",
     "contact": null,
-    "phone": "905-878-4401",
+    "phone": "+19058784401",
     "email": null,
     "address": "3410 Semenyk Court, Mississauga, ON, L5C 4P8",
-    "website": "www.sargentfarms.ca/where-to-buy",
+    "website": "https://www.sargentfarms.ca/where-to-buy",
     "certified_products_note": "All chicken products are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -4840,7 +4969,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905-878-4401"
   },
   {
     "id": "/hma-certified-stores/spiced-right-meats/",
@@ -4850,7 +4980,7 @@
     "section": null,
     "label": "Certified Store",
     "contact": null,
-    "phone": "905-956-7610",
+    "phone": "+19059567610",
     "email": null,
     "address": "2885 Derry Rd. East, Mississauga Ont. L4T 1A6",
     "website": null,
@@ -4889,7 +5019,8 @@
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey, Quail and merinated meat products.",
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905-956-7610"
   },
   {
     "id": "/hma-certified-stores/spicetown-halal-meat-and-vegetable-market/",
@@ -4899,7 +5030,7 @@
     "section": null,
     "label": "Certified Store",
     "contact": null,
-    "phone": "905-471-9444",
+    "phone": "+19054719444",
     "email": null,
     "address": "280 Elson St. Unit 1-3, Markham, Ont., L3S 4T8",
     "website": null,
@@ -4938,7 +5069,8 @@
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905-471-9444"
   },
   {
     "id": "/hma-certified-stores/sunny-foodmart-markham/",
@@ -4948,7 +5080,7 @@
     "section": null,
     "label": "Certified Store",
     "contact": null,
-    "phone": "905-201-2988",
+    "phone": "+19052012988",
     "email": null,
     "address": "7700 Markham Road Markham, Ontario L3S 4S1 Canada",
     "website": null,
@@ -4987,7 +5119,8 @@
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905-201-2988"
   },
   {
     "id": "/hma-certified-stores/sunny-foodmart-north-york/",
@@ -4997,7 +5130,7 @@
     "section": null,
     "label": "Certified Store",
     "contact": null,
-    "phone": "416-900-1699",
+    "phone": "+14169001699",
     "email": null,
     "address": "747 Don Mills Road Unit#60,North York, Ontario, Canada M3C 1T2",
     "website": null,
@@ -5036,7 +5169,8 @@
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "416-900-1699"
   },
   {
     "id": "/hma-certified-stores/the-honest-butcher/",
@@ -5046,7 +5180,7 @@
     "section": null,
     "label": "Certified Store",
     "contact": null,
-    "phone": "(416)-759-9533",
+    "phone": "+14167599533",
     "email": "info@thehonestbutcher.ca",
     "address": "130 Manville Rd., Unit 01 Toronto, ON M1L 4J5",
     "website": null,
@@ -5065,8 +5199,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-04-29T11:02:42+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -5084,6 +5218,7 @@
     "scope_note": "All Fresh Chicken, Beef, Veal, Lamb, Goat, Sheep & NZ/Australian Frozen Products",
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
+    "phone_text": "(416)-759-9533",
     "certified": true,
     "also_certified_by": []
   },
@@ -5095,7 +5230,7 @@
     "section": null,
     "label": "Certified Company",
     "contact": null,
-    "phone": "416-798-3325",
+    "phone": "+14167983325",
     "email": "ninestarfoods1@gmail.com",
     "address": "1771 Albion Rd, Unit 5, Etobicoke, On, M9W 5S7",
     "website": null,
@@ -5177,7 +5312,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "416-798-3325"
   },
   {
     "id": "/hma-processed-meat-deli-products/al-shamas-food-products/",
@@ -5187,10 +5323,10 @@
     "section": "Processed Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "647-780-0450",
+    "phone": "+16477800450",
     "email": "majid@alshamasfoodproducts.ca",
     "address": "2244 Drew Road, Unit 3 Mississauga, Ontario Canada L5S 1B1",
-    "website": "alshamasfoodproducts.ca",
+    "website": "https://alshamasfoodproducts.ca",
     "certified_products_note": null,
     "products": [
       {
@@ -5455,7 +5591,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "647-780-0450"
   },
   {
     "id": "/hma-processed-meat-deli-products/delices-al-manar-imane/",
@@ -5465,10 +5602,10 @@
     "section": "Processed Meat Products",
     "label": "Certified Company",
     "contact": "Saad Mouaddab",
-    "phone": "(514) 312-9587",
+    "phone": "+15143129587",
     "email": "msaad@delices-almanar.com",
     "address": "2097 av. Chartier Dorval, Qc, Canada, H9P 1H3",
-    "website": "www.delices-almanar.com",
+    "website": "https://www.delices-almanar.com",
     "certified_products_note": null,
     "products": [
       {
@@ -5544,7 +5681,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "(514) 312-9587"
   },
   {
     "id": "/hma-processed-meat-deli-products/fino-fine-foods/",
@@ -5554,10 +5692,10 @@
     "section": "Processed Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "416-287-6767",
+    "phone": "+14162876767",
     "email": "admin@finofinefoods.com",
     "address": "PO BOX 4025 McCowan Sq, Scarborough, ON M1H 0L9",
-    "website": "www.finofinefoods.com",
+    "website": "https://www.finofinefoods.com",
     "certified_products_note": null,
     "products": [
       {
@@ -5598,7 +5736,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "416-287-6767"
   },
   {
     "id": "/hma-processed-meat-deli-products/fresh-and-fresh-al-azeem-foods/",
@@ -5608,10 +5747,10 @@
     "section": "Processed Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "416-804-5428",
+    "phone": "+14168045428",
     "email": "nadeem_fasih@yahoo.com",
     "address": "10 - 70 Hanlan Rd Vaughan, ON, Canada L4L 3P6",
-    "website": "freshandfreshinc.com",
+    "website": "https://freshandfreshinc.com",
     "certified_products_note": "Fresh & Fresh Al Azeem",
     "products": [
       {
@@ -5757,8 +5896,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-03-02T19:47:39+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -5810,6 +5949,7 @@
       "Super Asia Chicken Shami"
     ],
     "not_certified": null,
+    "phone_text": "416-804-5428",
     "certified": true,
     "also_certified_by": []
   },
@@ -5821,10 +5961,10 @@
     "section": "Processed Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "416-679-8000",
+    "phone": "+14166798000",
     "email": null,
     "address": "Halal Fine Foods 73 Galaxy Blvd, Etobicoke, ON M9W 5R8 Unit – 11 ,12",
-    "website": "www.halalfinefoods.com",
+    "website": "https://www.halalfinefoods.com",
     "certified_products_note": "FROZEN MEALS FROZEN BULK 49 Vegetable Samosa FROZEN RETAIL FRESH MEALS CHUTNEYS",
     "products": [
       {
@@ -6264,7 +6404,8 @@
     ],
     "not_certified": "Please look out for the HMA seal of approval on certified products. NOTE: Products that do not bear the HMA seals are NOT HMA approved.",
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "416-679-8000"
   },
   {
     "id": "/hma-processed-meat-deli-products/halalmeals-ca/",
@@ -6274,10 +6415,10 @@
     "section": "Processed Meat Products",
     "label": "Certified Company",
     "contact": "Azhar Sheikh; Scarborough, Ontario",
-    "phone": "877-627-7861",
+    "phone": "+18776277861",
     "email": "info@halalmeals.ca",
     "address": null,
-    "website": "www.halalmeals.ca",
+    "website": "https://www.halalmeals.ca",
     "certified_products_note": "All meals prepared at this outlet including meals prepared with meat and chicken are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -6307,7 +6448,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "877-627-7861"
   },
   {
     "id": "/hma-processed-meat-deli-products/halco/",
@@ -6317,10 +6459,10 @@
     "section": "Processed Meat Products",
     "label": "Certified Company",
     "contact": "Rizwan Hotelwala",
-    "phone": "416-949-3748",
+    "phone": "+14169493748",
     "email": null,
     "address": "9-1210 Markham Rd., Toronto, ON M1H 3B3",
-    "website": "www.themeatheadstore.com",
+    "website": "https://www.themeatheadstore.com",
     "certified_products_note": null,
     "products": [
       {
@@ -6545,7 +6687,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "416-949-3748"
   },
   {
     "id": "/hma-processed-meat-deli-products/iqbal-foods/",
@@ -6555,7 +6698,7 @@
     "section": "Processed Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "416-467-0177",
+    "phone": "+14164670177",
     "email": null,
     "address": "2 Thorncliffe Pk # 10 Toronto, Ontario Canada",
     "website": null,
@@ -6620,7 +6763,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "416-467-0177"
   },
   {
     "id": "/hma-processed-meat-deli-products/mina-halal-chicken/",
@@ -6630,10 +6774,10 @@
     "section": "Processed Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "866-927-8234",
+    "phone": "+18669278234",
     "email": null,
     "address": "Mina Foods P.O. Box 61016 Winnipeg, MB, R3M 3X8",
-    "website": "www.minahalal.com",
+    "website": "https://www.minahalal.com",
     "certified_products_note": "Fresh Air Chilled Chicken (Available only in Ontario & Quebec) Bulk Frozen Fully Cooked Boneless Skinless Chicken Breasts Individually Quick Frozen, 4x4kg Value Added",
     "products": [
       {
@@ -6909,7 +7053,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "866-927-8234"
   },
   {
     "id": "/hma-processed-meat-deli-products/solmaz-foods/",
@@ -6919,10 +7064,10 @@
     "section": "Processed Meat Products",
     "label": "Certified Company",
     "contact": "Mehmet E. Solmaz",
-    "phone": "416-252-1300",
+    "phone": "+14162521300",
     "email": "mehmet@solmazfoods.ca",
     "address": "Solmaz Foods 16 Jutland Rd, Etobicoke, ON M8Z 2G9",
-    "website": "www.solmazfoods.ca",
+    "website": "https://www.solmazfoods.ca",
     "certified_products_note": null,
     "products": [
       {
@@ -7527,7 +7672,8 @@
     ],
     "not_certified": "Please look out for the HMA seal of approval on certified products. NOTE: Products that do not bear the HMA seals are NOT HMA approved.",
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "416-252-1300"
   },
   {
     "id": "/hma-processed-meat-deli-products/spice-it-up-foods/",
@@ -7537,10 +7683,10 @@
     "section": "Processed Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "604.244.9858",
+    "phone": "+16042449858",
     "email": "info@spiceitupfoods.com",
     "address": "#110 - 12791 Clarke Place, Richmond BC, V6V 2H9",
-    "website": "www.spiceitupfoods.com",
+    "website": "https://www.spiceitupfoods.com",
     "certified_products_note": null,
     "products": [
       {
@@ -7660,7 +7806,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "604.244.9858"
   },
   {
     "id": "/hma-processed-meat-deli-products/spiked-burger-co/",
@@ -7670,7 +7817,7 @@
     "section": "Processed Meat Products",
     "label": "Certified Company",
     "contact": "Imran Patel",
-    "phone": "416-688-8069",
+    "phone": "+14166888069",
     "email": null,
     "address": "18 Rosebank Dr, Scarborough, ON M1B 0B3",
     "website": null,
@@ -7713,7 +7860,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "416-688-8069"
   },
   {
     "id": "/hma-processed-meat-deli-products/sufra/",
@@ -7723,7 +7871,7 @@
     "section": "Processed Meat Products",
     "label": "Certified Company",
     "contact": "Toronto, Ontario",
-    "phone": "1-888-495-5111",
+    "phone": "+18884955111",
     "email": null,
     "address": null,
     "website": null,
@@ -7767,7 +7915,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "1-888-495-5111"
   },
   {
     "id": "/hma-processed-meat-deli-products/the-third-pole-products-inc/",
@@ -7777,10 +7926,10 @@
     "section": "Processed Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "289-384-1234",
+    "phone": "+12893841234",
     "email": null,
     "address": "6790 Davand Dr. unit # 18 Mississauga, On L5T 2G4",
-    "website": "www.momotime.ca",
+    "website": "https://www.momotime.ca",
     "certified_products_note": null,
     "products": [
       {
@@ -7830,7 +7979,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "289-384-1234"
   },
   {
     "id": "/hma-processed-meat-deli-products/trio-bakery-inc/",
@@ -7843,7 +7993,7 @@
     "phone": null,
     "email": "ddisic@triobakery.ca",
     "address": "416 782 0306 ext. 225; 2-3750a Laird Road, Mississauga, ON L5L 0A2",
-    "website": "TrioBakery.ca",
+    "website": "https://TrioBakery.ca",
     "certified_products_note": null,
     "products": [
       {
@@ -7881,15 +8031,19 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-04-27T18:37:55+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
     "place_type": "producer",
+    "latitude": 43.521805,
+    "longitude": -79.709115,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop",
     "street": "416 782 0306 ext. 225",
-    "city": null,
-    "region": null,
+    "city": "Mississauga",
+    "region": "ON",
     "postal_code": null,
     "country_code": "CA",
     "scope": "partial",
@@ -7903,6 +8057,7 @@
       "Irresistible Borek Beef"
     ],
     "not_certified": null,
+    "phone_text": null,
     "certified": true,
     "also_certified_by": []
   },
@@ -7917,7 +8072,7 @@
     "phone": null,
     "email": "info@wholesomecravings.ca",
     "address": "103 Manville Rd. Scarborough, ON M1L 4H9",
-    "website": "wholesomecravings.ca",
+    "website": "https://wholesomecravings.ca",
     "certified_products_note": null,
     "products": [
       {
@@ -8023,7 +8178,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": null
   },
   {
     "id": "/home-businesses/firdaws-foods/",
@@ -8033,7 +8189,7 @@
     "section": "Home Business",
     "label": "Certified Company",
     "contact": "Firdaws Foods",
-    "phone": "905-609-4554",
+    "phone": "+19056094554",
     "email": "firdawsfoods@gmail.com",
     "address": null,
     "website": null,
@@ -8098,8 +8254,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-11-17T21:59:58+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -8126,6 +8282,7 @@
       "Spinach and Cheese Rolls"
     ],
     "not_certified": null,
+    "phone_text": "905-609-4554",
     "certified": true,
     "also_certified_by": []
   },
@@ -8137,10 +8294,10 @@
     "section": "Home Business",
     "label": "Certified Company",
     "contact": "Shazeda Patel",
-    "phone": "604-369-8041",
+    "phone": "+16043698041",
     "email": null,
     "address": "2471 McLeod Ave Richmond BC",
-    "website": "www.hawaglow.com",
+    "website": "https://www.hawaglow.com",
     "certified_products_note": null,
     "products": [
       {
@@ -8157,8 +8314,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-04-30T19:09:55+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -8178,6 +8335,7 @@
       "Hawa Glow, Whipped Tallow Moisturizer"
     ],
     "not_certified": null,
+    "phone_text": "604-369-8041",
     "certified": true,
     "also_certified_by": []
   },
@@ -8189,10 +8347,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "416-439-5300",
+    "phone": "+14164395300",
     "email": "info@hotnspicys.com",
     "address": "#1 - 699 Markham Rd, Scarborough, Ont M1H-2A5",
-    "website": "www.hotnspicys.com",
+    "website": "https://www.hotnspicys.com",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -8210,8 +8368,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-10-19T23:01:34+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -8229,6 +8387,7 @@
     "scope_note": "All menu items prepared at this outlet are HMA Certified.",
     "certified_items": [],
     "not_certified": null,
+    "phone_text": "416-439-5300",
     "certified": true,
     "also_certified_by": []
   },
@@ -8240,10 +8399,10 @@
     "section": null,
     "label": "Certified Store",
     "contact": null,
-    "phone": "(289) 298-1282",
+    "phone": "+12892981282",
     "email": null,
     "address": "125 Cross Ave Unit C2, Oakville, ON L6J 2W8",
-    "website": "Iqbalfoods.ca",
+    "website": "https://Iqbalfoods.ca",
     "certified_products_note": "Only Fresh Chicken, Beef, Veal, Lamb, Goat & Sheep",
     "products": [],
     "not_certified_note": "Frozen products, ox tail, cowfeet, turkey & Quail.",
@@ -8259,8 +8418,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-11-17T23:52:37+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -8278,6 +8437,7 @@
     "scope_note": "Only Fresh Chicken, Beef, Veal, Lamb, Goat & Sheep",
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
+    "phone_text": "(289) 298-1282",
     "certified": true,
     "also_certified_by": []
   },
@@ -8289,10 +8449,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "647-764-5536",
+    "phone": "+16477645536",
     "email": null,
     "address": "4351 Kingston Rd, Scarborough, ON M1E 2M9",
-    "website": "www.kajunchicken.ca",
+    "website": "https://www.kajunchicken.ca",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -8329,7 +8489,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "647-764-5536"
   },
   {
     "id": "/non-meat-products/bakkers-supply-house/",
@@ -8339,10 +8500,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "604-533-5334",
+    "phone": "+16045335334",
     "email": "sales@bakerssupply.ca",
     "address": "#102 - 19495 55th AVE Surrey, BC Canada V3S 8P7",
-    "website": "www.bakerssupply.ca",
+    "website": "https://www.bakerssupply.ca",
     "certified_products_note": null,
     "products": [
       {
@@ -8381,7 +8542,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "604-533-5334"
   },
   {
     "id": "/non-meat-products/broadgrain-commodities-inc/",
@@ -8391,10 +8553,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": "Wayne Eelkema",
-    "phone": "306-554-3030",
+    "phone": "+13065543030",
     "email": "Wayne.Eelkema@BroadGrain.com",
     "address": "18 King St. East, Suite 900, Toronto, Ontario, Canada, M5C 1C4",
-    "website": "www.broadgrain.com",
+    "website": "https://www.broadgrain.com",
     "certified_products_note": null,
     "products": [
       {
@@ -8473,7 +8635,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "306-554-3030"
   },
   {
     "id": "/non-meat-products/cana-packing/",
@@ -8483,10 +8646,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "902-442-7900",
+    "phone": "+19024427900",
     "email": null,
     "address": "32 Troop Ave, Unit 301, Halifax, NS B3B 1Z1",
-    "website": "www.canapacking.ca",
+    "website": "https://www.canapacking.ca",
     "certified_products_note": null,
     "products": [
       {
@@ -8523,8 +8686,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-07-24T21:26:51+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -8549,6 +8712,7 @@
       "Blend #8 (INGR 0046)"
     ],
     "not_certified": null,
+    "phone_text": "902-442-7900",
     "certified": true,
     "also_certified_by": []
   },
@@ -8560,10 +8724,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "780-973-9102",
+    "phone": "+17809739102",
     "email": null,
     "address": "55021 Range Rd. 234A Sturgeon County, AB. T8T 2A9",
-    "website": "www.canadian-oats.com",
+    "website": "https://www.canadian-oats.com",
     "certified_products_note": "Organic Oat Flour",
     "products": [
       {
@@ -8744,8 +8908,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-06-05T20:05:07+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -8806,6 +8970,7 @@
       "Whole Oat Groats (Stabilized)"
     ],
     "not_certified": null,
+    "phone_text": "780-973-9102",
     "certified": true,
     "also_certified_by": []
   },
@@ -8817,10 +8982,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "905-820-2022",
+    "phone": "+19058202022",
     "email": null,
     "address": "2525 Dunwin Drive, Unit 8, Mississauga, ON L5L 1R9",
-    "website": "www.canoilcanadaltd.com",
+    "website": "https://www.canoilcanadaltd.com",
     "certified_products_note": null,
     "products": [
       {
@@ -8857,8 +9022,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-19T18:15:42+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -8883,6 +9048,7 @@
       "Purity FG2 Synthetic Heavy 220"
     ],
     "not_certified": null,
+    "phone_text": "905-820-2022",
     "certified": true,
     "also_certified_by": []
   },
@@ -8894,10 +9060,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "289-807-5007",
+    "phone": "+12898075007",
     "email": null,
     "address": "1726 Baseline Rd Courtice, ON L1E 2S8 Canada",
-    "website": "www.cestoil.com",
+    "website": "https://www.cestoil.com",
     "certified_products_note": null,
     "products": [
       {
@@ -8918,8 +9084,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-19T18:02:12+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -8940,6 +9106,7 @@
       "Northshore Coli9510"
     ],
     "not_certified": null,
+    "phone_text": "289-807-5007",
     "certified": true,
     "also_certified_by": []
   },
@@ -8951,10 +9118,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "905-948-0007",
+    "phone": "+19059480007",
     "email": null,
     "address": "169 Enterprise Blvd l106, Markham, ON L6G 0E7, Canada",
-    "website": "www.Chatime.ca",
+    "website": "https://www.Chatime.ca",
     "certified_products_note": null,
     "products": [
       {
@@ -9253,8 +9420,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-19T17:59:12+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -9344,6 +9511,7 @@
       "Sea Salt Cream"
     ],
     "not_certified": null,
+    "phone_text": "905-948-0007",
     "certified": true,
     "also_certified_by": []
   },
@@ -9355,10 +9523,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "(604) 379-3955",
+    "phone": "+16043793955",
     "email": "admin@coastcranberries.com",
     "address": "21710 Allard Crescent, Langley Twp, BC V1M 3W1",
-    "website": "www.coastcranberries.com",
+    "website": "https://www.coastcranberries.com",
     "certified_products_note": null,
     "products": [
       {
@@ -9387,8 +9555,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-25T13:04:52+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -9411,6 +9579,7 @@
       "Coast Cranberries, Juice / Puree Grade, Frozen Cranberries"
     ],
     "not_certified": null,
+    "phone_text": "(604) 379-3955",
     "certified": true,
     "also_certified_by": []
   },
@@ -9422,10 +9591,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "1-877-652-7874",
+    "phone": "+18776527874",
     "email": "inquiries@crushdynamics.com",
     "address": "9206 Shale Ave Unit 102, Summerland, BC, Canada V0H 1Z2",
-    "website": "www.crushdynamics.com",
+    "website": "https://www.crushdynamics.com",
     "certified_products_note": null,
     "products": [
       {
@@ -9474,7 +9643,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "1-877-652-7874"
   },
   {
     "id": "/non-meat-products/ddrops/",
@@ -9484,10 +9654,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "1-844-433-7677",
+    "phone": "+18444337677",
     "email": null,
     "address": "126 Trowers Road, Woodbridge, ON L4L 5Z4",
-    "website": "vitaminddrops.com",
+    "website": "https://vitaminddrops.com",
     "certified_products_note": null,
     "products": [
       {
@@ -9536,8 +9706,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-07-24T20:47:38+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -9565,6 +9735,7 @@
       "Organic Booster 600 IU"
     ],
     "not_certified": null,
+    "phone_text": "1-844-433-7677",
     "certified": true,
     "also_certified_by": []
   },
@@ -9576,10 +9747,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "1-902-505-6000",
+    "phone": "+19025056000",
     "email": null,
     "address": "3162 Hwy4 Glenholme Nova Scotia B0M 1G0 Canada",
-    "website": "www.eastcoastwildbluberry.ca",
+    "website": "https://www.eastcoastwildbluberry.ca",
     "certified_products_note": null,
     "products": [
       {
@@ -9604,8 +9775,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-06-05T20:08:40+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -9627,6 +9798,7 @@
       "Cranberry IQF Whole Grade A & Puree Quality"
     ],
     "not_certified": null,
+    "phone_text": "1-902-505-6000",
     "certified": true,
     "also_certified_by": []
   },
@@ -9641,7 +9813,7 @@
     "phone": null,
     "email": "qa@elitedairy.ca",
     "address": "Office: 416-767-4574; Direct: 647-285-2018; 66 Akron Rd. Etobicoke, ON M8W 1T2",
-    "website": "www.elitedairy.ca",
+    "website": "https://www.elitedairy.ca",
     "certified_products_note": null,
     "products": [
       {
@@ -9698,8 +9870,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-05-13T15:40:00+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -9725,6 +9897,7 @@
       "THEOS, Greek Yogurt, 0% M.F. 1.8kg"
     ],
     "not_certified": null,
+    "phone_text": null,
     "certified": true,
     "also_certified_by": []
   },
@@ -9736,10 +9909,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "905-678-7053",
+    "phone": "+19056787053",
     "email": null,
     "address": "Triple “A” Cheese Co. Ltd. 7210 Torbram Road, Mississauga, ON. L4T 3L7, Canada",
-    "website": "www.tripleacheese.com",
+    "website": "https://www.tripleacheese.com",
     "certified_products_note": null,
     "products": [
       {
@@ -10138,7 +10311,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905-678-7053"
   },
   {
     "id": "/non-meat-products/flavorsum-canada/",
@@ -10148,10 +10322,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": "Csilla Goldsmith",
-    "phone": "365-795-0384; 905-625-1813",
+    "phone": "+13657950384",
     "email": null,
     "address": "919 Kamato Rd, Mississauga, Ontario",
-    "website": "www.flavorsum.com",
+    "website": "https://www.flavorsum.com",
     "certified_products_note": null,
     "products": [
       {
@@ -10264,8 +10438,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-05-13T16:20:43+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -10309,6 +10483,7 @@
       "BD20667 – Organic Natural Peppermint Flavour WONF O.S."
     ],
     "not_certified": null,
+    "phone_text": "365-795-0384; 905-625-1813",
     "certified": true,
     "also_certified_by": []
   },
@@ -10320,10 +10495,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "(905) 238-0000",
+    "phone": "+19052380000",
     "email": "info@dairyfountain.com",
     "address": "1080 Fewster Dr Unit 14 Mississauga, ON L4W 2T2 CANADA",
-    "website": "www.dairyfountain.com",
+    "website": "https://www.dairyfountain.com",
     "certified_products_note": null,
     "products": [
       {
@@ -10462,7 +10637,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "(905) 238-0000"
   },
   {
     "id": "/non-meat-products/galaxy-sprinkles/",
@@ -10472,10 +10648,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "647-331-0409",
+    "phone": "+16473310409",
     "email": "sales@galaxysprinkles.com",
     "address": "168 Rexdale Blvd #4, Etobicoke, ON M9W 1P6",
-    "website": "www.galaxysprinkles.com",
+    "website": "https://www.galaxysprinkles.com",
     "certified_products_note": null,
     "products": [
       {
@@ -10519,7 +10695,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "647-331-0409"
   },
   {
     "id": "/non-meat-products/greenjeeva/",
@@ -10529,10 +10706,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "+1 (702) 445-9615",
+    "phone": "+17024459615",
     "email": "deep@greenjeeva.ca",
     "address": "Unit 300 - 14770 64 Avenue, Surrey, British Columbia, V3S 1X7",
-    "website": "www.greenjeeva.ca",
+    "website": "https://www.greenjeeva.ca",
     "certified_products_note": "See All Certified Products. (Click Here)",
     "products": [],
     "not_certified_note": null,
@@ -10544,8 +10721,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-07-24T21:24:32+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -10563,6 +10740,7 @@
     "scope_note": "See All Certified Products. (Click Here)",
     "certified_items": [],
     "not_certified": null,
+    "phone_text": "+1 (702) 445-9615",
     "certified": true,
     "also_certified_by": []
   },
@@ -10574,10 +10752,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "905-768 3524; 1 800 361 6455",
+    "phone": "+19057683524",
     "email": "info@hewittsdairy.com",
     "address": "128 King Street East, Hagersville, ON, N0A 1H0",
-    "website": "hewittsdairy.com",
+    "website": "https://hewittsdairy.com",
     "certified_products_note": null,
     "products": [
       {
@@ -10798,8 +10976,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-07-15T10:46:21+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -10870,6 +11048,7 @@
       "Hewitt’s Yogourt All-Natural Skim 6x750g"
     ],
     "not_certified": null,
+    "phone_text": "905-768 3524; 1 800 361 6455",
     "certified": true,
     "also_certified_by": []
   },
@@ -10881,10 +11060,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "1-800-668-1483",
+    "phone": "+18006681483",
     "email": "info@hunteramenities.com",
     "address": "1205 Corporate Drive, Burlington, Ontario L7L 5V5 CANADA",
-    "website": "hunteramenities.com",
+    "website": "https://hunteramenities.com",
     "certified_products_note": null,
     "products": [
       {
@@ -11113,8 +11292,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-02-14T09:03:10+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -11187,6 +11366,7 @@
       "Le Labo Hinoki Hand Wash"
     ],
     "not_certified": null,
+    "phone_text": "1-800-668-1483",
     "certified": true,
     "also_certified_by": []
   },
@@ -11198,10 +11378,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "1-800-225-9330",
+    "phone": "+18002259330",
     "email": "sales@ifmfilters.com",
     "address": "187 Robert Street East Penetanguishene, ON, L9M 1G9",
-    "website": "www.liquidfiltration.com",
+    "website": "https://www.liquidfiltration.com",
     "certified_products_note": null,
     "products": [
       {
@@ -11226,8 +11406,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-19T18:00:45+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -11249,6 +11429,7 @@
       "NMO Mesh – All Microns"
     ],
     "not_certified": null,
+    "phone_text": "1-800-225-9330",
     "certified": true,
     "also_certified_by": []
   },
@@ -11260,10 +11441,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "1-800-361-8983",
+    "phone": "+18003618983",
     "email": null,
     "address": "116 Nuggett Court, Brampton, ON L6T 5A9 Canada",
-    "website": "www.italpasta.com",
+    "website": "https://www.italpasta.com",
     "certified_products_note": null,
     "products": [
       {
@@ -11943,7 +12124,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "1-800-361-8983"
   },
   {
     "id": "/non-meat-products/itn-food-corporation/",
@@ -11956,7 +12138,7 @@
     "phone": null,
     "email": "mail@itnfoodcorp.com",
     "address": "Office: 416-321-2052; Support: 1-888-486-9786; 40 Commander Blvd, Toronto ON M1S 3S2, Canada",
-    "website": "www.itnfoodcorp.com",
+    "website": "https://www.itnfoodcorp.com",
     "certified_products_note": "See All Certified Products. (Click Here)",
     "products": [],
     "not_certified_note": null,
@@ -11969,8 +12151,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-19T18:03:52+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -11984,6 +12166,7 @@
     "scope_note": "See All Certified Products. (Click Here)",
     "certified_items": [],
     "not_certified": null,
+    "phone_text": null,
     "certified": true,
     "also_certified_by": []
   },
@@ -11995,7 +12178,7 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "400-6819-399",
+    "phone": null,
     "email": "869808608@qg.com",
     "address": "2nd Floor, Building A, 8 Pinjiapin industrial Zone,Huangmabu Community, Hengcheng Subdistrict,Bao’an District, Shenzhen Guangdong,518100 China",
     "website": null,
@@ -12057,7 +12240,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "400-6819-399"
   },
   {
     "id": "/non-meat-products/kerrs-candy/",
@@ -12067,10 +12251,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "416-252-6054",
+    "phone": "+14162526054",
     "email": "info@kerrs.com",
     "address": "2351 Winston Park Drive Oakville ON L6H 6R7",
-    "website": "www.kerrs.com",
+    "website": "https://www.kerrs.com",
     "certified_products_note": "See All Certified Products. (Click Here)",
     "products": [],
     "not_certified_note": null,
@@ -12103,7 +12287,8 @@
     "certified_items": [],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "416-252-6054"
   },
   {
     "id": "/non-meat-products/liv-metta/",
@@ -12113,10 +12298,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "647-382-7705",
+    "phone": "+16473827705",
     "email": null,
     "address": "55 Albert Street Markham",
-    "website": "www.livmetta.com",
+    "website": "https://www.livmetta.com",
     "certified_products_note": null,
     "products": [
       {
@@ -12222,8 +12407,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-19T18:04:47+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -12265,6 +12450,7 @@
       "Rose – Face + Body Bar Soap"
     ],
     "not_certified": null,
+    "phone_text": "647-382-7705",
     "certified": true,
     "also_certified_by": []
   },
@@ -12276,10 +12462,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "416 588 0089",
+    "phone": "+14165880089",
     "email": "sales@metrotea.com",
     "address": "41 Butterick Road Toronto, Ontario Canada, M8W 4W4",
-    "website": "www.metrotea.com",
+    "website": "https://www.metrotea.com",
     "certified_products_note": "View Full List of Certified Products >",
     "products": [
       {
@@ -16632,8 +16818,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-07-15T11:29:45+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -17737,6 +17923,7 @@
       "M21 – Boston Tea Party Tea"
     ],
     "not_certified": null,
+    "phone_text": "416 588 0089",
     "certified": true,
     "also_certified_by": []
   },
@@ -17748,10 +17935,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "289-217-6269",
+    "phone": "+12892176269",
     "email": "info@mimifoods.ca",
     "address": "1260 Creditstone Rd, Concord, ON L4K 5T7",
-    "website": "www.mimifoods.ca",
+    "website": "https://www.mimifoods.ca",
     "certified_products_note": null,
     "products": [
       {
@@ -18050,7 +18237,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "289-217-6269"
   },
   {
     "id": "/non-meat-products/myzel-organics/",
@@ -18060,10 +18248,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "1 (877) 386-0632",
+    "phone": "+18773860632",
     "email": null,
     "address": "51207 Tunnacliffe Rd. South, Wainfleet, ON L0S 1V0",
-    "website": "www.myzelorganics.com",
+    "website": "https://www.myzelorganics.com",
     "certified_products_note": null,
     "products": [
       {
@@ -18188,8 +18376,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-04-29T17:20:12+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -18236,6 +18424,7 @@
       "Organic White Sorghum"
     ],
     "not_certified": null,
+    "phone_text": "1 (877) 386-0632",
     "certified": true,
     "also_certified_by": []
   },
@@ -18247,10 +18436,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "289-771-2727",
+    "phone": "+12897712727",
     "email": "lalit.sharma@oicfoods.com",
     "address": "190 Statesman drive. Mississauga",
-    "website": "oicfoods.com",
+    "website": "https://oicfoods.com",
     "certified_products_note": null,
     "products": [
       {
@@ -19014,7 +19203,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "289-771-2727"
   },
   {
     "id": "/non-meat-products/ovino/",
@@ -19024,10 +19214,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "905-399-5797",
+    "phone": "+19053995797",
     "email": null,
     "address": "7323 25 Side Road, Acton, L7J2M1, Ontario, Canada",
-    "website": "www.ovino.ca",
+    "website": "https://www.ovino.ca",
     "certified_products_note": null,
     "products": [
       {
@@ -19060,8 +19250,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-19T17:53:26+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -19085,6 +19275,7 @@
       "Sheep Ghee"
     ],
     "not_certified": null,
+    "phone_text": "905-399-5797",
     "certified": true,
     "also_certified_by": []
   },
@@ -19096,10 +19287,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": "Mark Sullivan",
-    "phone": "604-855-0399",
+    "phone": "+16048550399",
     "email": "mark@p3cream.com",
     "address": "42050 South Sumas Road, Chilliwack BC Canada, V2R4W3",
-    "website": "www.p3cream.com",
+    "website": "https://www.p3cream.com",
     "certified_products_note": null,
     "products": [
       {
@@ -19140,8 +19331,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-19T18:06:19+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -19167,6 +19358,7 @@
       "Extra Strength P3 Spray Bottle 120ml"
     ],
     "not_certified": null,
+    "phone_text": "604-855-0399",
     "certified": true,
     "also_certified_by": []
   },
@@ -19178,10 +19370,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": "Benson Au",
-    "phone": "604-274-2131",
+    "phone": "+16042742131",
     "email": null,
     "address": "11520 Horseshoe Way, Richmond, BC V7A 4V5, Canada",
-    "website": "www.foleyschocolates.com",
+    "website": "https://www.foleyschocolates.com",
     "certified_products_note": null,
     "products": [
       {
@@ -19198,8 +19390,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-19T17:44:49+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -19219,6 +19411,7 @@
       "Dark Chocolate Chips ( Item Code) 4120584"
     ],
     "not_certified": null,
+    "phone_text": "604-274-2131",
     "certified": true,
     "also_certified_by": []
   },
@@ -19230,10 +19423,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "0532-85727612",
+    "phone": null,
     "email": null,
     "address": "4 Weide Road, Liuting Industrial Park, Chengyang District, Qingdao, Shandong China",
-    "website": "www.qdzxyuan.com",
+    "website": "https://www.qdzxyuan.com",
     "certified_products_note": null,
     "products": [
       {
@@ -19302,8 +19495,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-02-10T19:10:51+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -19336,6 +19529,7 @@
       "Vegetable Flavour"
     ],
     "not_certified": null,
+    "phone_text": "0532-85727612",
     "certified": true,
     "also_certified_by": []
   },
@@ -19347,10 +19541,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "905 477 2441",
+    "phone": "+19054772441",
     "email": null,
     "address": "80 Telson Rd. Markham, ON L3R 1E5",
-    "website": "www.robertetcanada.com",
+    "website": "https://www.robertetcanada.com",
     "certified_products_note": null,
     "products": [
       {
@@ -19614,7 +19808,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905 477 2441"
   },
   {
     "id": "/non-meat-products/solina-canada-inc/",
@@ -19660,8 +19855,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-02-09T22:19:05+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -19685,6 +19880,7 @@
       "PAL Milestone Chicken Marinade"
     ],
     "not_certified": null,
+    "phone_text": null,
     "certified": true,
     "also_certified_by": []
   },
@@ -19696,10 +19892,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": null,
-    "phone": "905-683-4880",
+    "phone": "+19056834880",
     "email": null,
     "address": "405 Mackenzie Ave",
-    "website": "www.Temuss.com",
+    "website": "https://www.Temuss.com",
     "certified_products_note": null,
     "products": [
       {
@@ -19739,7 +19935,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "905-683-4880"
   },
   {
     "id": "/non-meat-products/think-new-foods/",
@@ -19749,10 +19946,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": "Heather Buchmann",
-    "phone": "416-616-1940",
+    "phone": "+14166161940",
     "email": null,
     "address": "4325 HARVESTER ROAD, UNIT 16, BURLINGTON, ON L7L 5M4",
-    "website": "thinkingredients.com/thinknewfoods",
+    "website": "https://thinkingredients.com/thinknewfoods",
     "certified_products_note": null,
     "products": [
       {
@@ -19789,8 +19986,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-07-24T21:28:54+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -19815,6 +20012,7 @@
       "Think Keto Sliced Bread/Bun Premix"
     ],
     "not_certified": null,
+    "phone_text": "416-616-1940",
     "certified": true,
     "also_certified_by": []
   },
@@ -19826,10 +20024,10 @@
     "section": "Non Meat Products",
     "label": "Certified Company",
     "contact": "Yuri Gaponov",
-    "phone": "647-996-0281",
+    "phone": "+16479960281",
     "email": null,
     "address": "34 Doncaster Ave Unit 9, Thornhill, ON L3T 4S1",
-    "website": "tsmfoods.ca",
+    "website": "https://tsmfoods.ca",
     "certified_products_note": null,
     "products": [
       {
@@ -19983,7 +20181,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": "647-996-0281"
   },
   {
     "id": "/non-meat-products/vadilal-industries-inc/",
@@ -19996,7 +20195,7 @@
     "phone": null,
     "email": null,
     "address": "5805 Whittle Road, Unit 112,Mississauga, ON L4Z 2J1",
-    "website": "www.vadilalworld.com",
+    "website": "https://www.vadilalworld.com",
     "certified_products_note": null,
     "products": [
       {
@@ -20305,7 +20504,8 @@
     ],
     "not_certified": null,
     "certified": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "phone_text": null
   },
   {
     "id": "/non-meat-products/vanderpols-eggs-ltd/",
@@ -20318,7 +20518,7 @@
     "phone": null,
     "email": null,
     "address": "604-856-4127 Ext. 557; Eggssolutions-Vanderpols 3911 Mt. Lehman Road, Abbotsford, BC V2T 5W5",
-    "website": "www.vanderpolseggs.com",
+    "website": "https://www.vanderpolseggs.com",
     "certified_products_note": null,
     "products": [
       {
@@ -20363,15 +20563,19 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-19T17:50:39+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
     "place_type": "producer",
+    "latitude": 49.073502,
+    "longitude": -122.382727,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop",
     "street": "604-856-4127 Ext. 557",
-    "city": null,
-    "region": null,
+    "city": "Abbotsford",
+    "region": "BC",
     "postal_code": null,
     "country_code": "CA",
     "scope": "partial",
@@ -20387,6 +20591,7 @@
       "Liquid and Frozen Egg White"
     ],
     "not_certified": null,
+    "phone_text": null,
     "certified": true,
     "also_certified_by": []
   },
@@ -20398,10 +20603,10 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "416-264-4711",
+    "phone": "+14162644711",
     "email": null,
     "address": "234 Markham Rd Scarborough, ON M1J 3C2",
-    "website": "Northkabab.ca",
+    "website": "https://Northkabab.ca",
     "certified_products_note": "All menu items prepared at this outlet are HMA Certified.",
     "products": [],
     "not_certified_note": null,
@@ -20420,8 +20625,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-08-25T01:46:14+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -20439,6 +20644,7 @@
     "scope_note": "All menu items prepared at this outlet are HMA Certified.",
     "certified_items": [],
     "not_certified": null,
+    "phone_text": "416-264-4711",
     "certified": true,
     "also_certified_by": []
   },
@@ -20450,7 +20656,7 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": null,
-    "phone": "905-828-9090",
+    "phone": "+19058289090",
     "email": null,
     "address": "3480 Platinum Dr #110, Mississauga, ON L5M 2S5",
     "website": null,
@@ -20469,8 +20675,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-07-13T15:18:54+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -20488,6 +20694,7 @@
     "scope_note": "All menu items prepared at this outlet are HMA Certified.",
     "certified_items": [],
     "not_certified": null,
+    "phone_text": "905-828-9090",
     "certified": true,
     "also_certified_by": []
   },
@@ -20499,7 +20706,7 @@
     "section": null,
     "label": "Certified Restaurant",
     "contact": "Mohammed Waseem Khan",
-    "phone": "416-529-0297",
+    "phone": "+14165290297",
     "email": null,
     "address": "Unit#11, 4830 Sheppard Ave E, Scarborough, ON M1S 5M9",
     "website": null,
@@ -20520,12 +20727,16 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-10-19T19:02:43+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-16",
+    "checked_on": "2026-12-16",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
     "place_type": "restaurant",
+    "latitude": 43.791836,
+    "longitude": -79.249483,
+    "coordinates_source": "geocoded",
+    "geocode_accuracy": "rooftop",
     "street": "Unit#11",
     "city": "Scarborough",
     "region": "ON",
@@ -20535,6 +20746,7 @@
     "scope_note": "All menu items prepared at this outlet are HMA Certified.",
     "certified_items": [],
     "not_certified": null,
+    "phone_text": "416-529-0297",
     "certified": true,
     "also_certified_by": []
   }
