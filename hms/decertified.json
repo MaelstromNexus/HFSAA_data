@@ -164,7 +164,8 @@
     "name_note": null,
     "certificate_number": 3377,
     "source_url": "https://hmsusa.org/certified-detail/al-musawwir-zabiha-halal-kitchen",
-    "expired": null
+    "expired": null,
+    "stale": false
   },
   {
     "id": "al-musawwir-zabiha-halal-market",
@@ -209,7 +210,8 @@
     "name_note": null,
     "certificate_number": 3378,
     "source_url": "https://hmsusa.org/certified-detail/al-musawwir-zabiha-halal-market",
-    "expired": null
+    "expired": null,
+    "stale": false
   },
   {
     "id": "bbq-king-express-plano",
@@ -254,6 +256,7 @@
     "name_note": null,
     "certificate_number": 142,
     "source_url": "https://hmsusa.org/certified-detail/bbq-king-express-plano",
-    "expired": null
+    "expired": null,
+    "stale": false
   }
 ]

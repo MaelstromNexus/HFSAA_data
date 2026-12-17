@@ -1,18 +1,22 @@
 {
-  "last_checked": "2026-12-16T09:51:12Z",
+  "last_checked": "2026-12-17T05:26:43Z",
   "source": "pages",
   "counts": {
-    "certified": 612,
-    "recently_certified": 3,
+    "certified": 613,
+    "recently_certified": 4,
     "decertified": 5
   },
   "changes": {
     "certified": {
-      "added": [],
+      "added": [
+        "halal-mart-"
+      ],
       "removed": []
     },
     "recently_certified": {
-      "added": [],
+      "added": [
+        "halal-mart-"
+      ],
       "removed": []
     },
     "decertified": {
@@ -268,6 +272,7 @@
     "halal-food-studio",
     "halal-grill-market",
     "halal-mandi-house",
+    "halal-mart-",
     "halal-mart-1",
     "halal-meat-slaughterhouse",
     "halal-meats-and-provisions",
