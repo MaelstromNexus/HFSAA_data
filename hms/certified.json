@@ -356,8 +356,8 @@
     ],
     "sitemap_lastmod": "2025-11-12",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -374,14 +374,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(929) 632-6081",
+    "certified": true,
     "display_name": "Ace Shawarma & Burgers",
     "name_note": null,
     "certificate_number": 3196,
     "source_url": "https://hmsusa.org/certified-detail/ace-shawarma-burgers",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "adal-meat-market",
@@ -939,8 +939,8 @@
     ],
     "sitemap_lastmod": "2026-03-04",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -958,14 +958,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(716) 259-8666",
+    "certified": true,
     "display_name": "Ahar Restaurant",
     "name_note": null,
     "certificate_number": 3230,
     "source_url": "https://hmsusa.org/certified-detail/ahar-restaurant",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "ahmed-meat-and-grocery",
@@ -1201,8 +1201,8 @@
     ],
     "sitemap_lastmod": "2026-12-02",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-12",
-    "checked_on": "2026-12-12",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -1220,14 +1220,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(716) 424-0009",
+    "certified": true,
     "display_name": "Al Noor Restaurant & Fried Chicken",
     "name_note": null,
     "certificate_number": 3249,
     "source_url": "https://hmsusa.org/certified-detail/al-baik-restaurant-fried-chicken",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "al-barakah-halal-meat-decatur",
@@ -1856,8 +1856,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -1876,14 +1876,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(630) 893-2902\t",
+    "certified": true,
     "display_name": "AL-HIJRAH MEAT & GROCERY",
     "name_note": null,
     "certificate_number": 3241,
     "source_url": "https://hmsusa.org/certified-detail/al-hijrah-meat-grocery",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "al-maaedah-zabiha-halal-chicken",
@@ -2293,8 +2293,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -2310,14 +2310,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(224) 470-6077",
+    "certified": true,
     "display_name": "Al Mawa Eats",
     "name_note": null,
     "certificate_number": 3224,
     "source_url": "https://hmsusa.org/certified-detail/al-mawa-eats",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "al-medinah-restaurant",
@@ -2599,8 +2599,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -2613,14 +2613,14 @@
     "scope_note": "All products",
     "certified_items": [],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(708) 510-5613",
+    "certified": true,
     "display_name": "Al Noor",
     "name_note": null,
     "certificate_number": 3181,
     "source_url": "https://hmsusa.org/certified-detail/al-noor-",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "al-noor-halal-poultry",
@@ -2962,8 +2962,8 @@
     ],
     "sitemap_lastmod": "2026-12-07",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -2981,14 +2981,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "000000000000",
+    "certified": true,
     "display_name": "Al Souq",
     "name_note": null,
     "certificate_number": 3155,
     "source_url": "https://hmsusa.org/certified-detail/al-souq",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "al-syed-halal-meat-grocery",
@@ -4259,8 +4259,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -4277,14 +4277,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(847) 262-5987",
+    "certified": true,
     "display_name": "ARZU",
     "name_note": null,
     "certificate_number": 3237,
     "source_url": "https://hmsusa.org/certified-detail/arzu",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "asada-mexican-grill-aurora-naperville",
@@ -5147,8 +5147,8 @@
     ],
     "sitemap_lastmod": "2026-11-24",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -5167,14 +5167,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(872) 348-1999",
+    "certified": true,
     "display_name": "Bar.B.Q Tonight",
     "name_note": null,
     "certificate_number": 3198,
     "source_url": "https://hmsusa.org/certified-detail/barbq-tonight",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "bartella-farms",
@@ -5518,8 +5518,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -5537,14 +5537,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(630) 855-6274",
+    "certified": true,
     "display_name": "BBQLAND Restaurant",
     "name_note": null,
     "certificate_number": 3238,
     "source_url": "https://hmsusa.org/certified-detail/bbqland-restaurant-",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "beirut-bites",
@@ -6709,8 +6709,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -6727,14 +6727,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(847) 324-6753",
+    "certified": true,
     "display_name": "Burger Buzz",
     "name_note": null,
     "certificate_number": 3219,
     "source_url": "https://hmsusa.org/certified-detail/burger-buzz",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "burger-moovment",
@@ -6831,8 +6831,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -6849,14 +6849,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(773) 831-4900",
+    "certified": true,
     "display_name": "Burger Zone",
     "name_note": null,
     "certificate_number": 3203,
     "source_url": "https://hmsusa.org/certified-detail/burger-zone",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "burgermania-39-street",
@@ -7139,8 +7139,8 @@
     ],
     "sitemap_lastmod": "2026-12-12",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -7157,14 +7157,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(631) 816-4810",
+    "certified": true,
     "display_name": "Burkii",
     "name_note": null,
     "certificate_number": 3398,
     "source_url": "https://hmsusa.org/certified-detail/burkii",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "burns-road-foods-1",
@@ -7265,8 +7265,8 @@
     ],
     "sitemap_lastmod": "2026-05-10",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-12",
-    "checked_on": "2026-12-12",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -7283,14 +7283,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(571) 378-0791",
+    "certified": true,
     "display_name": "Busn' Halal From The Streets of NYC",
     "name_note": null,
     "certificate_number": 3253,
     "source_url": "https://hmsusa.org/certified-detail/busn-halal-from-the-streets-of-nyc",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "butcher-bros-zabiha-halal",
@@ -7568,8 +7568,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-12",
-    "checked_on": "2026-12-12",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -7585,14 +7585,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(224) 206-8117",
+    "certified": true,
     "display_name": "Byrd's Hot Chicken Libertyville",
     "name_note": null,
     "certificate_number": 3257,
     "source_url": "https://hmsusa.org/certified-detail/byrds-hot-chicken-libertyville",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "byrds-hot-chicken-lombard",
@@ -7686,8 +7686,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -7703,14 +7703,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(331) 226-2404",
+    "certified": true,
     "display_name": "Byrd's Hot Chicken Naperville",
     "name_note": null,
     "certificate_number": 3229,
     "source_url": "https://hmsusa.org/certified-detail/byrds-hot-chicken-naperville",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "byrds-hot-chicken-novi",
@@ -8791,8 +8791,8 @@
     ],
     "sitemap_lastmod": "2026-04-13",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-12",
-    "checked_on": "2026-12-12",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -8809,14 +8809,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(201) 282-3034",
+    "certified": true,
     "display_name": "Chick N Kick",
     "name_note": null,
     "certificate_number": 3251,
     "source_url": "https://hmsusa.org/certified-detail/chick-n-kick",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "chickasha-meat-company",
@@ -9469,8 +9469,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -9485,14 +9485,14 @@
       "Lamb"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(773) 247-6005\t",
+    "certified": true,
     "display_name": "Crescent Food",
     "name_note": null,
     "certificate_number": 3149,
     "source_url": "https://hmsusa.org/certified-detail/crescent-food-",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "crescent-foods",
@@ -9585,8 +9585,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -9601,14 +9601,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(773) 247-6005",
+    "certified": true,
     "display_name": "Crescent Foods",
     "name_note": null,
     "certificate_number": 3148,
     "source_url": "https://hmsusa.org/certified-detail/crescent-foods-",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "crescent-foods-1",
@@ -10272,8 +10272,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -10291,14 +10291,14 @@
       "Veal"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(630) 470-9000",
+    "certified": true,
     "display_name": "Deccan Delights",
     "name_note": null,
     "certificate_number": 3156,
     "source_url": "https://hmsusa.org/certified-detail/deccan-delights",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "deccan-grill-irving",
@@ -10463,8 +10463,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -10483,14 +10483,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(847) 466-7069",
+    "certified": true,
     "display_name": "Deccani Zaiqah",
     "name_note": null,
     "certificate_number": 3218,
     "source_url": "https://hmsusa.org/certified-detail/deccani-zaiqah",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "delhi-darbar",
@@ -11023,8 +11023,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-12",
-    "checked_on": "2026-12-12",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -11041,14 +11041,14 @@
       "Goat"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(414) 574-0066",
+    "certified": true,
     "display_name": "DESI SUPER MARKET",
     "name_note": null,
     "certificate_number": 3259,
     "source_url": "https://hmsusa.org/certified-detail/desi-super-market",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "dfw-halal-meat",
@@ -11408,8 +11408,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -11425,14 +11425,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(773) 856-6808",
+    "certified": true,
     "display_name": "Drippin Bites",
     "name_note": null,
     "certificate_number": 3220,
     "source_url": "https://hmsusa.org/certified-detail/drippin-bites",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "dumpling-ninja",
@@ -12175,8 +12175,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -12193,14 +12193,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(248) 687-1925",
+    "certified": true,
     "display_name": "FIBIS",
     "name_note": null,
     "certificate_number": 3243,
     "source_url": "https://hmsusa.org/certified-detail/fibis",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "fiery-hot-nashville-chicken",
@@ -12730,8 +12730,8 @@
     ],
     "sitemap_lastmod": "2026-05-08",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -12749,14 +12749,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(773) 250-3160",
+    "certified": true,
     "display_name": "Flamin Bites",
     "name_note": null,
     "certificate_number": 3222,
     "source_url": "https://hmsusa.org/certified-detail/flamin-bites",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "foodland-supermarket",
@@ -13704,8 +13704,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -13721,14 +13721,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(630) 855-4717",
+    "certified": true,
     "display_name": "GuGu Chicken",
     "name_note": null,
     "certificate_number": 3174,
     "source_url": "https://hmsusa.org/certified-detail/gugu-chicken",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "gyro-hut-and-grill",
@@ -14207,8 +14207,8 @@
     ],
     "sitemap_lastmod": "2025-12-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -14225,14 +14225,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(781) 203-1554",
+    "certified": true,
     "display_name": "Halal Eatz Burlington",
     "name_note": null,
     "certificate_number": 2949,
     "source_url": "https://hmsusa.org/certified-detail/halal-eatz-1",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "halal-eatz-framingham",
@@ -14331,8 +14331,8 @@
     ],
     "sitemap_lastmod": "2026-05-21",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-12",
-    "checked_on": "2026-12-12",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -14349,14 +14349,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": " (781) 629-8071",
+    "certified": true,
     "display_name": "Halal Eatz Revere",
     "name_note": null,
     "certificate_number": 3258,
     "source_url": "https://hmsusa.org/certified-detail/halal-eatz-revere",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "halal-express-cusine",
@@ -15739,8 +15739,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -15759,14 +15759,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(603) 264-8973",
+    "certified": true,
     "display_name": "Halalicious Foods",
     "name_note": null,
     "certificate_number": 3166,
     "source_url": "https://hmsusa.org/certified-detail/halalicious-foods-",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "hamza-slaughterhouse",
@@ -16233,8 +16233,8 @@
     ],
     "sitemap_lastmod": "2026-07-20",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -16251,14 +16251,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(630) 770-4444",
+    "certified": true,
     "display_name": "Hello Shawarma Bolingbrook",
     "name_note": null,
     "certificate_number": 3150,
     "source_url": "https://hmsusa.org/certified-detail/hello-shawarma-bolingbrook",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "hello-shawarma-lombard",
@@ -16295,8 +16295,8 @@
     ],
     "sitemap_lastmod": "2026-03-23",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -16313,14 +16313,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(630) 330-4444",
+    "certified": true,
     "display_name": "Hello Shawarma Lombard",
     "name_note": null,
     "certificate_number": 3191,
     "source_url": "https://hmsusa.org/certified-detail/hello-shawarma-lombard",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "hello-shawarma-niles",
@@ -16854,8 +16854,8 @@
     ],
     "sitemap_lastmod": "2026-03-01",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -16873,14 +16873,14 @@
       "Turkey"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(518) 650-7788",
+    "certified": true,
     "display_name": "Holy Burger Albany",
     "name_note": null,
     "certificate_number": 3213,
     "source_url": "https://hmsusa.org/certified-detail/holy-burger-albany",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "holy-burger-beverly",
@@ -17044,8 +17044,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -17061,14 +17061,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(972) 863-8207",
+    "certified": true,
     "display_name": "Holy Burger Dallas",
     "name_note": null,
     "certificate_number": 3226,
     "source_url": "https://hmsusa.org/certified-detail/holy-burger-dallas",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "holy-burger-dc",
@@ -17170,8 +17170,8 @@
     ],
     "sitemap_lastmod": "2025-12-22",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -17189,14 +17189,14 @@
       "Turkey"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(201) 300-4888",
+    "certified": true,
     "display_name": "Holy Burger Jersey City",
     "name_note": null,
     "certificate_number": 3175,
     "source_url": "https://hmsusa.org/certified-detail/holy-burger-jersey-city",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "holy-burger-lawrence",
@@ -17298,8 +17298,8 @@
     ],
     "sitemap_lastmod": "2026-04-04",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-12",
-    "checked_on": "2026-12-12",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -17317,14 +17317,14 @@
       "Turkey"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(845) 741-3382",
+    "certified": true,
     "display_name": "Holy Burger Middletown",
     "name_note": null,
     "certificate_number": 3248,
     "source_url": "https://hmsusa.org/certified-detail/holy-burger-middletown",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "holy-burger-pisctataway",
@@ -17362,8 +17362,8 @@
     ],
     "sitemap_lastmod": "2026-12-02",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -17381,14 +17381,14 @@
       "Turkey"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(732) 200-5345",
+    "certified": true,
     "display_name": "Holy Burger Piscataway",
     "name_note": null,
     "certificate_number": 3189,
     "source_url": "https://hmsusa.org/certified-detail/holy-burger-pisctataway",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "holy-burger-richmond",
@@ -17612,8 +17612,8 @@
     ],
     "sitemap_lastmod": "2026-11-19",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -17631,14 +17631,14 @@
       "Turkey"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(301) 500-3190",
+    "certified": true,
     "display_name": "Holy Burger Temple Hills",
     "name_note": null,
     "certificate_number": 3231,
     "source_url": "https://hmsusa.org/certified-detail/holy-cow-burgers-temple-hills",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "holy-cow-elmont",
@@ -18188,8 +18188,8 @@
     ],
     "sitemap_lastmod": "2026-11-19",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -18207,14 +18207,14 @@
       "Turkey"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(631) 846-3393\t",
+    "certified": true,
     "display_name": "Holy Burger Selden",
     "name_note": null,
     "certificate_number": 3147,
     "source_url": "https://hmsusa.org/certified-detail/holy-cow-selden",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "holy-cow-uniondale",
@@ -19521,8 +19521,8 @@
     ],
     "sitemap_lastmod": "2025-12-29",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -19541,14 +19541,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(609) 642-6736",
+    "certified": true,
     "display_name": "IndoPak Halal Fresh Market",
     "name_note": null,
     "certificate_number": 3177,
     "source_url": "https://hmsusa.org/certified-detail/indopak-halal-fresh-market-1",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "iqra-grocery-and-zabiha-halal-meat",
@@ -19713,8 +19713,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -19733,14 +19733,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(630) 855-5054",
+    "certified": true,
     "display_name": "JBEEZ",
     "name_note": null,
     "certificate_number": 3197,
     "source_url": "https://hmsusa.org/certified-detail/jbeez",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "jersey-kabob-platters-grill",
@@ -19891,8 +19891,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-12",
-    "checked_on": "2026-12-12",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -19907,14 +19907,14 @@
       "Chicken"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(630) 783-9160",
+    "certified": true,
     "display_name": "JJ Fish & Chicken",
     "name_note": null,
     "certificate_number": 3256,
     "source_url": "https://hmsusa.org/certified-detail/jj-fish-chicken",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "jk-kabab-express-niles",
@@ -19947,8 +19947,8 @@
     "certified_products": [],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -19961,14 +19961,14 @@
     "scope_note": null,
     "certified_items": [],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(847) 795-2700",
+    "certified": true,
     "display_name": "JK Kabab Express (Niles)",
     "name_note": null,
     "certificate_number": 3247,
     "source_url": "https://hmsusa.org/certified-detail/jk-kabab-express-niles",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "jk-kabab-naperville",
@@ -20317,8 +20317,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -20335,14 +20335,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(630) 895-5001",
+    "certified": true,
     "display_name": "Kabab Mahal",
     "name_note": null,
     "certificate_number": 3221,
     "source_url": "https://hmsusa.org/certified-detail/kabab-mahal",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "kababjees",
@@ -20836,8 +20836,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -20855,14 +20855,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(469) 453-0700\t",
+    "certified": true,
     "display_name": "KEBAB UNCLE (Coppell)",
     "name_note": null,
     "certificate_number": 3239,
     "source_url": "https://hmsusa.org/certified-detail/kebab-uncle-",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "kebab-uncle-plano",
@@ -20900,8 +20900,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -20919,14 +20919,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": " (972) 996-4699",
+    "certified": true,
     "display_name": "KEBAB UNCLE (Plano)",
     "name_note": null,
     "certificate_number": 3242,
     "source_url": "https://hmsusa.org/certified-detail/kebab-uncle-plano",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "kgn-farms",
@@ -21537,8 +21537,8 @@
     ],
     "sitemap_lastmod": "2026-03-29",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -21557,14 +21557,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(630) 339-9002",
+    "certified": true,
     "display_name": "Kolachi Tandoori Grill",
     "name_note": null,
     "certificate_number": 3146,
     "source_url": "https://hmsusa.org/certified-detail/kolachi-tandoori-grill",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "krunchy-krust",
@@ -21726,8 +21726,8 @@
     ],
     "sitemap_lastmod": "2026-12-12",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -21745,14 +21745,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(631) 231-3131",
+    "certified": true,
     "display_name": "La Estacion Mela Restaurant",
     "name_note": null,
     "certificate_number": 3183,
     "source_url": "https://hmsusa.org/certified-detail/la-estacion-mela-restaurant",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "labbaik-karahi-restaurant",
@@ -22246,8 +22246,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -22263,14 +22263,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(682) 235-5836",
+    "certified": true,
     "display_name": "LITTLE ASIA BAZAR",
     "name_note": null,
     "certificate_number": 3235,
     "source_url": "https://hmsusa.org/certified-detail/little-asia-bazar-",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "locust-point-farms",
@@ -22625,8 +22625,8 @@
     ],
     "sitemap_lastmod": "2026-04-20",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -22645,14 +22645,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(469) 626-3657",
+    "certified": true,
     "display_name": "Madina Market",
     "name_note": null,
     "certificate_number": 3153,
     "source_url": "https://hmsusa.org/certified-detail/madina-market",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "madina-market-kitchen",
@@ -22691,8 +22691,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -22711,14 +22711,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(469) 626-3657",
+    "certified": true,
     "display_name": "Madina Market (Kitchen)",
     "name_note": null,
     "certificate_number": 3152,
     "source_url": "https://hmsusa.org/certified-detail/madina-market-kitchen",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "madina-traders-inc",
@@ -22818,8 +22818,8 @@
     ],
     "sitemap_lastmod": "2026-12-12",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -22837,14 +22837,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(718) 247-2535",
+    "certified": true,
     "display_name": "Mahi Restaurant & Bakery",
     "name_note": null,
     "certificate_number": 3400,
     "source_url": "https://hmsusa.org/certified-detail/mahi-restaurant-bakery",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "mairaj-distributors",
@@ -23228,8 +23228,8 @@
     ],
     "sitemap_lastmod": "2025-12-22",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -23249,14 +23249,14 @@
       "Turkey"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(917) 640-0616",
+    "certified": true,
     "display_name": "Mannan Bakery and Grill",
     "name_note": null,
     "certificate_number": 3164,
     "source_url": "https://hmsusa.org/certified-detail/mannan-bakery-and-grill",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "mannan-bakery-factory",
@@ -23574,8 +23574,8 @@
     ],
     "sitemap_lastmod": "2025-11-13",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -23595,14 +23595,14 @@
       "Turkey"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(718) 767-1223",
+    "certified": true,
     "display_name": "Mannan Halal Supermarket Brooklyn",
     "name_note": null,
     "certificate_number": 3160,
     "source_url": "https://hmsusa.org/certified-detail/mannan-halal-supermarket-2",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "mannan-supermarket",
@@ -23839,8 +23839,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -23857,14 +23857,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(847) 297-7181",
+    "certified": true,
     "display_name": "Maria's Halal Pizzeria",
     "name_note": null,
     "certificate_number": 3168,
     "source_url": "https://hmsusa.org/certified-detail/marias-halal-pizzeria",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "marias-halal-pizzeria-1",
@@ -23901,8 +23901,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -23919,14 +23919,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(847) 534-0910",
+    "certified": true,
     "display_name": "Maria's Halal Pizzeria",
     "name_note": null,
     "certificate_number": 3169,
     "source_url": "https://hmsusa.org/certified-detail/marias-halal-pizzeria-1",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "marias-halal-pizzeria-2",
@@ -24599,8 +24599,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -24619,14 +24619,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(630) 420-9507",
+    "certified": true,
     "display_name": "Mediterranean Oasis Food (Take Out)",
     "name_note": null,
     "certificate_number": 3173,
     "source_url": "https://hmsusa.org/certified-detail/mediterranean-oasis-food-take-out",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "mediterranean-oasis-meat-market",
@@ -24665,8 +24665,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -24685,14 +24685,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(630) 420-9507",
+    "certified": true,
     "display_name": "Mediterranean Oasis Meat Market",
     "name_note": null,
     "certificate_number": 3179,
     "source_url": "https://hmsusa.org/certified-detail/mediterranean-oasis-meat-market",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "mega-meats-and-mega-halal-poultry",
@@ -24797,8 +24797,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -24817,14 +24817,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(786) 763-4000",
+    "certified": true,
     "display_name": "Mehfil Kitchen",
     "name_note": null,
     "certificate_number": 3165,
     "source_url": "https://hmsusa.org/certified-detail/mehfil-kitchen",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "mehrab-super-market",
@@ -24923,8 +24923,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -24937,14 +24937,14 @@
     "scope_note": "All products",
     "certified_items": [],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(630)337-3063",
+    "certified": true,
     "display_name": "Melted Bites",
     "name_note": null,
     "certificate_number": 3223,
     "source_url": "https://hmsusa.org/certified-detail/melted-bites",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "midwest-zabiha-halal",
@@ -26890,8 +26890,8 @@
     ],
     "sitemap_lastmod": "2026-12-02",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-12",
-    "checked_on": "2026-12-12",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -26909,14 +26909,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(267) 263-4022",
+    "certified": true,
     "display_name": "Noor N Spice Kitchen",
     "name_note": null,
     "certificate_number": 3252,
     "source_url": "https://hmsusa.org/certified-detail/noor-n-spice-kitchen",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "northumberland-lamb",
@@ -27006,8 +27006,8 @@
     ],
     "sitemap_lastmod": "2025-12-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -27027,14 +27027,14 @@
       "Turkey"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(732) 858-3337",
+    "certified": true,
     "display_name": "Nur Halal Meat & Groceries",
     "name_note": null,
     "certificate_number": 3178,
     "source_url": "https://hmsusa.org/certified-detail/nur-halal-meat-groceries-1",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "nur-halal-meats",
@@ -27327,8 +27327,8 @@
     ],
     "sitemap_lastmod": "2026-11-30",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -27345,14 +27345,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(331) 307-7939",
+    "certified": true,
     "display_name": "NYC Halal Eats (Lombard)",
     "name_note": null,
     "certificate_number": 3157,
     "source_url": "https://hmsusa.org/certified-detail/nyc-halal-eats-lombard",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "nyc-halal-eats-niles",
@@ -27389,8 +27389,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -27407,14 +27407,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(224) 443-4545",
+    "certified": true,
     "display_name": "NYC Halal Eats (Niles)",
     "name_note": null,
     "certificate_number": 3199,
     "source_url": "https://hmsusa.org/certified-detail/nyc-halal-eats-niles",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "nyc-halal-eats-warren",
@@ -27451,8 +27451,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -27469,14 +27469,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(586) 806-0091\t",
+    "certified": true,
     "display_name": "NYC Halal Eats (Warren)",
     "name_note": null,
     "certificate_number": 3228,
     "source_url": "https://hmsusa.org/certified-detail/nyc-halal-eats-warren",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "olague-farms-meat-packing-inc-state-plant-23548",
@@ -28543,8 +28543,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-12",
-    "checked_on": "2026-12-12",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -28563,14 +28563,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(414) 800-4226",
+    "certified": true,
     "display_name": "Peshawar Restaurant",
     "name_note": null,
     "certificate_number": 3254,
     "source_url": "https://hmsusa.org/certified-detail/peshawar-restaurant",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "pinn-oak-farms",
@@ -28732,8 +28732,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -28751,14 +28751,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(847) 885-7482",
+    "certified": true,
     "display_name": "BIRYANI BAITHAK",
     "name_note": null,
     "certificate_number": 3217,
     "source_url": "https://hmsusa.org/certified-detail/pita-kabobz",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "pizza-lab-grill",
@@ -28794,8 +28794,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -28811,14 +28811,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(847) 213-0291",
+    "certified": true,
     "display_name": "Pizza Lab & Grill",
     "name_note": null,
     "certificate_number": 3225,
     "source_url": "https://hmsusa.org/certified-detail/pizza-lab-grill",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "pizza-stop",
@@ -28916,8 +28916,8 @@
     ],
     "sitemap_lastmod": "2026-03-06",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -28933,14 +28933,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(214) 501-4979",
+    "certified": true,
     "display_name": "Pizza Stop Wylie",
     "name_note": null,
     "certificate_number": 3195,
     "source_url": "https://hmsusa.org/certified-detail/pizza-stop-wylie",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "plymouth-halal-market",
@@ -29171,8 +29171,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -29191,14 +29191,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(317) 289-0800\t",
+    "certified": true,
     "display_name": "Prime Distribution",
     "name_note": null,
     "certificate_number": 3210,
     "source_url": "https://hmsusa.org/certified-detail/prime-distribution",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "prime-halal-market",
@@ -30432,8 +30432,8 @@
     ],
     "sitemap_lastmod": "2025-12-22",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -30451,14 +30451,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(973) 341-4520",
+    "certified": true,
     "display_name": "Saffron Restaurant",
     "name_note": null,
     "certificate_number": 3215,
     "source_url": "https://hmsusa.org/certified-detail/saffron-restaurant",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "saffron-restaurant-westmont-il",
@@ -30558,8 +30558,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -30575,14 +30575,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(312) 955-0644",
+    "certified": true,
     "display_name": "Saffron & Salsa",
     "name_note": null,
     "certificate_number": 3212,
     "source_url": "https://hmsusa.org/certified-detail/saffron-salsa",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "sagar-chinese-bellerose",
@@ -31993,8 +31993,8 @@
     ],
     "sitemap_lastmod": "2025-12-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -32011,14 +32011,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(347) 829-3052",
+    "certified": true,
     "display_name": "Sheikhs N Burgers",
     "name_note": null,
     "certificate_number": 3038,
     "source_url": "https://hmsusa.org/certified-detail/sheikhs-n-burgers-1",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "sheikhs-n-burgers-jericho",
@@ -32055,8 +32055,8 @@
     ],
     "sitemap_lastmod": "2026-04-13",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-12",
-    "checked_on": "2026-12-12",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -32073,14 +32073,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(516) 943-9525",
+    "certified": true,
     "display_name": "Sheikhs N Burgers Jericho",
     "name_note": null,
     "certificate_number": 3260,
     "source_url": "https://hmsusa.org/certified-detail/sheikhs-n-burgers-jericho",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "sherins-halal-meat-grocery",
@@ -32550,8 +32550,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -32567,14 +32567,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(224) 477-3839",
+    "certified": true,
     "display_name": "Slaw Burger",
     "name_note": null,
     "certificate_number": 3194,
     "source_url": "https://hmsusa.org/certified-detail/slaw-burger-1",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "slaw-burger-plainfield",
@@ -33485,8 +33485,8 @@
     ],
     "sitemap_lastmod": "2026-03-04",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -33505,14 +33505,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(402) 390-2348",
+    "certified": true,
     "display_name": "Subzi Mundi",
     "name_note": null,
     "certificate_number": 3246,
     "source_url": "https://hmsusa.org/certified-detail/subzi-mundi",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "sufia-roots",
@@ -33725,8 +33725,8 @@
     ],
     "sitemap_lastmod": "2026-12-12",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -33743,14 +33743,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(516) 266-6480",
+    "certified": true,
     "display_name": "Sun Tzu",
     "name_note": null,
     "certificate_number": 3380,
     "source_url": "https://hmsusa.org/certified-detail/sun-tzu",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "sundarbans-fish-bazar",
@@ -34342,8 +34342,8 @@
     ],
     "sitemap_lastmod": "2026-12-12",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -34359,14 +34359,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(929) 600-5030",
+    "certified": true,
     "display_name": "Taco Express Mexican Grill",
     "name_note": null,
     "certificate_number": 3373,
     "source_url": "https://hmsusa.org/certified-detail/taco-express-mexican-grill",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "tahoora-sweet-bakery",
@@ -34837,8 +34837,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -34855,14 +34855,14 @@
       "Turkey"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(630) 613-9352",
+    "certified": true,
     "display_name": "Taqueria Los Sombreros",
     "name_note": null,
     "certificate_number": 3170,
     "source_url": "https://hmsusa.org/certified-detail/taqueria-los-sombreros",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "taqueria-los-sombreros-1",
@@ -35200,8 +35200,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -35219,14 +35219,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(281) 670-5911",
+    "certified": true,
     "display_name": "Tempura",
     "name_note": null,
     "certificate_number": 3182,
     "source_url": "https://hmsusa.org/certified-detail/tempura-",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "texas-all-grass-fed",
@@ -35265,8 +35265,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -35285,14 +35285,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(713) 447-7737",
+    "certified": true,
     "display_name": "Texas All Grass-Fed",
     "name_note": null,
     "certificate_number": 3200,
     "source_url": "https://hmsusa.org/certified-detail/texas-all-grass-fed",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "texas-hand-slaughter-halal-meat",
@@ -35712,8 +35712,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -35731,14 +35731,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(630) 855-6804",
+    "certified": true,
     "display_name": "The Halal Distributor",
     "name_note": null,
     "certificate_number": 3186,
     "source_url": "https://hmsusa.org/certified-detail/the-halal-distributor",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "the-halal-steakhouse",
@@ -35776,8 +35776,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -35795,14 +35795,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(315) 975-2600",
+    "certified": true,
     "display_name": "The Halal Steakhouse",
     "name_note": null,
     "certificate_number": 2893,
     "source_url": "https://hmsusa.org/certified-detail/the-halal-steakhouse",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "the-port-of-peri-peri-astoria",
@@ -36075,8 +36075,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -36091,14 +36091,14 @@
       "Misc"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": null,
+    "certified": true,
     "display_name": "Tiratwist",
     "name_note": null,
     "certificate_number": 3202,
     "source_url": "https://hmsusa.org/certified-detail/tiratwist",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "towne-market",
@@ -36629,8 +36629,8 @@
     ],
     "sitemap_lastmod": "2026-12-12",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -36647,14 +36647,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(718) 314-6236",
+    "certified": true,
     "display_name": "Urban Crust Pizza & Grill",
     "name_note": null,
     "certificate_number": 3296,
     "source_url": "https://hmsusa.org/certified-detail/urban-crust-pizza-grill",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "urooj-caterers-and-bbq",
@@ -37835,8 +37835,8 @@
     ],
     "sitemap_lastmod": "2025-11-04",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -37853,14 +37853,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(816) 516-7809",
+    "certified": true,
     "display_name": "Zabiha Chicken and Sub",
     "name_note": null,
     "certificate_number": 3227,
     "source_url": "https://hmsusa.org/certified-detail/zabiha-chicken-and-sub",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "zabiha-halal-meat-processors",
@@ -37965,8 +37965,8 @@
     ],
     "sitemap_lastmod": "2025-12-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -37983,14 +37983,14 @@
       "Beef"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(609) 269-9066",
+    "certified": true,
     "display_name": "Zacs Burger",
     "name_note": null,
     "certificate_number": 3216,
     "source_url": "https://hmsusa.org/certified-detail/zacs-burger",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "zahid-nihari",
@@ -38346,8 +38346,8 @@
     ],
     "sitemap_lastmod": "2026-01-31",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-13",
-    "checked_on": "2026-12-13",
+    "last_seen": "2026-12-17",
+    "checked_on": "2026-12-17",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMS",
@@ -38363,14 +38363,14 @@
       "Beauty-and-Cosmetics-Brand"
     ],
     "not_certified": null,
-    "certified": true,
-    "also_certified_by": [],
     "phone_text": "(773) 717-8186 | www.zeenatbymariamaslam.com",
+    "certified": true,
     "display_name": "Zeenat by Mariam Aslam",
     "name_note": null,
     "certificate_number": 3188,
     "source_url": "https://hmsusa.org/certified-detail/zeenat-by-mariam-aslam-2",
-    "expired": false
+    "expired": false,
+    "also_certified_by": []
   },
   {
     "id": "zem-zem-grocery",
