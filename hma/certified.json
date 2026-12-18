@@ -83,8 +83,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-10-08T18:15:58+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -119,14 +119,16 @@
     ],
     "not_certified": null,
     "phone_text": "1-800-924-6810",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Aurora NutraScience Inc.",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/aurora-nutrascience/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/bell-grain-inc/",
@@ -180,8 +182,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-09-18T22:59:39+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -208,14 +210,16 @@
     ],
     "not_certified": null,
     "phone_text": "(514) 333-0039",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Bell Grain Inc.",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/bell-grain-inc/",
-    "expired": null
+    "expired": null,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/blaze-burger/",
@@ -245,8 +249,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-09-19T00:31:08+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -265,14 +269,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": "416-368-0786",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Blaze Burger",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/blaze-burger/",
-    "expired": null
+    "expired": null,
+    "cuisine": "American",
+    "cuisine_source": "rules",
+    "also_certified_by": []
   },
   {
     "id": "/canko/",
@@ -297,8 +303,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-09-22T17:19:26+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -317,14 +323,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": "514-374-2700",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Canko Groupe Inc.",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/canko/",
-    "expired": null
+    "expired": null,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/chainsmokers-windsor/",
@@ -356,8 +364,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-09-19T00:02:28+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -376,14 +384,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": "226-350-7841",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Chainsmokers (Windsor)",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/chainsmokers-windsor/",
-    "expired": null
+    "expired": null,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/clucks-kitchen/",
@@ -415,8 +425,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-10-09T22:41:43+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -435,14 +445,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": "519- 621 8155",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Cluck’s Kitchen",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/clucks-kitchen/",
-    "expired": null
+    "expired": null,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/dspot-yorkdale/",
@@ -474,8 +486,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-07-14T14:52:29+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -494,14 +506,16 @@
     "certified_items": [],
     "not_certified": "The sausages and brisket at this location are not presently certified. Efforts are underway to secure certified supplies. This does not imply that the current products are not halal. We appreciate your understanding.",
     "phone_text": "905-686-3100",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "D Spot (Yorkdale)",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/dspot-yorkdale/",
-    "expired": null
+    "expired": null,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/fig-olive-bakery/",
@@ -584,7 +598,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/fig-olive-bakery/",
     "expired": false,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/grillados-dixie/",
@@ -615,8 +631,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-07-15T09:47:46+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -635,14 +651,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": "(905) 625-5558",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Grillado's ( Dixie)",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/grillados-dixie/",
-    "expired": null
+    "expired": null,
+    "cuisine": "American",
+    "cuisine_source": "rules",
+    "also_certified_by": []
   },
   {
     "id": "/hma-certified-restaurants/afghan-bbq-pizza/",
@@ -698,7 +716,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/afghan-bbq-pizza/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Afghan",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/b-boyz-the-burger-architects/",
@@ -727,8 +747,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-03-25T14:02:37+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -747,14 +767,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "B Boyz The Burger Architects",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/b-boyz-the-burger-architects/",
-    "expired": null
+    "expired": null,
+    "cuisine": "American",
+    "cuisine_source": "rules",
+    "also_certified_by": []
   },
   {
     "id": "/hma-certified-restaurants/boba-shack-cambridge/",
@@ -810,7 +832,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/boba-shack-cambridge/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Dessert",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/boba-shack-erin-mills/",
@@ -866,7 +890,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/boba-shack-erin-mills/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Dessert",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/boba-shack-guelph/",
@@ -922,7 +948,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/boba-shack-guelph/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Dessert",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/boba-shack-st-catherines/",
@@ -978,7 +1006,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/boba-shack-st-catherines/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Dessert",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/chachees-chai-cafe-scarborough/",
@@ -1034,7 +1064,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/chachees-chai-cafe-scarborough/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/chachees-chai-cafe-thorncliffe/",
@@ -1090,7 +1122,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/chachees-chai-cafe-thorncliffe/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/chainsmoker-urban-barbecue/",
@@ -1119,8 +1153,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-09-19T00:00:41+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -1139,14 +1173,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": "416-755-1222",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Chainsmokers (Scarborough)",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/chainsmoker-urban-barbecue/",
-    "expired": null
+    "expired": null,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/hma-certified-restaurants/chick-fiesta-pickering/",
@@ -1202,7 +1238,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/chick-fiesta-pickering/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/chicken-kitchen-lawrence/",
@@ -1258,7 +1296,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/chicken-kitchen-lawrence/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "American",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/chicken-kitchen-pickering/",
@@ -1314,7 +1354,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/chicken-kitchen-pickering/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "American",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/chicken-kitchen-warden-lawrence/",
@@ -1370,7 +1412,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/chicken-kitchen-warden-lawrence/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "American",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-brantford/",
@@ -1429,7 +1473,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/d-spot-brantford/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Dessert",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-cambridge/",
@@ -1488,7 +1534,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/d-spot-cambridge/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Dessert",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-dessert-cafe-toronto-stockyards/",
@@ -1547,7 +1595,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/d-spot-dessert-cafe-toronto-stockyards/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Dessert",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-dessert-oakville/",
@@ -1606,7 +1656,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/d-spot-dessert-oakville/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Dessert",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-dessert-scarborough-lebovic/",
@@ -1665,7 +1717,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/d-spot-dessert-scarborough-lebovic/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Dessert",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-desserts-ajax/",
@@ -1697,8 +1751,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-05-08T15:30:06+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -1717,14 +1771,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": "905-686-3100",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Dspot Desserts Ajax",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/d-spot-desserts-ajax/",
-    "expired": null
+    "expired": null,
+    "cuisine": "Dessert",
+    "cuisine_source": "rules",
+    "also_certified_by": []
   },
   {
     "id": "/hma-certified-restaurants/d-spot-desserts-ellesmere/",
@@ -1756,8 +1812,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-05-08T15:32:38+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -1776,14 +1832,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": "416-551-0355",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "D Spot Desserts Ellesmere",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/d-spot-desserts-ellesmere/",
-    "expired": null
+    "expired": null,
+    "cuisine": "Dessert",
+    "cuisine_source": "rules",
+    "also_certified_by": []
   },
   {
     "id": "/hma-certified-restaurants/d-spot-heartland/",
@@ -1842,7 +1900,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/d-spot-heartland/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Dessert",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-kanata/",
@@ -1901,7 +1961,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/d-spot-kanata/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Dessert",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/d-spot-kitchener/",
@@ -1960,7 +2022,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/d-spot-kitchener/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Dessert",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/dspot-desserts-barrie/",
@@ -2019,7 +2083,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/dspot-desserts-barrie/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Dessert",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/dspot-desserts-brampton/",
@@ -2078,7 +2144,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/dspot-desserts-brampton/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Dessert",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/dspot-desserts-cafe-windsor/",
@@ -2110,8 +2178,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-08-10T22:29:44+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -2130,14 +2198,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": "519-254-3538",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Dspot Desserts Windsor",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/dspot-desserts-cafe-windsor/",
-    "expired": null
+    "expired": null,
+    "cuisine": "Dessert",
+    "cuisine_source": "rules",
+    "also_certified_by": []
   },
   {
     "id": "/hma-certified-restaurants/dspot-desserts-erin-mills/",
@@ -2196,7 +2266,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/dspot-desserts-erin-mills/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Dessert",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/dspot-desserts-markham/",
@@ -2255,7 +2327,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/dspot-desserts-markham/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Dessert",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/dspot-desserts-mississauga-dixie/",
@@ -2287,8 +2361,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-02-19T13:58:18+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -2307,14 +2381,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": "905-206-0008",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Dspot Desserts Dixie",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/dspot-desserts-mississauga-dixie/",
-    "expired": null
+    "expired": null,
+    "cuisine": "Dessert",
+    "cuisine_source": "rules",
+    "also_certified_by": []
   },
   {
     "id": "/hma-certified-restaurants/dspot-desserts-richmond-hill/",
@@ -2373,7 +2449,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/dspot-desserts-richmond-hill/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Dessert",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/dspot-hamilton/",
@@ -2432,7 +2510,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/dspot-hamilton/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Dessert",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/dspot-oshawa/",
@@ -2491,7 +2571,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/dspot-oshawa/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Dessert",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/fortinos-bolton/",
@@ -2547,7 +2629,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/fortinos-bolton/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/fortinos-brampton-mountainash/",
@@ -2603,7 +2687,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/fortinos-brampton-mountainash/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/fortinos-brampton-quarry-edge/",
@@ -2659,7 +2745,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/fortinos-brampton-quarry-edge/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/fortinos-brampton-worthington/",
@@ -2715,7 +2803,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/fortinos-brampton-worthington/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/fortinos-dundurn/",
@@ -2771,7 +2861,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/fortinos-dundurn/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/fortinos-etobicoke-queens-plate/",
@@ -2827,7 +2919,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/fortinos-etobicoke-queens-plate/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/fortinos-main-st-hamilton/",
@@ -2883,7 +2977,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/fortinos-main-st-hamilton/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/fortinos-oakville-neyagawa/",
@@ -2939,7 +3035,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/fortinos-oakville-neyagawa/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/fortinos-stoney-creek/",
@@ -2995,7 +3093,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/fortinos-stoney-creek/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/fortinos-vaughan/",
@@ -3051,7 +3151,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/fortinos-vaughan/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/galitos-flame-grilled-chicken-cambridge/",
@@ -3110,7 +3212,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/galitos-flame-grilled-chicken-cambridge/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "American",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/jaffys-premium-grill/",
@@ -3166,7 +3270,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/jaffys-premium-grill/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "American",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/kara-mia-oakville/",
@@ -3195,8 +3301,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-05-20T16:01:19+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -3215,14 +3321,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": "(905) 537-0000",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Kara Mia Oakville",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/kara-mia-oakville/",
-    "expired": null
+    "expired": null,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/hma-certified-restaurants/kara-mia-ottawa/",
@@ -3278,7 +3386,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/kara-mia-ottawa/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/kara-mia/",
@@ -3307,8 +3417,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-05-20T16:00:01+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -3327,14 +3437,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": "(905) 201-5672",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Kara Mia",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/kara-mia/",
-    "expired": null
+    "expired": null,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/hma-certified-restaurants/karahi-point-waterloo/",
@@ -3390,7 +3502,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/karahi-point-waterloo/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/lahore-tikka-house/",
@@ -3449,7 +3563,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/lahore-tikka-house/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/lajawab/",
@@ -3506,7 +3622,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/lajawab/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/loblawslakeshore-and-bathurst/",
@@ -3561,7 +3679,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/loblawslakeshore-and-bathurst/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/mamas-meat-shoppe/",
@@ -3617,7 +3737,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/mamas-meat-shoppe/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/mini-moes-burgers-scarborough/",
@@ -3674,7 +3796,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/mini-moes-burgers-scarborough/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "American",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/paramount-fine-foods-burlington/",
@@ -3729,7 +3853,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/paramount-fine-foods-burlington/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/paramount-fine-foods-downtown-toronto/",
@@ -3784,7 +3910,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/paramount-fine-foods-downtown-toronto/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/paramount-fine-foods-hamilton/",
@@ -3839,7 +3967,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/paramount-fine-foods-hamilton/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/paramount-fine-foods-niagara-falls/",
@@ -3894,7 +4024,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/paramount-fine-foods-niagara-falls/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/paramount-fine-foods-t3-airport/",
@@ -3949,7 +4081,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/paramount-fine-foods-t3-airport/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/paramount-fine-foods-union-station/",
@@ -4004,7 +4138,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/paramount-fine-foods-union-station/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/paramount-fine-foods-victoria-park-sheppard/",
@@ -4059,7 +4195,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/paramount-fine-foods-victoria-park-sheppard/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/passage-to-india/",
@@ -4116,7 +4254,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/passage-to-india/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/pizzally-scarborough/",
@@ -4172,7 +4312,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/pizzally-scarborough/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "American",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/royal-jasmine/",
@@ -4228,7 +4370,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/royal-jasmine/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/sahib-mandi-grill/",
@@ -4284,7 +4428,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/sahib-mandi-grill/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/sobeys-london/",
@@ -4352,7 +4498,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/sobeys-london/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/sobeys-mississauga/",
@@ -4470,7 +4618,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/sobeys-mississauga/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/the-kabab-shoppe/",
@@ -4526,7 +4676,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/the-kabab-shoppe/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-restaurants/the-kebob/",
@@ -4582,7 +4734,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/the-kebob/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-restaurants/yumys-chicken-mississauga/",
@@ -4639,7 +4793,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-restaurants/yumys-chicken-mississauga/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "American",
+    "cuisine_source": "rules"
   },
   {
     "id": "/hma-certified-stores/al-kabeer-halal-meat-inc/",
@@ -4668,8 +4824,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-03-10T16:59:31+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -4688,14 +4844,16 @@
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
     "phone_text": "437 992 0155",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Al Kabeer Halal Meat Inc",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/al-kabeer-halal-meat-inc/",
-    "expired": null
+    "expired": null,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/hma-certified-stores/al-khair-halal-meats-grocers/",
@@ -4751,7 +4909,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/al-khair-halal-meats-grocers/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-stores/al-nour-halal-meat-and-grocery/",
@@ -4807,7 +4967,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/al-nour-halal-meat-and-grocery/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-stores/al-rahmah-foods/",
@@ -4863,7 +5025,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/al-rahmah-foods/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-stores/al-tawakul-halal-foods-inc/",
@@ -4918,7 +5082,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/al-tawakul-halal-foods-inc/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-stores/bombay-bazaar/",
@@ -4974,7 +5140,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/bombay-bazaar/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-stores/house-of-halal-meat/",
@@ -5030,7 +5198,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/house-of-halal-meat/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-stores/iqbal-foods-birchmount/",
@@ -5059,8 +5229,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-10-05T20:43:22+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -5079,14 +5249,16 @@
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
     "phone_text": "416-698-1786",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Iqbal Foods Inc Birchmount",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/iqbal-foods-birchmount/",
-    "expired": null
+    "expired": null,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/hma-certified-stores/iqbal-foods-brampton/",
@@ -5142,7 +5314,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/iqbal-foods-brampton/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-stores/iqbal-foods-inc-ajax/",
@@ -5198,7 +5372,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/iqbal-foods-inc-ajax/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-stores/iqbal-foods-mississauga/",
@@ -5254,7 +5430,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/iqbal-foods-mississauga/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-stores/iqbal-foods-north-york/",
@@ -5310,7 +5488,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/iqbal-foods-north-york/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-stores/iqbal-foods-thorncliffe/",
@@ -5366,7 +5546,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/iqbal-foods-thorncliffe/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-stores/new-al-rehman-halal-meat/",
@@ -5395,8 +5577,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-22T08:32:19+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -5415,14 +5597,16 @@
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
     "phone_text": "416-850-3369",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "New Al Rehman Halal Meat",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/new-al-rehman-halal-meat/",
-    "expired": null
+    "expired": null,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/hma-certified-stores/sargent-farms-milton/",
@@ -5478,7 +5662,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/sargent-farms-milton/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-stores/sargent-farms-mississauga/",
@@ -5534,7 +5720,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/sargent-farms-mississauga/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-stores/spiced-right-meats/",
@@ -5590,7 +5778,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/spiced-right-meats/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-stores/spicetown-halal-meat-and-vegetable-market/",
@@ -5646,7 +5836,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/spicetown-halal-meat-and-vegetable-market/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-stores/sunny-foodmart-markham/",
@@ -5702,7 +5894,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/sunny-foodmart-markham/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-stores/sunny-foodmart-north-york/",
@@ -5758,7 +5952,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/sunny-foodmart-north-york/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-certified-stores/the-honest-butcher/",
@@ -5787,8 +5983,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-04-29T11:02:42+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -5807,14 +6003,16 @@
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
     "phone_text": "(416)-759-9533",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "The Honest Butcher",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-certified-stores/the-honest-butcher/",
-    "expired": null
+    "expired": null,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/hma-processed-meat-deli-products/9-star-foods/",
@@ -5913,7 +6111,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-processed-meat-deli-products/9-star-foods/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-processed-meat-deli-products/al-shamas-food-products/",
@@ -6198,7 +6398,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-processed-meat-deli-products/al-shamas-food-products/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-processed-meat-deli-products/delices-al-manar-imane/",
@@ -6294,7 +6496,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-processed-meat-deli-products/delices-al-manar-imane/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-processed-meat-deli-products/fino-fine-foods/",
@@ -6355,7 +6559,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-processed-meat-deli-products/fino-fine-foods/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-processed-meat-deli-products/fresh-and-fresh-al-azeem-foods/",
@@ -6514,8 +6720,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-03-02T19:47:39+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -6568,14 +6774,16 @@
     ],
     "not_certified": null,
     "phone_text": "416-804-5428",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Fresh & Fresh",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-processed-meat-deli-products/fresh-and-fresh-al-azeem-foods/",
-    "expired": null
+    "expired": null,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/hma-processed-meat-deli-products/halal-fine-foods/",
@@ -7035,7 +7243,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-processed-meat-deli-products/halal-fine-foods/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-processed-meat-deli-products/halalmeals-ca/",
@@ -7085,7 +7295,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-processed-meat-deli-products/halalmeals-ca/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-processed-meat-deli-products/halco/",
@@ -7330,7 +7542,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-processed-meat-deli-products/halco/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-processed-meat-deli-products/iqbal-foods/",
@@ -7412,7 +7626,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-processed-meat-deli-products/iqbal-foods/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-processed-meat-deli-products/mina-halal-chicken/",
@@ -7708,7 +7924,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-processed-meat-deli-products/mina-halal-chicken/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-processed-meat-deli-products/solmaz-foods/",
@@ -8333,7 +8551,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-processed-meat-deli-products/solmaz-foods/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-processed-meat-deli-products/spice-it-up-foods/",
@@ -8473,7 +8693,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-processed-meat-deli-products/spice-it-up-foods/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-processed-meat-deli-products/spiked-burger-co/",
@@ -8533,7 +8755,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-processed-meat-deli-products/spiked-burger-co/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-processed-meat-deli-products/sufra/",
@@ -8594,7 +8818,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-processed-meat-deli-products/sufra/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-processed-meat-deli-products/the-third-pole-products-inc/",
@@ -8664,7 +8890,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-processed-meat-deli-products/the-third-pole-products-inc/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/hma-processed-meat-deli-products/trio-bakery-inc/",
@@ -8715,8 +8943,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-04-27T18:37:55+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -8742,14 +8970,16 @@
     ],
     "not_certified": null,
     "phone_text": null,
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Trio Bakery Inc.",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-processed-meat-deli-products/trio-bakery-inc/",
-    "expired": null
+    "expired": null,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/hma-processed-meat-deli-products/wholesome-cravings/",
@@ -8875,7 +9105,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-processed-meat-deli-products/wholesome-cravings/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/home-businesses/firdaws-foods/",
@@ -8950,8 +9182,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-11-17T21:59:58+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -8979,14 +9211,16 @@
     ],
     "not_certified": null,
     "phone_text": "905-609-4554",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Firdaws Foods",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/home-businesses/firdaws-foods/",
-    "expired": null
+    "expired": null,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/home-businesses/hawa-glow/",
@@ -9016,8 +9250,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-04-30T19:09:55+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -9038,14 +9272,16 @@
     ],
     "not_certified": null,
     "phone_text": "604-369-8041",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Hawa Glow",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/home-businesses/hawa-glow/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/hot-n-spicy/",
@@ -9076,8 +9312,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-10-19T23:01:34+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -9096,14 +9332,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": "416-439-5300",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Hot N Spicy",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hot-n-spicy/",
-    "expired": null
+    "expired": null,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/iqbal-foods-oakville/",
@@ -9132,8 +9370,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-11-17T23:52:37+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -9152,14 +9390,16 @@
     "certified_items": [],
     "not_certified": "Frozen products, ox tail, cowfeet, turkey & Quail.",
     "phone_text": "(289) 298-1282",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Iqbal Foods Oakville",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/iqbal-foods-oakville/",
-    "expired": null
+    "expired": null,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/kajun-chicken-seafood/",
@@ -9216,7 +9456,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/kajun-chicken-seafood/",
     "expired": null,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": "American",
+    "cuisine_source": "rules"
   },
   {
     "id": "/non-meat-products/bakkers-supply-house/",
@@ -9275,7 +9517,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/bakkers-supply-house/",
     "expired": false,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/non-meat-products/broadgrain-commodities-inc/",
@@ -9374,7 +9618,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/broadgrain-commodities-inc/",
     "expired": false,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/non-meat-products/cana-packing/",
@@ -9424,8 +9670,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-07-24T21:26:51+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -9451,14 +9697,16 @@
     ],
     "not_certified": null,
     "phone_text": "902-442-7900",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Cana Packing",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/cana-packing/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/canadian-oats-milling/",
@@ -9652,8 +9900,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-06-05T20:05:07+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -9715,14 +9963,16 @@
     ],
     "not_certified": null,
     "phone_text": "780-973-9102",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Canadian Oats Milling",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/canadian-oats-milling/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/canoil-canada-ltd/",
@@ -9772,8 +10022,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-19T18:15:42+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -9799,14 +10049,16 @@
     ],
     "not_certified": null,
     "phone_text": "905-820-2022",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Canoil Canada Ltd.",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/canoil-canada-ltd/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/cestoil-chemical-inc/",
@@ -9840,8 +10092,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-19T18:02:12+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -9863,14 +10115,16 @@
     ],
     "not_certified": null,
     "phone_text": "289-807-5007",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Cestoil Chemical Inc",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/cestoil-chemical-inc/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/chatime/",
@@ -10182,8 +10436,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-19T17:59:12+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -10274,14 +10528,16 @@
     ],
     "not_certified": null,
     "phone_text": "905-948-0007",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Chatime",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/chatime/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/coast-cranberries-ltd/",
@@ -10323,8 +10579,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-25T13:04:52+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -10348,14 +10604,16 @@
     ],
     "not_certified": null,
     "phone_text": "(604) 379-3955",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Coast Cranberries Ltd",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/coast-cranberries-ltd/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/crush-dynamics/",
@@ -10424,7 +10682,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/crush-dynamics/",
     "expired": false,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/non-meat-products/ddrops/",
@@ -10486,8 +10746,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-07-24T20:47:38+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -10516,14 +10776,16 @@
     ],
     "not_certified": null,
     "phone_text": "1-844-433-7677",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Ddrops",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/ddrops/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/eastcoast-wild-blueberry/",
@@ -10561,8 +10823,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-06-05T20:08:40+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -10585,14 +10847,16 @@
     ],
     "not_certified": null,
     "phone_text": "1-902-505-6000",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "EastCoast Wild Blueberry",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/eastcoast-wild-blueberry/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/elite-dairy-ltd/",
@@ -10662,8 +10926,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-05-13T15:40:00+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -10690,14 +10954,16 @@
     ],
     "not_certified": null,
     "phone_text": null,
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Elite Dairy Ltd.",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/elite-dairy-ltd/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/feta-cheese/",
@@ -11116,7 +11382,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/feta-cheese/",
     "expired": false,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/non-meat-products/flavorsum-canada/",
@@ -11242,8 +11510,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-05-13T16:20:43+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -11288,14 +11556,16 @@
     ],
     "not_certified": null,
     "phone_text": "365-795-0384; 905-625-1813",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "FlavorSum Canada, ULC",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/flavorsum-canada/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/fountain-food-and-beverages-ltd/",
@@ -11454,7 +11724,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/fountain-food-and-beverages-ltd/",
     "expired": false,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/non-meat-products/galaxy-sprinkles/",
@@ -11518,7 +11790,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/galaxy-sprinkles/",
     "expired": false,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/non-meat-products/greenjeeva/",
@@ -11543,8 +11817,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-07-24T21:24:32+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -11563,14 +11837,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": "+1 (702) 445-9615",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Greenjeeva",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/greenjeeva/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/hewitts-dairy/",
@@ -11804,8 +12080,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-07-15T10:46:21+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -11877,14 +12153,16 @@
     ],
     "not_certified": null,
     "phone_text": "905-768 3524; 1 800 361 6455",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Hewitt's Dairy",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/hewitts-dairy/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/hunter-amenities/",
@@ -12126,8 +12404,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-02-14T09:03:10+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -12201,14 +12479,16 @@
     ],
     "not_certified": null,
     "phone_text": "1-800-668-1483",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Hunter Amenities",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/hunter-amenities/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/industrial-filter-manufacturing-limited/",
@@ -12246,8 +12526,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-19T18:00:45+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -12270,14 +12550,16 @@
     ],
     "not_certified": null,
     "phone_text": "1-800-225-9330",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Industrial Filter Manufacturing Limited",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/industrial-filter-manufacturing-limited/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/italpasta/",
@@ -12977,7 +13259,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/italpasta/",
     "expired": false,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/non-meat-products/itn-food-corporation/",
@@ -13003,8 +13287,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-19T18:03:52+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -13019,14 +13303,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": null,
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "ITN Food Corporation",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/itn-food-corporation/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/jiangzhinxing/",
@@ -13105,7 +13391,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/jiangzhinxing/",
     "expired": true,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/non-meat-products/kerrs-candy/",
@@ -13158,7 +13446,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/kerrs-candy/",
     "expired": false,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/non-meat-products/liv-metta/",
@@ -13277,8 +13567,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-19T18:04:47+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -13321,14 +13611,16 @@
     ],
     "not_certified": null,
     "phone_text": "647-382-7705",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Liv Metta",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/liv-metta/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/metro-tea/",
@@ -17694,8 +17986,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-07-15T11:29:45+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -18800,14 +19092,16 @@
     ],
     "not_certified": null,
     "phone_text": "416 588 0089",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "The Metropolitan Tea Company",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/metro-tea/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/mimi-foods/",
@@ -19126,7 +19420,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/mimi-foods/",
     "expired": false,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/non-meat-products/myzel-organics/",
@@ -19264,8 +19560,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-04-29T17:20:12+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -19313,14 +19609,16 @@
     ],
     "not_certified": null,
     "phone_text": "1 (877) 386-0632",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Myzel Organics",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/myzel-organics/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/ontario-impex-of-canada/",
@@ -20104,7 +20402,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/ontario-impex-of-canada/",
     "expired": false,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/non-meat-products/ovino/",
@@ -20150,8 +20450,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-19T17:53:26+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -20176,14 +20476,16 @@
     ],
     "not_certified": null,
     "phone_text": "905-399-5797",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Ovino",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/ovino/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/p3-products-ltd/",
@@ -20237,8 +20539,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-19T18:06:19+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -20265,14 +20567,16 @@
     ],
     "not_certified": null,
     "phone_text": "604-855-0399",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "P3 Products Ltd",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/p3-products-ltd/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/puratos-canada-inc/",
@@ -20302,8 +20606,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-19T17:44:49+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -20324,14 +20628,16 @@
     ],
     "not_certified": null,
     "phone_text": "604-274-2131",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Puratos Canada Inc",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/puratos-canada-inc/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/qingdao/",
@@ -20413,8 +20719,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-02-10T19:10:51+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -20448,14 +20754,16 @@
     ],
     "not_certified": null,
     "phone_text": "0532-85727612",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "QingDao Zhongxinyuan Food Technology Co,Ltd.",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/qingdao/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/robertet-canada-inc/",
@@ -20739,7 +21047,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/robertet-canada-inc/",
     "expired": false,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/non-meat-products/solina-canada-inc/",
@@ -20785,8 +21095,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-02-09T22:19:05+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -20811,14 +21121,16 @@
     ],
     "not_certified": null,
     "phone_text": null,
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Solina Canada Inc.",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/solina-canada-inc/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/temuss-products-canada-limited/",
@@ -20878,7 +21190,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/temuss-products-canada-limited/",
     "expired": false,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/non-meat-products/think-new-foods/",
@@ -20928,8 +21242,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-07-24T21:28:54+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -20955,14 +21269,16 @@
     ],
     "not_certified": null,
     "phone_text": "416-616-1940",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Think New Foods",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/think-new-foods/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/non-meat-products/tsm-foods/",
@@ -21136,7 +21452,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/tsm-foods/",
     "expired": false,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/non-meat-products/vadilal-industries-inc/",
@@ -21465,7 +21783,9 @@
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/vadilal-industries-inc/",
     "expired": false,
-    "also_certified_by": []
+    "also_certified_by": [],
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "/non-meat-products/vanderpols-eggs-ltd/",
@@ -21523,8 +21843,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-01-19T17:50:39+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -21552,14 +21872,16 @@
     ],
     "not_certified": null,
     "phone_text": null,
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Eggssolutions - Vanderpols",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/non-meat-products/vanderpols-eggs-ltd/",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
   },
   {
     "id": "/north-kabab/",
@@ -21591,8 +21913,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-08-25T01:46:14+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -21611,14 +21933,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": "416-264-4711",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "North Kabab",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/north-kabab/",
-    "expired": null
+    "expired": null,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "rules",
+    "also_certified_by": []
   },
   {
     "id": "/sun-chinese-cuisine/",
@@ -21647,8 +21971,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-07-13T15:18:54+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -21667,14 +21991,16 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": "905-828-9090",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "Sun Chinese Cuisine (Ridgeway Plaza)",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/sun-chinese-cuisine/",
-    "expired": null
+    "expired": null,
+    "cuisine": "Chinese",
+    "cuisine_source": "rules",
+    "also_certified_by": []
   },
   {
     "id": "/the-honest-burgers-and-fried-chicken/",
@@ -21705,8 +22031,8 @@
     "status": "CERTIFIED",
     "sitemap_lastmod": "2026-10-19T19:02:43+00:00",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-16",
-    "checked_on": "2026-12-16",
+    "last_seen": "2026-12-18",
+    "checked_on": "2026-12-18",
     "certification_expired": false,
     "stale": false,
     "certifier": "HMA",
@@ -21725,13 +22051,15 @@
     "certified_items": [],
     "not_certified": null,
     "phone_text": "416-529-0297",
-    "certified": true,
-    "also_certified_by": [],
     "hours": null,
+    "certified": true,
     "display_name": "The Honest Burgers and Fried Chicken",
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/the-honest-burgers-and-fried-chicken/",
-    "expired": null
+    "expired": null,
+    "cuisine": "American",
+    "cuisine_source": "rules",
+    "also_certified_by": []
   }
 ]

@@ -98,6 +98,8 @@
     "name_note": null,
     "certificate_number": null,
     "source_url": "https://hmacanada.org/hma-processed-meat-deli-products/bite-yo/",
-    "expired": null
+    "expired": null,
+    "cuisine": null,
+    "cuisine_source": null
   }
 ]
