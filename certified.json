@@ -50,8 +50,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-8B198F0711",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -105,8 +107,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-A2E7F5406F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Portuguese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -160,8 +164,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-12D6F8C227",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -215,8 +221,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-CEA7AE1E96",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Dessert",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -270,8 +278,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-B5F9A156CD",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -325,8 +335,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-F9D3D18EA1",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Mexican",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -380,8 +392,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-61B6EE85F4",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -435,8 +449,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-4FEDFE717B",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -490,8 +506,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-5E1F678441",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -545,8 +563,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-9D557BF8AE",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -600,8 +620,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-F1492A1314",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -655,8 +677,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-E68CB565B6",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -710,8 +734,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-4A24F2EC35",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -765,8 +791,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-AFE2CB4E2F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -820,8 +848,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-9C27D68289",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -875,8 +905,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-7B33EC658A",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Mexican",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -930,8 +962,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-710EDA10BC",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -985,8 +1019,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-077531CF73",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -1040,8 +1076,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-C189E9627C",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -1095,8 +1133,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-09D70EFE72",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -1150,8 +1190,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-FBF665CE62",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -1205,8 +1247,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-FFF263E865",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -1260,8 +1304,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-C4B22EC5F5",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Dessert",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -1315,8 +1361,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-DFA7E4374F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Portuguese",
+    "cuisine_source": "rules",
     "also_certified_by": []
   },
   {
@@ -1370,8 +1418,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-7614C925A5",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -1425,8 +1475,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-C0F3B79154",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -1480,8 +1532,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-C75E68551A",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -1535,8 +1589,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-4828DD7E42",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": [
       {
         "certifier": "HMS",
@@ -1596,8 +1652,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-15A4C8F579",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -1651,8 +1709,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-37D204D689",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -1706,8 +1766,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-4CFA540F9E",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -1761,8 +1823,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-1924BBCC74",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -1816,8 +1880,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-4ECA9C7AD8",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -1871,8 +1937,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-6B6BFB00AE",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Chinese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -1926,8 +1994,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-F1563A7D68",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -1981,8 +2051,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-526B57D4CF",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -2036,8 +2108,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-F24218F887",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -2091,8 +2165,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-CEE5734CFF",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -2146,8 +2222,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-234681A077",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Fusion",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -2201,8 +2279,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-42082B6769",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -2256,8 +2336,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-E6F7525AE3",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": [
       {
         "certifier": "HMS",
@@ -2317,8 +2399,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-5B284598D4",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -2372,8 +2456,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-B5AE90EFF8",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -2427,8 +2513,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-0A5FABF51C",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Portuguese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -2482,8 +2570,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-2DBE444CC8",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -2537,8 +2627,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-1C8598B9C8",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -2592,8 +2684,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-66950999F9",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -2647,8 +2741,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-ED03E7D7CA",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -2702,8 +2798,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-259D152AEC",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -2757,8 +2855,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-CF4AB00B0F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -2812,8 +2912,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-E1F2A4E507",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": [
       {
         "certifier": "HMS",
@@ -2873,8 +2975,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-46F805BFC7",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -2928,8 +3032,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-611BE31E94",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -2983,8 +3089,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-3F8EA3FF6E",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": [
       {
         "certifier": "HMS",
@@ -3044,8 +3152,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-A2DBE8C560",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -3099,8 +3209,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-649D11E754",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -3154,8 +3266,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-14B38D16DC",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -3209,8 +3323,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-DD5849A8DA",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -3264,8 +3380,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-4E05D1830B",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -3319,8 +3437,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-AFDE7377F4",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Portuguese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -3374,8 +3494,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-0611AC5CCB",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -3429,8 +3551,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-5CAD16D7B3",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -3484,8 +3608,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-768CC8468A",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Thai",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -3539,8 +3665,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-A52EB7011A",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -3594,8 +3722,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-BBBB3F66B6",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Afghan",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -3649,8 +3779,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-AFE4EEAE7E",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -3704,8 +3836,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-7E95510377",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Portuguese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -3759,8 +3893,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-54EB80906F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -3814,8 +3950,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-CFE498A7A6",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -3869,8 +4007,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-7C9D7203A1",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Portuguese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -3924,8 +4064,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-FD29E0D950",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -3979,8 +4121,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-85DA9928B0",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Dessert",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -4034,8 +4178,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-2062C1731E",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Thai",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -4089,8 +4235,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-F127164A2E",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -4144,8 +4292,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-C3333D0FF0",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -4199,8 +4349,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-5E532A0BBD",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -4254,8 +4406,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-9E3C113753",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -4309,8 +4463,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-F685717F66",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -4364,8 +4520,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-4A1818FDBC",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -4419,8 +4577,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-AB871EB24F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -4474,8 +4634,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-F14A9BFF42",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Portuguese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -4529,8 +4691,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-979127DBFE",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Mexican",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -4584,8 +4748,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-897015F331",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Thai",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -4639,8 +4805,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-87757633EA",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -4694,8 +4862,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-0F8803F81F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Portuguese",
+    "cuisine_source": "rules",
     "also_certified_by": []
   },
   {
@@ -4749,8 +4919,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-2CF277F5B2",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -4804,8 +4976,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-8D7A98D57F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -4859,8 +5033,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-F4DC54B1EC",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Afghan",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -4914,8 +5090,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-220D845C98",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -4969,8 +5147,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-394474937A",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -5024,8 +5204,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-C6AB0E250F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -5079,8 +5261,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-1382E24369",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -5134,8 +5318,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-D943EE3A79",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -5189,8 +5375,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-0DD0E70B02",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Italian",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -5244,8 +5432,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-92EDBA9EF6",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -5299,8 +5489,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-34F19195A4",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -5354,8 +5546,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-738F5F0C59",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": [
       {
         "certifier": "HMS",
@@ -5415,8 +5609,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-F0CE1D6A81",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -5470,8 +5666,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-1250D71DB8",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -5525,8 +5723,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-ED6CE7417C",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -5580,8 +5780,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-889C7DE457",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -5635,8 +5837,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-AC30EC96AE",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -5690,8 +5894,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-BCF1748CDE",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -5745,8 +5951,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-1E34E3E5C9",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -5800,8 +6008,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-39C00AA5F2",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -5855,8 +6065,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-83C3FD7B97",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Thai",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -5910,8 +6122,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-B118A8DAB3",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -5965,8 +6179,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-2A03C67B78",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -6020,8 +6236,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-04442E2504",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -6075,8 +6293,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-9C3E205780",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -6130,8 +6350,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-EB01DC1E95",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -6185,8 +6407,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-D6EA9D2C41",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -6240,8 +6464,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-09BD59F54B",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -6295,8 +6521,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-44C0D48378",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Fusion",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -6350,8 +6578,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-3259B680E4",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -6405,8 +6635,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-B173FA58CF",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Portuguese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -6460,8 +6692,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-0EE627BD18",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -6515,8 +6749,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-026D7D1921",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -6570,8 +6806,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-08F3322D60",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -6625,8 +6863,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-42BB7392FB",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -6680,8 +6920,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-9850D7E1D6",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Fusion",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -6735,8 +6977,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-6DAFF99B39",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -6790,8 +7034,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-9872E4B26D",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -6845,8 +7091,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-B50C5A115E",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Fusion",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -6900,8 +7148,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-0551446230",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Thai",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -6955,8 +7205,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-69F634106D",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -7010,8 +7262,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-AD2D88EA6D",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -7065,8 +7319,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-1C6E72EF1D",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -7120,8 +7376,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-933E9D0123",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": [
       {
         "certifier": "HMS",
@@ -7181,8 +7439,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-3256869C79",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -7236,8 +7496,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-E804CE471F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -7291,8 +7553,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-C491C39085",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -7346,8 +7610,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-FFAC049039",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -7401,8 +7667,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-2EFC2479DE",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -7456,8 +7724,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-8E9907DF04",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -7511,8 +7781,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-5F3E715D1B",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -7566,8 +7838,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-15C30697AA",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -7621,8 +7895,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-F72CDD0194",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -7676,8 +7952,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-F1FE5C87CA",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -7731,8 +8009,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-C00472D45D",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -7786,8 +8066,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-C323A14FFF",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Portuguese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -7841,8 +8123,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-051B3E4FD3",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -7896,8 +8180,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-987F626C34",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -7951,8 +8237,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-3A41790B55",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -8006,8 +8294,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-62D33B6F76",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -8061,8 +8351,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-0B02E5821C",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -8116,8 +8408,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-3A3EC14F50",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Fusion",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -8171,8 +8465,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-437B370253",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -8226,8 +8522,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-D31B13C623",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -8281,8 +8579,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-EAD41B252C",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -8336,8 +8636,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-EA192D46E1",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -8391,8 +8693,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-C890F32A2F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -8446,8 +8750,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-666674E0FA",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -8501,8 +8807,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-62AF4C385A",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -8556,8 +8864,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-6BADD06918",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -8611,8 +8921,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-8CDE015DA0",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Mexican",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -8666,8 +8978,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-BB600A4B9B",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -8721,8 +9035,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-D380E35F1D",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -8776,8 +9092,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-4B9AB243F2",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -8831,8 +9149,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-F9AAF5D380",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -8886,8 +9206,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-16D2F7C353",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -8941,8 +9263,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-6CE5B8D159",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Chinese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -8996,8 +9320,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-B1A8384A79",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -9051,8 +9377,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-546E7992C1",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -9106,8 +9434,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-91458A63DE",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Japanese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -9161,8 +9491,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-9C717A9265",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -9216,8 +9548,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-588AA9D202",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -9271,8 +9605,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-37796855F6",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -9326,8 +9662,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-7FE5F44062",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -9381,8 +9719,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-C206D8AAD3",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -9436,8 +9776,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-C6AE23F7B2",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -9491,8 +9833,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-EB5C721DA9",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -9546,8 +9890,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-12DC0D808F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Laotian",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -9601,8 +9947,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-3EB9A4237A",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Portuguese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -9656,8 +10004,67 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-4D283CBC71",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
+    "also_certified_by": []
+  },
+  {
+    "id": "844df66c-cc00-4fe7-9ac4-349cfbfd91dc",
+    "type": "restaurant",
+    "name": "Gyro King",
+    "certificate_id": "R-7357D561DF",
+    "certification_status": "certified",
+    "chapter_name": "Pennsylvania",
+    "cuisine_type": null,
+    "address": "1154 MacArthur Road",
+    "city": "Whitehall",
+    "state": "PA",
+    "zip_code": "18052",
+    "latitude": 40.6208743,
+    "longitude": -75.4813759,
+    "storefront_number": "(484) 839-1072",
+    "website_url": "https://gyroking.biz/whitehall?utm_source=google",
+    "delivery_url": null,
+    "business_hours": "Monday: 11:00 AM – 10:30 PM\nTuesday: 11:00 AM – 10:30 PM\nWednesday: 11:00 AM – 10:30 PM\nThursday: 11:00 AM – 11:00 PM\nFriday: 11:00 AM – 11:00 PM\nSaturday: 11:00 AM – 11:00 PM\nSunday: 11:00 AM – 11:00 PM",
+    "photo_url": null,
+    "google_place_id": "ChIJicjBSBk5xIkRUJU54JUBpTc",
+    "created_at": "2026-12-17T19:34:47.463324+00:00",
+    "updated_at": null,
+    "certifier": "HFSAA",
+    "place_type": "restaurant",
+    "street": "1154 MacArthur Road",
+    "region": "PA",
+    "postal_code": "18052",
+    "country_code": "US",
+    "website": "https://gyroking.biz/whitehall?utm_source=google",
+    "phone": "+14848391072",
+    "scope": null,
+    "scope_note": null,
+    "certified_items": [],
+    "not_certified": null,
+    "phone_text": "(484) 839-1072",
+    "hours": {
+      "Monday": "11:00 AM – 10:30 PM",
+      "Tuesday": "11:00 AM – 10:30 PM",
+      "Wednesday": "11:00 AM – 10:30 PM",
+      "Thursday": "11:00 AM – 11:00 PM",
+      "Friday": "11:00 AM – 11:00 PM",
+      "Saturday": "11:00 AM – 11:00 PM",
+      "Sunday": "11:00 AM – 11:00 PM"
+    },
+    "certified": true,
+    "display_name": "Gyro King",
+    "name_note": null,
+    "certificate_number": "R-7357D561DF",
+    "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-7357D561DF",
+    "valid_through": null,
+    "expired": null,
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "rules",
     "also_certified_by": []
   },
   {
@@ -9711,8 +10118,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-048391DBAD",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -9766,8 +10175,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-B5D3A8526E",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Fusion",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -9821,8 +10232,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-3263658707",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Portuguese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -9876,8 +10289,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-37E084C4D6",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -9931,8 +10346,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-73903005E8",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Chinese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -9986,8 +10403,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-463C67F575",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -10041,8 +10460,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-E9D902DEB0",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -10096,8 +10517,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-82F4FB442F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -10145,8 +10568,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-E9A157D511",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Portuguese",
+    "cuisine_source": "rules",
     "also_certified_by": []
   },
   {
@@ -10200,8 +10625,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-FF4465C46E",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Thai",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -10255,8 +10682,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-587DDBDDE4",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -10310,8 +10739,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-FD2B8100CD",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -10365,8 +10796,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-FB53D5EF64",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -10420,8 +10853,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-671EA98F3A",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -10475,8 +10910,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-01EFA989BF",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Fusion",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -10530,8 +10967,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-CE9A633994",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Uzbek",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -10585,8 +11024,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-1B2086C82C",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Portuguese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -10640,8 +11081,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-787D5B2ACA",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -10687,8 +11130,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-70915C2044",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -10742,8 +11187,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-E8C8E644EE",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -10797,8 +11244,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-16FF3F4184",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -10852,8 +11301,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-B9DD61E625",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -10907,8 +11358,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-8359373FBA",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -10962,8 +11415,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-C1096A921B",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -11017,8 +11472,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-A94A168F74",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Portuguese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -11072,8 +11529,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-31D0D5391B",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -11127,8 +11586,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-CBE205BEBB",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": [
       {
         "certifier": "HMS",
@@ -11188,8 +11649,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-B05DFC9C07",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -11243,8 +11706,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-76E76EB75F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": [
       {
         "certifier": "HMS",
@@ -11304,8 +11769,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-25933796CE",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -11359,8 +11826,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-3202C8EC5B",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -11414,8 +11883,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-D93163AABF",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Dessert",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -11469,8 +11940,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-3167E06147",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Other",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -11524,8 +11997,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-85CD8F24FB",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -11579,8 +12054,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-6AED0CEDBB",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -11634,8 +12111,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-86DF8BC1B3",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -11689,8 +12168,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-D7AFAC92FE",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -11744,8 +12225,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-EADF38293C",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -11799,8 +12282,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-32267FBDA6",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -11854,8 +12339,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-1CCB8F9480",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -11909,8 +12396,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-CC540E4932",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -11964,8 +12453,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-C934E4051A",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -12019,8 +12510,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-6EE664650E",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -12074,8 +12567,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-4FE3D1042B",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -12129,8 +12624,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-57827F4F54",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -12184,8 +12681,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-3FF0BA3457",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -12239,8 +12738,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-65A86739CC",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -12294,8 +12795,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-64BC3A59E6",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -12349,8 +12852,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-414128FA15",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -12396,8 +12901,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-4BD1FA69DB",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -12451,8 +12958,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-5D2AEAFECE",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -12506,8 +13015,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-78D2C085B9",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Thai",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -12561,8 +13072,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-B9B905C786",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -12616,8 +13129,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-99FDACBDB4",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -12671,8 +13186,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-94FD376265",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -12726,8 +13243,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-DDA6CBD870",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -12781,8 +13300,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-AE43A97E52",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": [
       {
         "certifier": "HMS",
@@ -12842,8 +13363,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-88B2569A38",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -12897,8 +13420,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-2E654F2FE1",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Portuguese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -12952,8 +13477,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-B3C9A51C37",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -13007,8 +13534,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-7E5A289331",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Dessert",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -13062,8 +13591,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-B6E0C3F925",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -13117,8 +13648,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-16AAF53059",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -13172,8 +13705,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-76151FA0A1",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -13227,8 +13762,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-E18E26D1BE",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -13282,8 +13819,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-7B0AD3441F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -13337,8 +13876,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-8608C0DD43",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -13392,8 +13933,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-0B9763889B",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -13447,8 +13990,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-37E132FE39",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Portuguese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -13502,8 +14047,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-8174A3C210",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -13557,8 +14104,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-FB45197599",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Mexican",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -13612,8 +14161,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-62FAEA26C0",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -13667,8 +14218,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-0E87D2C3AF",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Portuguese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -13722,8 +14275,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-CBA3CD037D",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -13777,8 +14332,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-D0D3FCB4E1",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -13832,8 +14389,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-2DD8971438",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -13887,8 +14446,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-4921298A1E",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -13942,8 +14503,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-5248200573",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Afghan",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -13997,8 +14560,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-6200BED7CC",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -14052,8 +14617,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-76D3D6945F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -14107,8 +14674,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-6FCF6483A9",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Fusion",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -14162,8 +14731,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-7670775CE2",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -14217,8 +14788,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-A24D42ED1A",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Chinese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -14272,8 +14845,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-983554C8F4",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Chinese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -14327,8 +14902,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-951AFBEDAF",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -14382,8 +14959,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-7C152D0BF6",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -14437,8 +15016,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-37171A5A9A",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -14492,8 +15073,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-A4CEC75320",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -14547,8 +15130,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-81D08EB593",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -14602,8 +15187,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-693DCD1365",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -14657,8 +15244,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-F2ABFA7FE1",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -14712,8 +15301,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-23E6F5CB1A",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -14767,8 +15358,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-A6C11BA42E",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -14822,8 +15415,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-0849B321B1",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Chinese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -14877,8 +15472,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-ADDEB6EAE7",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -14932,8 +15529,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-F8053A0D22",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -14987,8 +15586,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-FB80BFDF27",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -15042,8 +15643,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-29D3BDCB66",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -15097,8 +15700,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-B3AC2FC3B7",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -15152,8 +15757,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-32B6677A38",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -15207,8 +15814,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-64CD01513F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -15262,8 +15871,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-A01B06266D",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -15317,8 +15928,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-3823A3DDFB",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -15372,8 +15985,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-8F7564624E",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -15427,8 +16042,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-ECFF469B6D",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Thai",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -15482,8 +16099,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-4F246698A3",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -15537,8 +16156,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-CF4188E771",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -15592,8 +16213,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-0284FFE66D",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -15647,8 +16270,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-1995059451",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -15702,8 +16327,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-49BBAB83B3",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Dessert",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -15757,8 +16384,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-51965975C3",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Fusion",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -15812,8 +16441,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-D1EC003F24",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -15867,8 +16498,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-6BC815CC3D",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -15922,8 +16555,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-8BF1625029",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -15977,8 +16612,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-C75BED26B9",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Fusion",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -16032,8 +16669,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-F516D334B2",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -16087,8 +16726,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-5EBFC45110",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -16142,8 +16783,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-78B9F931B2",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -16197,8 +16840,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-6A7DE59A79",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -16252,8 +16897,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-309C3C8F0B",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Korean",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -16307,8 +16954,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-7AC7B33EA7",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Thai",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -16362,8 +17011,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-C0C6A5A897",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": []
   },
   {
@@ -16417,8 +17068,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-E6DFE9E26C",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Mexican",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -16472,8 +17125,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-DF7D349229",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -16527,8 +17182,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-7CE758ED35",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -16582,8 +17239,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-D272D4DBAC",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -16637,8 +17296,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-3956F1A3E5",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -16692,8 +17353,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-8A4301ED48",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": null,
+    "cuisine_source": null,
     "also_certified_by": [
       {
         "certifier": "HMS",
@@ -16753,8 +17416,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-1C8ABD5F4A",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -16808,8 +17473,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-B05CB79074",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -16863,8 +17530,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-AB62E897A4",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Chinese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -16918,8 +17587,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-50D8E423B1",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -16973,8 +17644,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-FAA33F6700",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -17028,8 +17701,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-62A62F1CAF",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -17083,8 +17758,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-CB9F97AFEA",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Chinese",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -17138,8 +17815,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-B083252DB7",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -17193,8 +17872,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-378225477B",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -17248,8 +17929,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-6A0AAEA16F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -17303,8 +17986,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-C9A35757E8",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -17358,8 +18043,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-5D886F9E55",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   },
   {
@@ -17413,8 +18100,10 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-AF588D73AD",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "certifier",
     "also_certified_by": []
   }
 ]

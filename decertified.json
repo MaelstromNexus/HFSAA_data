@@ -40,8 +40,10 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "2b285ca7-09dd-4e61-a479-b98e428f4874",
@@ -84,8 +86,10 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "6613529b-7884-4791-b51b-3240e45bbbdf",
@@ -128,8 +132,10 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "5459ac53-2c26-4974-add3-60994b8cb16c",
@@ -172,8 +178,10 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "d964243a-890c-4344-b8fd-36d116c391b7",
@@ -216,8 +224,10 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "rules"
   },
   {
     "id": "8ac14cef-ed49-41a7-8748-3b85c6893cb3",
@@ -260,8 +270,10 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "rules"
   },
   {
     "id": "bbb9d325-b93f-493a-8a61-9e45fcc9c158",
@@ -304,8 +316,10 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "8ea7abd2-a31c-49e4-bb87-0b30b4ec35a4",
@@ -348,8 +362,10 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "66a1a0db-415b-41be-a637-d67d0bd7aab9",
@@ -392,8 +408,10 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": "Mexican",
+    "cuisine_source": "rules"
   },
   {
     "id": "26bc1717-3c9a-4231-a694-5f0f4ecdbb0c",
@@ -436,8 +454,10 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "rules"
   },
   {
     "id": "3f3248d3-71c8-4202-8135-537f404d084e",
@@ -480,8 +500,10 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": "Thai",
+    "cuisine_source": "rules"
   },
   {
     "id": "f73f6067-874c-4bba-ad00-dbc0893ab0b6",
@@ -524,8 +546,10 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "354cf6ac-1067-4f1c-89da-a17a45c39387",
@@ -568,8 +592,10 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": "Indo-Pak",
+    "cuisine_source": "rules"
   },
   {
     "id": "75953e4b-60ac-437b-ad1b-450458fe093f",
@@ -612,8 +638,10 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": "Dessert",
+    "cuisine_source": "rules"
   },
   {
     "id": "dd808cac-00aa-474f-96e7-41bde08489d0",
@@ -656,8 +684,10 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "56289ddb-cace-40ed-9e85-087549be5b86",
@@ -700,8 +730,10 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "rules"
   },
   {
     "id": "e9b6feb6-66c5-4ae9-aae6-113b4ec4845c",
@@ -744,8 +776,10 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "3330b478-0909-4842-9d56-639cadcc452e",
@@ -788,8 +822,10 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "rules"
   },
   {
     "id": "78567246-e43e-4581-9a5d-fe97e6e024d9",
@@ -832,8 +868,10 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "rules"
   },
   {
     "id": "eb0c8a41-88f3-4b17-8fed-02164b45f0b5",
@@ -876,8 +914,10 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "rules"
   },
   {
     "id": "0032b302-f6c7-44ef-bd9e-0dfa98c7fae9",
@@ -920,7 +960,9 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-17",
-    "stale": false
+    "checked_on": "2026-12-18",
+    "stale": false,
+    "cuisine": null,
+    "cuisine_source": null
   }
 ]
