@@ -60,7 +60,9 @@
     "source_url": "https://hmsusa.org/certified-detail/halal-mart-",
     "expired": false,
     "checked_on": "2026-12-17",
-    "stale": false
+    "stale": false,
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "gyro-king-halal",
@@ -119,7 +121,9 @@
     "source_url": "https://hmsusa.org/certified-detail/gyro-king-halal",
     "expired": false,
     "checked_on": "2026-12-15",
-    "stale": false
+    "stale": false,
+    "cuisine": "Middle Eastern",
+    "cuisine_source": "rules"
   },
   {
     "id": "bison-burger",
@@ -176,7 +180,9 @@
     "source_url": "https://hmsusa.org/certified-detail/bison-burger",
     "expired": false,
     "checked_on": "2026-12-11",
-    "stale": false
+    "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "rules"
   },
   {
     "id": "al-syed-halal-meat-grocery",
@@ -237,6 +243,8 @@
     "source_url": "https://hmsusa.org/certified-detail/al-syed-halal-meat-grocery",
     "expired": false,
     "checked_on": "2026-12-16",
-    "stale": false
+    "stale": false,
+    "cuisine": null,
+    "cuisine_source": null
   }
 ]

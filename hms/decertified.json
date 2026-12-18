@@ -53,7 +53,9 @@
     "name_note": null,
     "certificate_number": 3154,
     "source_url": "https://hmsusa.org/certified-detail/royal-pizza",
-    "expired": false
+    "expired": false,
+    "cuisine": "American",
+    "cuisine_source": "rules"
   },
   {
     "id": "salaam-market",
@@ -119,7 +121,9 @@
     "name_note": null,
     "certificate_number": 3284,
     "source_url": "https://hmsusa.org/certified-detail/salaam-market",
-    "expired": false
+    "expired": false,
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "al-musawwir-zabiha-halal-kitchen",
@@ -165,7 +169,9 @@
     "certificate_number": 3377,
     "source_url": "https://hmsusa.org/certified-detail/al-musawwir-zabiha-halal-kitchen",
     "expired": null,
-    "stale": false
+    "stale": false,
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "al-musawwir-zabiha-halal-market",
@@ -211,7 +217,9 @@
     "certificate_number": 3378,
     "source_url": "https://hmsusa.org/certified-detail/al-musawwir-zabiha-halal-market",
     "expired": null,
-    "stale": false
+    "stale": false,
+    "cuisine": null,
+    "cuisine_source": null
   },
   {
     "id": "bbq-king-express-plano",
@@ -257,6 +265,8 @@
     "certificate_number": 142,
     "source_url": "https://hmsusa.org/certified-detail/bbq-king-express-plano",
     "expired": null,
-    "stale": false
+    "stale": false,
+    "cuisine": "American",
+    "cuisine_source": "rules"
   }
 ]
