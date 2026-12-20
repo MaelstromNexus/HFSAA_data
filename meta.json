@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-19T09:25:42Z",
+  "last_checked": "2026-12-20T09:23:43Z",
   "source": "function",
   "counts": {
     "certified": 318,
@@ -8,15 +8,11 @@
   },
   "changes": {
     "certified": {
-      "added": [
-        "4cd80b60-d346-4721-bb19-ce7b20deffcc"
-      ],
+      "added": [],
       "removed": []
     },
     "recently_certified": {
-      "added": [
-        "8acc30b5-1128-4aa7-aa1d-511fdec7c4c3"
-      ],
+      "added": [],
       "removed": []
     },
     "decertified": {
