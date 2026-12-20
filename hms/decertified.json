@@ -149,7 +149,7 @@
     "sitemap_lastmod": "2026-11-20",
     "decertified_on": "2026-12-10",
     "decertified_reason": "status: NO LONGER CERTIFIED",
-    "checked_on": "2026-12-16",
+    "checked_on": "2026-12-20",
     "certifier": "HMS",
     "place_type": "restaurant",
     "coordinates_source": "geocoded",
@@ -169,9 +169,9 @@
     "certificate_number": 3377,
     "source_url": "https://hmsusa.org/certified-detail/al-musawwir-zabiha-halal-kitchen",
     "expired": null,
-    "stale": false,
     "cuisine": null,
-    "cuisine_source": null
+    "cuisine_source": null,
+    "stale": false
   },
   {
     "id": "al-musawwir-zabiha-halal-market",
@@ -197,7 +197,7 @@
     "sitemap_lastmod": "2026-11-20",
     "decertified_on": "2026-12-10",
     "decertified_reason": "status: NO LONGER CERTIFIED",
-    "checked_on": "2026-12-16",
+    "checked_on": "2026-12-20",
     "certifier": "HMS",
     "place_type": "store",
     "coordinates_source": "geocoded",
@@ -217,9 +217,9 @@
     "certificate_number": 3378,
     "source_url": "https://hmsusa.org/certified-detail/al-musawwir-zabiha-halal-market",
     "expired": null,
-    "stale": false,
     "cuisine": null,
-    "cuisine_source": null
+    "cuisine_source": null,
+    "stale": false
   },
   {
     "id": "bbq-king-express-plano",
