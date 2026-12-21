@@ -245,7 +245,7 @@
     "sitemap_lastmod": "2026-11-20",
     "decertified_on": "2026-12-10",
     "decertified_reason": "status: NO LONGER CERTIFIED",
-    "checked_on": "2026-12-16",
+    "checked_on": "2026-12-21",
     "certifier": "HMS",
     "place_type": "restaurant",
     "coordinates_source": "geocoded",
@@ -265,8 +265,8 @@
     "certificate_number": 142,
     "source_url": "https://hmsusa.org/certified-detail/bbq-king-express-plano",
     "expired": null,
-    "stale": false,
     "cuisine": "American",
-    "cuisine_source": "rules"
+    "cuisine_source": "rules",
+    "stale": false
   }
 ]
