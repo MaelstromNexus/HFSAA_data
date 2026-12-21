@@ -40,7 +40,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-68B0E6103B",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Mexican",
     "cuisine_source": "certifier"
@@ -86,7 +86,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-7357D561DF",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Middle Eastern",
     "cuisine_source": "rules"
@@ -132,7 +132,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-B05DFC9C07",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": null,
     "cuisine_source": null
@@ -178,7 +178,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-B5D3A8526E",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Fusion",
     "cuisine_source": "certifier"
@@ -224,7 +224,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-91458A63DE",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Japanese",
     "cuisine_source": "certifier"
@@ -270,7 +270,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-ECFF469B6D",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Thai",
     "cuisine_source": "certifier"
@@ -316,7 +316,7 @@
     "source_url": null,
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": null,
     "cuisine_source": null
@@ -362,7 +362,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-37796855F6",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Indo-Pak",
     "cuisine_source": "certifier"
@@ -408,7 +408,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-FBF665CE62",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": null,
     "cuisine_source": null
@@ -454,7 +454,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-D1EC003F24",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Indo-Pak",
     "cuisine_source": "certifier"
@@ -500,7 +500,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-FB45197599",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Mexican",
     "cuisine_source": "certifier"
@@ -546,7 +546,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-DFA7E4374F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Portuguese",
     "cuisine_source": "rules"
@@ -592,7 +592,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-0F8803F81F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Portuguese",
     "cuisine_source": "rules"
@@ -638,7 +638,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-414128FA15",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "American",
     "cuisine_source": "certifier"
@@ -684,7 +684,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-FB53D5EF64",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": null,
     "cuisine_source": null
@@ -730,7 +730,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-5B284598D4",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "American",
     "cuisine_source": "certifier"
@@ -776,7 +776,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-7B33EC658A",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Mexican",
     "cuisine_source": "certifier"
@@ -822,7 +822,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-4FEDFE717B",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "American",
     "cuisine_source": "certifier"
@@ -868,7 +868,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-EAD41B252C",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": null,
     "cuisine_source": null
@@ -914,7 +914,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-78D2C085B9",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Thai",
     "cuisine_source": "certifier"
@@ -960,7 +960,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-4FEDFE717B",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "American",
     "cuisine_source": "certifier"
@@ -1006,7 +1006,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-4F246698A3",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "American",
     "cuisine_source": "certifier"
@@ -1052,7 +1052,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-16D2F7C353",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "American",
     "cuisine_source": "certifier"
@@ -1098,7 +1098,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-7FE5F44062",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": null,
     "cuisine_source": null
@@ -1144,7 +1144,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-ADDEB6EAE7",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "American",
     "cuisine_source": "certifier"
@@ -1190,7 +1190,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-B05CB79074",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "American",
     "cuisine_source": "certifier"
@@ -1236,7 +1236,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-897015F331",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Thai",
     "cuisine_source": "certifier"
@@ -1282,7 +1282,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-25933796CE",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "American",
     "cuisine_source": "certifier"
@@ -1328,7 +1328,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-39C00AA5F2",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Middle Eastern",
     "cuisine_source": "certifier"
@@ -1374,7 +1374,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-BB600A4B9B",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "American",
     "cuisine_source": "certifier"
@@ -1420,7 +1420,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-C890F32A2F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Indo-Pak",
     "cuisine_source": "certifier"
@@ -1466,7 +1466,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-D7AFAC92FE",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Indo-Pak",
     "cuisine_source": "certifier"
@@ -1512,7 +1512,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-0DD0E70B02",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Italian",
     "cuisine_source": "certifier"
@@ -1558,7 +1558,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-933E9D0123",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": null,
     "cuisine_source": null
@@ -1604,7 +1604,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-E804CE471F",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": null,
     "cuisine_source": null
@@ -1650,7 +1650,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-3167E06147",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Other",
     "cuisine_source": "certifier"
@@ -1696,7 +1696,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-4ECA9C7AD8",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": null,
     "cuisine_source": null
@@ -1742,7 +1742,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-C206D8AAD3",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": null,
     "cuisine_source": null
@@ -1788,7 +1788,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=M-2DD8971438",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": null,
     "cuisine_source": null
@@ -1834,7 +1834,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-EA192D46E1",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Indo-Pak",
     "cuisine_source": "certifier"
@@ -1880,7 +1880,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-8BF1625029",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Indo-Pak",
     "cuisine_source": "certifier"
@@ -1926,7 +1926,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-ED03E7D7CA",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "American",
     "cuisine_source": "certifier"
@@ -1972,7 +1972,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-51965975C3",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Fusion",
     "cuisine_source": "certifier"
@@ -2018,7 +2018,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-5D2AEAFECE",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "American",
     "cuisine_source": "certifier"
@@ -2064,7 +2064,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-8F7564624E",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "American",
     "cuisine_source": "certifier"
@@ -2110,7 +2110,7 @@
     "source_url": "https://hfsaa-public-locator.developer-907.workers.dev/?certificate_id=R-E9A157D511",
     "valid_through": null,
     "expired": null,
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "stale": false,
     "cuisine": "Portuguese",
     "cuisine_source": "rules"
