@@ -1,22 +1,30 @@
 {
-  "last_checked": "2026-12-21T09:55:16Z",
+  "last_checked": "2026-12-22T09:49:05Z",
   "source": "pages",
   "counts": {
     "certified": 613,
-    "recently_certified": 4,
-    "decertified": 5
+    "recently_certified": 5,
+    "decertified": 6
   },
   "changes": {
     "certified": {
-      "added": [],
-      "removed": []
+      "added": [
+        "nyc-halal-eats-greenwood"
+      ],
+      "removed": [
+        "love-me-mochi-name-changed"
+      ]
     },
     "recently_certified": {
-      "added": [],
+      "added": [
+        "nyc-halal-eats-greenwood"
+      ],
       "removed": []
     },
     "decertified": {
-      "added": [],
+      "added": [
+        "love-me-mochi-name-changed"
+      ],
       "removed": []
     }
   },
@@ -464,6 +472,7 @@
     "nyc-halal-eats",
     "nyc-halal-eats-1",
     "nyc-halal-eats-3",
+    "nyc-halal-eats-greenwood",
     "nyc-halal-eats-lombard",
     "nyc-halal-eats-niles",
     "nyc-halal-eats-warren",
