@@ -1,29 +1,25 @@
 {
-  "last_checked": "2026-12-22T09:49:05Z",
+  "last_checked": "2026-12-23T09:48:47Z",
   "source": "pages",
   "counts": {
-    "certified": 613,
+    "certified": 612,
     "recently_certified": 5,
-    "decertified": 6
+    "decertified": 7
   },
   "changes": {
     "certified": {
-      "added": [
-        "nyc-halal-eats-greenwood"
-      ],
+      "added": [],
       "removed": [
-        "love-me-mochi-name-changed"
+        "byrds-hot-chicken-schereville"
       ]
     },
     "recently_certified": {
-      "added": [
-        "nyc-halal-eats-greenwood"
-      ],
+      "added": [],
       "removed": []
     },
     "decertified": {
       "added": [
-        "love-me-mochi-name-changed"
+        "byrds-hot-chicken-schereville"
       ],
       "removed": []
     }
@@ -162,7 +158,6 @@
     "byrds-hot-chicken-naperville",
     "byrds-hot-chicken-novi",
     "byrds-hot-chicken-schaumburg",
-    "byrds-hot-chicken-schereville",
     "byrds-hot-chicken-skokie",
     "byrds-hot-chicken-union-station",
     "cafe-bethak",
