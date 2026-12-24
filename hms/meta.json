@@ -1,31 +1,43 @@
 {
-  "last_checked": "2026-12-23T09:48:47Z",
+  "last_checked": "2026-12-24T09:49:45Z",
   "source": "pages",
   "counts": {
-    "certified": 612,
-    "recently_certified": 5,
-    "decertified": 7
+    "certified": 616,
+    "recently_certified": 10,
+    "decertified": 8
   },
   "changes": {
     "certified": {
-      "added": [],
+      "added": [
+        "404-burgers-morton-grove",
+        "feroz-halal-meat",
+        "filli-cafe-selden",
+        "holy-burger-seat-pleasant",
+        "qibla-cafe"
+      ],
       "removed": [
-        "byrds-hot-chicken-schereville"
+        "holy-cow-oakland-gardens"
       ]
     },
     "recently_certified": {
-      "added": [],
+      "added": [
+        "404-burgers-morton-grove",
+        "feroz-halal-meat",
+        "filli-cafe-selden",
+        "holy-burger-seat-pleasant",
+        "qibla-cafe"
+      ],
       "removed": []
     },
     "decertified": {
       "added": [
-        "byrds-hot-chicken-schereville"
+        "holy-cow-oakland-gardens"
       ],
       "removed": []
     }
   },
-  "pages_planned": 88,
-  "pages_read": 88,
+  "pages_planned": 89,
+  "pages_read": 89,
   "blocked": false,
   "failed_pages": [],
   "unknown_statuses": {
@@ -34,6 +46,7 @@
   "listed": [
     "3-chefs-persian-cuisine",
     "404-burgers",
+    "404-burgers-morton-grove",
     "a1-food-grocery",
     "abdu-market",
     "abdu-restaurant",
@@ -227,11 +240,13 @@
     "farmers-india-market",
     "fatima-brand",
     "fatima-grocery-inc",
+    "feroz-halal-meat",
     "fibis",
     "fiery-hot-nashville-chicken",
     "fiesta-healthy-mexican-grill-1",
     "filli-cafe",
     "filli-cafe-floral-park",
+    "filli-cafe-selden",
     "fire-stone-grill-pizza",
     "firin-bakery",
     "fish-corner",
@@ -312,6 +327,7 @@
     "holy-burger-middletown",
     "holy-burger-pisctataway",
     "holy-burger-richmond",
+    "holy-burger-seat-pleasant",
     "holy-cow-astoria",
     "holy-cow-burgers",
     "holy-cow-burgers-temple-hills",
@@ -321,7 +337,6 @@
     "holy-cow-hillside",
     "holy-cow-midtown",
     "holy-cow-mount-vernon",
-    "holy-cow-oakland-gardens",
     "holy-cow-restaurant-inc",
     "holy-cow-selden",
     "holy-cow-uniondale",
@@ -502,6 +517,7 @@
     "punjab-halal-meat-grill",
     "qasim-zabiha-halal-meat",
     "qasri-hills-all-chicken-lamb-beef-processed-further-processed-and-packaged-retail-wholesale-products",
+    "qibla-cafe",
     "queen-city-kabab-market-",
     "rahim-sons-halal-meat",
     "rahmat-meat-grocery",
