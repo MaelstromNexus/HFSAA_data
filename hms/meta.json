@@ -1,43 +1,33 @@
 {
-  "last_checked": "2026-12-24T09:49:45Z",
+  "last_checked": "2026-12-25T09:46:40Z",
   "source": "pages",
   "counts": {
-    "certified": 616,
+    "certified": 614,
     "recently_certified": 10,
-    "decertified": 8
+    "decertified": 10
   },
   "changes": {
     "certified": {
-      "added": [
-        "404-burgers-morton-grove",
-        "feroz-halal-meat",
-        "filli-cafe-selden",
-        "holy-burger-seat-pleasant",
-        "qibla-cafe"
-      ],
+      "added": [],
       "removed": [
-        "holy-cow-oakland-gardens"
+        "ahar-restaurant",
+        "chick-n-kick"
       ]
     },
     "recently_certified": {
-      "added": [
-        "404-burgers-morton-grove",
-        "feroz-halal-meat",
-        "filli-cafe-selden",
-        "holy-burger-seat-pleasant",
-        "qibla-cafe"
-      ],
+      "added": [],
       "removed": []
     },
     "decertified": {
       "added": [
-        "holy-cow-oakland-gardens"
+        "ahar-restaurant",
+        "chick-n-kick"
       ],
       "removed": []
     }
   },
   "pages_planned": 89,
-  "pages_read": 89,
+  "pages_read": 87,
   "blocked": false,
   "failed_pages": [],
   "unknown_statuses": {
@@ -58,7 +48,6 @@
     "afghan-asian-halal-market",
     "afghan-asian-market-kitchen",
     "afghan-kabob",
-    "ahar-restaurant",
     "ahmed-meat-and-grocery",
     "ajwaah-sweets",
     "al-amin-grocery",
@@ -185,7 +174,6 @@
     "chicago-live-poultry",
     "chicago-prime-supply",
     "chicago-pros",
-    "chick-n-kick",
     "chickasha-meat-company",
     "chopped-cheese-pizza",
     "classic-meat",
