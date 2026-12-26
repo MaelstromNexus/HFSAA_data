@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-25T09:46:40Z",
+  "last_checked": "2026-12-26T09:35:33Z",
   "source": "pages",
   "counts": {
     "certified": 614,
@@ -9,29 +9,24 @@
   "changes": {
     "certified": {
       "added": [],
-      "removed": [
-        "ahar-restaurant",
-        "chick-n-kick"
-      ]
+      "removed": []
     },
     "recently_certified": {
       "added": [],
       "removed": []
     },
     "decertified": {
-      "added": [
-        "ahar-restaurant",
-        "chick-n-kick"
-      ],
+      "added": [],
       "removed": []
     }
   },
-  "pages_planned": 89,
-  "pages_read": 87,
+  "pages_planned": 88,
+  "pages_read": 88,
   "blocked": false,
   "failed_pages": [],
   "unknown_statuses": {
-    "affan-indo-chinese-bangladeshi-restaurant": "CLOSED"
+    "affan-indo-chinese-bangladeshi-restaurant": "CLOSED",
+    "wah-taj": "CLOSED"
   },
   "listed": [
     "3-chefs-persian-cuisine",
@@ -627,7 +622,6 @@
     "valley-meat-packing-corp",
     "villa-palermo",
     "vita-vita-international",
-    "wah-taj",
     "walden-groceries",
     "watan-market",
     "we-got-meat-farms",
