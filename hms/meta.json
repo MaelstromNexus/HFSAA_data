@@ -1,18 +1,22 @@
 {
-  "last_checked": "2026-12-30T09:49:15Z",
+  "last_checked": "2026-12-31T09:51:30Z",
   "source": "pages",
   "counts": {
-    "certified": 614,
-    "recently_certified": 10,
+    "certified": 615,
+    "recently_certified": 11,
     "decertified": 10
   },
   "changes": {
     "certified": {
-      "added": [],
+      "added": [
+        "arabian-nights"
+      ],
       "removed": []
     },
     "recently_certified": {
-      "added": [],
+      "added": [
+        "arabian-nights"
+      ],
       "removed": []
     },
     "decertified": {
@@ -20,8 +24,8 @@
       "removed": []
     }
   },
-  "pages_planned": 88,
-  "pages_read": 88,
+  "pages_planned": 89,
+  "pages_read": 89,
   "blocked": false,
   "failed_pages": [],
   "unknown_statuses": {
@@ -96,6 +100,7 @@
     "anmol-meat-grocery",
     "anmol-south-asian-kitchen",
     "ar-razzaq-supermart",
+    "arabian-nights",
     "arzu",
     "asada-mexican-grill-aurora-naperville",
     "asia-grocers",
