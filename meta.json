@@ -1,18 +1,24 @@
 {
-  "last_checked": "2026-12-30T09:38:43Z",
+  "last_checked": "2026-12-31T09:40:29Z",
   "source": "function",
   "counts": {
     "certified": 318,
-    "recently_certified": 46,
+    "recently_certified": 47,
     "decertified": 21
   },
   "changes": {
     "certified": {
-      "added": [],
-      "removed": []
+      "added": [
+        "1b9a49a6-a0d1-4c58-b638-1dedb2803ae5"
+      ],
+      "removed": [
+        "4cd80b60-d346-4721-bb19-ce7b20deffcc"
+      ]
     },
     "recently_certified": {
-      "added": [],
+      "added": [
+        "ea545bb1-fa86-4093-a1b5-5e75476c23cd"
+      ],
       "removed": []
     },
     "decertified": {
