@@ -420,7 +420,7 @@
     "name_note": null,
     "certificate_number": 3452,
     "source_url": "https://hmsusa.org/certified-detail/nyc-halal-eats-greenwood",
-    "expired": false,
+    "expired": true,
     "checked_on": "2026-12-22",
     "stale": false,
     "cuisine": null,
